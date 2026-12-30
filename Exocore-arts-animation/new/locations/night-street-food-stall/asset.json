@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/night-street-food-stall",
+  "kind": "location",
+  "name": "Night street-food stall",
+  "description": "Warm street grill and food display with hanging rattan lights, stools, counter and wet nighttime sidewalk.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "005fb1dcd6ea60959ccb5e84fd3868d7b51de7b36590e2585ee7177f826de6bf",
+  "sizeBytes": 90996,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "commerce",
+    "food",
+    "evening"
+  ],
+  "batch": "urban-workplaces",
+  "cell": 2,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/teen-bedroom",
+  "kind": "location",
+  "name": "Teen bedroom",
+  "description": "Study desk, school bag, books and blue checked bedding beside a large sunny window.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "553e75480c303944de4d3120ea1b160fd7b31ef7e5ec7b4c265033472ac21a45",
+  "sizeBytes": 69618,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "home",
+    "interior",
+    "bedroom"
+  ],
+  "batch": "home-civic",
+  "cell": 3,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

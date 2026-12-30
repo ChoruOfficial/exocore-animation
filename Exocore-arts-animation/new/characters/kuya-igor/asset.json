@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/kuya-igor",
+  "kind": "character",
+  "name": "Kuya Igor",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Adult mechanic with broad shoulders, black overalls and serious expression.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 343,
+  "height": 365,
+  "sha256": "f6fc0384e38879f047317caf0822c7cf8710c1f88f362c67ce8c688d970a1708",
+  "sizeBytes": 42180,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "rig_status": "native_compile_and_pose_verified",
+  "roleGroup": "adult-work",
+  "sheet": "workers-04",
+  "cell": 4,
+  "thumbnailSha256": "e04ac15e88e79c1f3adb149dc36ffc17c4231fed6921221c76a01c41175c0320",
+  "thumbnailSizeBytes": 10434,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 275,
+      "height": 514,
+      "sha256": "11be8652aa41e726a6bf26d787efa9eda47386f3e3816b56568ebe558bcb1e0b",
+      "sizeBytes": 49906,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-workers-07"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.046419753086419754,
+    "testLocation": "jeepney-repair-workshop",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "kuya-igor.exojoint",
+  "exojointSha256": "c8c1ea48ec96dca787bc9c92285b8f53503df4a9ebb55bbd3489c2309c63545a",
+  "exojointSizeBytes": 165522
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/lola-adelina",
+  "kind": "character",
+  "name": "Lola Adelina",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Elderly neighborhood gardener, silver braid, glasses and blue cardigan.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 317,
+  "height": 359,
+  "sha256": "44ca1b05b850d9f238605107fd23bd0ab46e3f6e80ae6d8d05afd387a03fa54b",
+  "sizeBytes": 50342,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "rig_status": "native_compile_and_pose_verified",
+  "roleGroup": "adult-work",
+  "sheet": "workers-04",
+  "cell": 1,
+  "thumbnailSha256": "ae2e4d68d0f97794f649befc9d79467193efd5f74b1027416cba749810e2a34c",
+  "thumbnailSizeBytes": 12856,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 266,
+      "height": 491,
+      "sha256": "0f34d75a7359b1cab2eec17e32960228aa9f9eefef87b0c92c8c218d83c0890f",
+      "sizeBytes": 40260,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-youth-06"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 13,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.044320987654320985,
+    "testLocation": "rural-vegetable-farm",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "lola-adelina.exojoint",
+  "exojointSha256": "8024457dc7d51c738b94d2e148c0b19218e32bf95947887277660ef7a17e9447",
+  "exojointSizeBytes": 132995
+}

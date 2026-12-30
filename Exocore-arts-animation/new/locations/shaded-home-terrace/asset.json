@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/shaded-home-terrace",
+  "kind": "location",
+  "name": "Shaded home terrace",
+  "description": "Covered tiled terrace with rattan chairs, ornamental plants, gate and garden.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "80209aeecf0a0a992a2c08b95b197269d39b842772765bd2c5ed0fbdcb830d6d",
+  "sizeBytes": 86792,
+  "width": 508,
+  "height": 338,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "home",
+    "outdoor",
+    "terrace"
+  ],
+  "batch": "home-civic",
+  "cell": 4,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

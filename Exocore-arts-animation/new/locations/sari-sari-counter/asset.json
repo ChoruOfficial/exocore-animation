@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/sari-sari-counter",
+  "kind": "location",
+  "name": "Sari-sari store counter",
+  "description": "Open neighborhood shop counter with hanging retail sachets, snack shelves, jars and quiet bench.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "330dcc6450f860a6c6c3854081837975a7dc167ca383c9c864e68f70849f722d",
+  "sizeBytes": 89826,
+  "width": 508,
+  "height": 338,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "commerce",
+    "street",
+    "store"
+  ],
+  "batch": "home-civic",
+  "cell": 5,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

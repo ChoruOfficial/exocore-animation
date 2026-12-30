@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/bus-jeepney-terminal",
+  "kind": "location",
+  "name": "Bus and jeepney terminal",
+  "description": "Provincial transport station with buses, a bright jeepney, covered waiting bays and quiet taxi lanes.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "ffa833dbb34aab15e934f72fba43ca2e7a0f5d4ba88a610adaa6d369ffdac7d5",
+  "sizeBytes": 85046,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "transport",
+    "terminal",
+    "outdoor"
+  ],
+  "batch": "street-transit",
+  "cell": 3,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

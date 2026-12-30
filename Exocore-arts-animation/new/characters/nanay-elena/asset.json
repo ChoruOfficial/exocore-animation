@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/nanay-elena",
+  "kind": "character",
+  "name": "Nanay Elena",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Mother, about 40, soft brown tied hair and cream linen blouse.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 262,
+  "height": 364,
+  "sha256": "b8fb0492959853f91263f148c263e58e4fec96809b15367f434e9fb73af16028",
+  "sizeBytes": 38456,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "family",
+  "sheet": "family-01",
+  "cell": 4,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "2ad617ae05e1a0f5748b8f36f634031ead495918aafb3a2af9b10079684815b6",
+  "thumbnailSizeBytes": 9402,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 263,
+      "height": 551,
+      "sha256": "2025aba46f6c6725ed5d45117885e1f0c8aabbed3a45953827ccd3f960b093f3",
+      "sizeBytes": 52880,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-family-01"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.04606310013717421,
+    "testLocation": "family-living-room",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "nanay-elena.exojoint",
+  "exojointSha256": "dd932e99070a3d5eea95a7a8fc99a221ebff8f13d1d22b7111b75d383037b9fa",
+  "exojointSizeBytes": 157732
+}

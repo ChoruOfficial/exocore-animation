@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "character/mika",
+  "kind": "character",
+  "name": "Mika",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Original Choru anime character; preserve the approved design and existing expression artwork.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 620,
+  "height": 640,
+  "sha256": "54b57ed20bb93ad7d40c45b3d4ddccda16ad1430c46cfa4274724646526b218e",
+  "sizeBytes": 59754,
+  "sourceCredit": "Original user-provided Choru Art Engine v0.13 source.",
+  "sourceKind": "transparent illustration",
+  "poses": [
+    {
+      "id": "quiet",
+      "art": "mika-quiet.webp",
+      "sha256": "54b57ed20bb93ad7d40c45b3d4ddccda16ad1430c46cfa4274724646526b218e",
+      "sizeBytes": 59754
+    },
+    {
+      "id": "speaking",
+      "art": "mika-speaking.webp",
+      "sha256": "0991bddfae8a270c59f24bce3fbc45af7c59d7b176e095b235b13bdfd5fb9f83",
+      "sizeBytes": 60136
+    },
+    {
+      "id": "full",
+      "art": "mika-full.webp",
+      "sha256": "72d692af59977e6233de7009c846cd74d1b9478ce4db9ec820d579ed8e6d69b1",
+      "sizeBytes": 54578
+    }
+  ],
+  "catalogOrigin": "established original cast",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 13,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.03698902606310014,
+    "testLocation": "canal-pedestrian-footbridge",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "rig_status": "native_compile_and_pose_verified",
+  "exojoint": "mika.exojoint",
+  "exojointSha256": "a077bb9fbbae7cd2236c7852076a47294a84f9a2bd379de5b02e9f56ec763e90",
+  "exojointSizeBytes": 169626
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/lola-nena",
+  "kind": "character",
+  "name": "Lola Nena",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Grandmother, about 68, silver bun and floral blouse, gentle expression.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 296,
+  "height": 357,
+  "sha256": "ce96a882b5d26281541bc69e15c2c4ebd3535c15da5bd0ce3d00a5fb8d16a1d6",
+  "sizeBytes": 46920,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "family",
+  "sheet": "family-01",
+  "cell": 2,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "88a3c76b9e59e34cd99f6a2317702a65eda66e09fd44630c5f04c0a10c7f6cc9",
+  "thumbnailSizeBytes": 12240,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 262,
+      "height": 547,
+      "sha256": "0176e69db5088acbe23ebccc0ccb4d76d6d69b13783ad4dc5acb7d701aaa63ad",
+      "sizeBytes": 58532,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-family-01"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 13,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.05382716049382716,
+    "testLocation": "family-kitchen",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "lola-nena.exojoint",
+  "exojointSha256": "58965ae60175ef6f9edaa764ac30a67fa3f08009f5bf776ec0923e1bddb46774",
+  "exojointSizeBytes": 178488
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/local-convenience-grocery",
+  "kind": "location",
+  "name": "Local convenience grocery",
+  "description": "Small grocery with produce baskets, rice sacks, shelves of everyday goods, drinks and tile floor.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "4c54de372b44633aa7824fa34f945834df7cb64a5e6e496cb28cadbcb2b3525f",
+  "sizeBytes": 90592,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "commerce",
+    "store",
+    "interior"
+  ],
+  "batch": "urban-workplaces",
+  "cell": 3,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

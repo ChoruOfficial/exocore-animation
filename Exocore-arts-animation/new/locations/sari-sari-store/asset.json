@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "location/sari-sari-store",
+  "kind": "location",
+  "name": "Sari-sari store",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Aling Nena neighborhood store, product shelves and canopy.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 1600,
+  "height": 900,
+  "sha256": "5de539aa1e9d669b1441a2b28bb8259617c1c364e31017cb8c4b76f7266f66de",
+  "sizeBytes": 141208,
+  "sourceCredit": "Original Choru-style vector drawing.",
+  "sourceKind": "illustrated location plate"
+}

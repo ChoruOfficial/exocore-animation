@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "character/lolo-isidro",
+  "kind": "character",
+  "name": "Lolo Isidro",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Grandfather, about 72, white swept-back hair, brown sweater vest, beige shirt, folded arms and warm smile.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 295,
+  "height": 364,
+  "sha256": "ca3268285cc5ff1ed01e123e436a393df0ab522e1b40a164d7ef19b595120e22",
+  "sizeBytes": 41592,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "family",
+  "sheet": "family-01",
+  "cell": 1,
+  "rig_status": "native_compile_and_pose_verified",
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "81f65c9665a2b3a685a278fd39d3e508df7718f74f1092bc980aa9e994e548e3",
+      "sizeBytes": 261518,
+      "sourceKind": "transparent neutral standing illustration for manual cutout segmentation",
+      "rig_status": "not_rigged"
+    }
+  ],
+  "thumbnailSha256": "c353ba3be736aaaf94034efd05673b0f008b428d4d575a90118060d97c052c0a",
+  "thumbnailSizeBytes": 9742,
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 7,
+    "changedPixelFraction": 0.04751714677640603,
+    "testLocation": "family-living-room",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "lolo-isidro.exojoint",
+  "exojointSha256": "a24999bce980a577292d41241c334ade3dda4b9b16ead442b34b4092d5657f93",
+  "exojointSizeBytes": 878075
+}

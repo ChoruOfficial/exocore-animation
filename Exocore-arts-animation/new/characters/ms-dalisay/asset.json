@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/ms-dalisay",
+  "kind": "character",
+  "name": "Ms Dalisay",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Adult librarian with tied-back hair, thin glasses, book and burgundy cardigan.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 336,
+  "height": 364,
+  "sha256": "e3098bacbb9c73302b808a6186ac5d3ea7351c56c21ab24b7f91eb4b72da51bc",
+  "sizeBytes": 47184,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "rig_status": "native_compile_and_pose_verified",
+  "roleGroup": "adult-work",
+  "sheet": "workers-04",
+  "cell": 7,
+  "thumbnailSha256": "c95698dfe2d6dece504b6a598781dd8800e6ea9f08ec330ba7ca866004179c76",
+  "thumbnailSizeBytes": 11436,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 256,
+      "height": 511,
+      "sha256": "edaf8d3edf6b6045a779f7541efb3ea1e468ce5a0025a0bf633241a6cee369d2",
+      "sizeBytes": 37940,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-workers-07"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.04100480109739369,
+    "testLocation": "school-library-reading-room",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "ms-dalisay.exojoint",
+  "exojointSha256": "d7ef5b5cc3a5b816e08dd6f2555cbb2c3adf2d7011a5963492cfc73c373d9551",
+  "exojointSizeBytes": 132916
+}

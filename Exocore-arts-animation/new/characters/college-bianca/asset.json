@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/college-bianca",
+  "kind": "character",
+  "name": "Bianca",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "College student, dark messy bun, lavender tee and messenger strap.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 297,
+  "height": 362,
+  "sha256": "625dff54bdf758d568138ffcb9c29e4288c6c8df5ae98ce0cbcc1eb0fb4b46b8",
+  "sizeBytes": 47470,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "youth",
+  "sheet": "youth-03",
+  "cell": 10,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "40d9be852359d109c73808cce68e0332473b996d65d76cbcc6500a1eb58a7c45",
+  "thumbnailSizeBytes": 11742,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 247,
+      "height": 503,
+      "sha256": "341c1ffb4a704d003b96fe08378d4dacbc1ff106371034e2d0442d794afaf293",
+      "sizeBytes": 38102,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-youth-06"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.03473593964334705,
+    "testLocation": "community-reading-center",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "college-bianca.exojoint",
+  "exojointSha256": "a2bd8483739bbe1e4f13bf38e0e0ff83ae03a1d91a96a3dcce3d71eb788e42d7",
+  "exojointSizeBytes": 129604
+}

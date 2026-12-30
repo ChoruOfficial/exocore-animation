@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/neighborhood-barbershop",
+  "kind": "location",
+  "name": "Neighborhood barbershop",
+  "description": "Everyday local barber shop with mirrors, vintage chairs, clippers and wooden cabinets.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "33156a8544fb969d4e8d61344c5ec378e565e7b17c0408d47283cacd8bbc75ac",
+  "sizeBytes": 69648,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "commerce",
+    "interior",
+    "barbershop"
+  ],
+  "batch": "home-civic",
+  "cell": 8,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

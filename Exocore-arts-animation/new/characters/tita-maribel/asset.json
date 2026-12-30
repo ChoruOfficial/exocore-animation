@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/tita-maribel",
+  "kind": "character",
+  "name": "Tita Maribel",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Younger aunt, braid, cream knit cardigan and olive shirt.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 288,
+  "height": 362,
+  "sha256": "bb2be6cfac13a8b5a875571723c5f3142bdc763e6ed3c32438cc1fd3f7c67f35",
+  "sizeBytes": 42650,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "family",
+  "sheet": "family-01",
+  "cell": 8,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "9d731a535e6a27f777306df931e23cdc5f96abd6e9bafaff9c5e4542f0f86ee8",
+  "thumbnailSizeBytes": 10440,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 263,
+      "height": 506,
+      "sha256": "4f4d719dc2f3d3de0d33ac8c15c42b220318c8d0b5146f0d924bb9c218f02657",
+      "sizeBytes": 42412,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-family-02"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.047506858710562413,
+    "testLocation": "neighborhood-coffee-shop",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "tita-maribel.exojoint",
+  "exojointSha256": "6ec7f80b96aae3b50e3d01fd304303f5ba1a77b345026b4811bcbac16f486229",
+  "exojointSizeBytes": 150003
+}

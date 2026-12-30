@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/tatay-danilo",
+  "kind": "character",
+  "name": "Tatay Danilo",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Father, about 43, stocky build, dark hair and navy polo.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 340,
+  "height": 372,
+  "sha256": "3a10ff78e4f60f9ee17542d1515852b1f2415922c5f5477809c1c8d9d9ce4364",
+  "sizeBytes": 36936,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "family",
+  "sheet": "family-01",
+  "cell": 3,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "785791e67accd46b76980f7b379fa463a0000f72ad749d369371815e2e938c82",
+  "thumbnailSizeBytes": 8472,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 287,
+      "height": 555,
+      "sha256": "9df48802e034fffdafb8a99d1112a91930c9b0a0bc7906ca084aafd62cce672f",
+      "sizeBytes": 53028,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-family-01"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.04925582990397805,
+    "testLocation": "shaded-home-terrace",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "tatay-danilo.exojoint",
+  "exojointSha256": "bff6240b159dd03b1293766cd03c4cfb5c8db4144fe0999f4154738d977a5d2b",
+  "exojointSizeBytes": 167609
+}

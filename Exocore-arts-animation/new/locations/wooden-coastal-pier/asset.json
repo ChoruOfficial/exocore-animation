@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/wooden-coastal-pier",
+  "kind": "location",
+  "name": "Wooden coastal pier",
+  "description": "Long timber pier with pavilion, lantern and moored outrigger boat on a quiet bay.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "9d5c35ce684782c471ed5c0beb46761ad5650101a5d171ed45ebe504ab1bcd99",
+  "sizeBytes": 82968,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "coastal",
+    "pier",
+    "water"
+  ],
+  "batch": "nature-countryside",
+  "cell": 2,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

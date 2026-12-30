@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/pinsan-ina",
+  "kind": "character",
+  "name": "Pinsan Ina",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Teen cousin girl, high ponytail, cream shirt and shoulder bag.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 298,
+  "height": 366,
+  "sha256": "7741d759100825b78ce9654675d7c89c98707ebd62e03ceec9e877b834e2bc4f",
+  "sizeBytes": 43668,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "family",
+  "sheet": "family-01",
+  "cell": 12,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "c36c998166bd26b468bd5c1cacc520afa20d88a36d7ed6e6d95c5a5abaa17b6c",
+  "thumbnailSizeBytes": 11522,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 253,
+      "height": 512,
+      "sha256": "fd07275e5835be8a6e7b59d7c6f8735f1edf4098035389c28199300b920df5f3",
+      "sizeBytes": 42392,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-family-02"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.04434156378600823,
+    "testLocation": "acacia-town-park",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "pinsan-ina.exojoint",
+  "exojointSha256": "e3fbc6c9c0384c24f40da18cef8f3d2f45fddd30b78ba6de31d66c7e9d5254c4",
+  "exojointSizeBytes": 146253
+}

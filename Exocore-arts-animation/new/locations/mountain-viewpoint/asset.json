@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/mountain-viewpoint",
+  "kind": "location",
+  "name": "Mountain viewpoint",
+  "description": "Wooden lookout rail beside pine trees and tall grass overlooking layered mountainous ridges.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "2c2d187e92c19274a669e805e45c683076eefac2daf906bb1ae0fd9b4d846890",
+  "sizeBytes": 99284,
+  "width": 508,
+  "height": 338,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "nature",
+    "mountain",
+    "hiking"
+  ],
+  "batch": "nature-countryside",
+  "cell": 6,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

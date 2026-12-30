@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/kuya-carlo",
+  "kind": "character",
+  "name": "Kuya Carlo",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Barangay maintenance worker with closely cropped hair, slate blue work shirt and broom.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 303,
+  "height": 437,
+  "sha256": "8e08097619382ef8513245b998456aaea8fc38e1d8a2c91e91a1547e8d762948",
+  "sizeBytes": 47550,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "community",
+  "sheet": "barangay-02",
+  "cell": 5,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "345e29f4b15388da35203dabde52da5ed05d369f750218aa0fd4f7ba606bfa5a",
+  "thumbnailSizeBytes": 9204,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 339,
+      "height": 561,
+      "sha256": "433c7cb32412ba5fef4a0966c8ece29a68ee22b60b6f4a2ba5af74c48c2279c2",
+      "sizeBytes": 59002,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-community-03"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.043353909465020574,
+    "testLocation": "jeepney-repair-workshop",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "kuya-carlo.exojoint",
+  "exojointSha256": "d5978e341cc550b035b10493e548e437b50286ed638f35bffeae0879bfae1f09",
+  "exojointSizeBytes": 186992
+}

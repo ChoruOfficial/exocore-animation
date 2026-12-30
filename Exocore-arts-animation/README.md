@@ -1,26 +1,32 @@
-# Exocore Animation — Choru Art native template
+# Exocore Animation — Choru Art
 
-**Version 1.0.0** · **Choru Official / Exocore Organization** · **ID `org.exocore.animation`**
+**Version 2.0.0 (review candidate)** · **Choru Official / Exocore Organization** · **ID `org.exocore.animation`**
 
-A compact native editable ExoMotion animation with original Choru Art Engine v0.13.0 campus illustrations: a profile walk, greeting, reply and two-character close-up. 960×540, 24fps, 13.5 seconds. Four native 3D Studio scenes, 15 individual media-plane objects, keyed camera and object transforms, editable title and four caption rows. The opening uses original separate limbs with independent rigid part pivots. This is native 2.5D cutout animation, not weighted 3D skeletal animation, lip-sync or the original Node renderer's full feature set.
+A 60-second native editable anime story, **Liham sa Hangin — Barangay Journey**, built directly in ExoMotion. The original Ren, Mika and Lia character identities are preserved. The sample follows five genuinely distinct Filipino locations and a writing-desk detail shot. There are 12 native 3D Studio scenes, actual camera and part keys, independent prop movement, a rigid cutout walk, speech-timed mouth planes, two editable audio tracks, and 25 native subtitle text layers without backing boxes or shadows.
 
-## Start editing
-1. Download the **Exocore Animation** card in ExoMotion's Templates page, then open it. Opening creates a new independent project.
-2. Open the named native 3D scene layers to edit the camera, individual media planes, limbs and their keyframes.
-3. Edit titles/captions on the main timeline. Save a separate copy when changing the story.
-4. The sample is silent. Use your own authorized soundtrack/dialogue if wanted.
+The dialogue is a synthetic offline Filipino timing demonstration: 69 individually generated word intervals with measured sample timestamps, and 244 estimated intra-word pose cues from decoder attention. Pronunciation/cadence may be segmented; this is not validated studio-quality speech or a phoneme-forced alignment engine. Some mouth overlays have a subtle edge. The original anime art remains separate from the mouth poses. See [timing recipe notes](source/native-lipsync-recipe/README.md) for credits and limitations. The source audio is replaceable; model weights and speaker embeddings are not distributed.
 
-For older ExoMotion v1.1.4, import `project.zip` as a native project from Home. The new catalog-integrated workflow needs the upcoming app version. AI users can read the included [SKILL.md](SKILL.md), which gives a compact native MCP workflow with actual tool schemas.
+## Use it
+
+1. Download only the selected Exocore Animation card, then open the native editable copy. Existing projects remain independent.
+2. Review your intended project ID, all native scene layers, available art and series history before editing.
+3. For a new story, plan the actual locations and character identity; don't reuse the sample's same layout by default.
+4. Create and save newly drawn characters/location assets under stable IDs through the new native `story_asset_*` tools, when available. Save each episode's actual project ID and story continuity through `story_series_*`.
+5. Preview and verify actual frames, audio timing and subtitles, then save/export the editable project.
+6. For older ExoMotion v1.1.4 builds, import `project.zip` from Home. Private art library and series tools require the upcoming app build; don't claim older versions offer them.
+
+[SKILL.md](SKILL.md) introduces the native workflow, mandatory double-check, audio timing, and persistent series continuity. The [optional original artwork catalog](new/assets.json) lists reusable character and location packs; it is not necessary to download everything. New designs should preserve the original art direction and remain optional to the user's story. 
 
 ## Package layout
-- `template.zip`: exactly three files for selective app download — project.zip, SKILL.md, thumbnail.webp.
-- `project.zip`: native ExoMotion portable project with embedded individual original artwork.
-- `thumbnail.webp`: actual native rendered sample.
-- `source/native-recipe/`: optional reproducible authoring recipe and selected source art; not needed by the app.
-- `source/choru-silent-scene/`: separately preserved original Choru v0.13.0 editable silent scene source.
-- `verification.json`: actual native creation and archive reimport checks.
 
-The application downloads only the chosen template archive; it does not need the full repository or the optional sources.
+- `template.zip`: exact selected package, containing `project.zip`, `SKILL.md` and `thumbnail.webp`.
+- `project.zip`: native editable project with original artwork, pose layers and generated dialogue/foley.
+- `thumbnail.webp`: actual native rendered group shot (caption-free).
+- `new/`: optional reusable source asset references; download only what is needed.
+- `source/native-lipsync-recipe/`: optional local native recipe, real word timestamps, pose media and sample speech.
+- `source/art-recipes/`: optional original vector location drawing sources.
+- `source/choru-silent-scene/` and `source/native-recipe/`: preserved prior Choru original art sources.
+- `verification.json`: native scene/archive and decoded video checks.
 
-## Source and rights
-The original artwork and silent scene source were supplied by Choru Official. The native adaptation uses cropped original user-supplied character/background art. No reference-video screenshots, private benchmark imagery, third-party soundtrack, executable, credentials or unrelated material is included. No new third-party license is asserted. Original ownership remains with Choru Official; permission to publish the template was supplied by the project owner.
+## Rights and verification
+Original user-provided Choru art and original illustrations created for the owner are retained. The voice demo uses a model card and public xvector dataset declaring MIT; see source notes. No third-party recording, external soundtrack, private footage, tokens, model weights or speaker embeddings. All 1,440 native video frames decoded; three scene previews byte-identical following ZIP reimport, and speech/foley export correlation with source speech measured 0.99348 at zero lag. Physical Android device and perceptual pronunciation remain unverified. The archive is source media, not a flattened video.

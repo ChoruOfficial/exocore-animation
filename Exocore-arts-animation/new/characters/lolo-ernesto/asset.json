@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/lolo-ernesto",
+  "kind": "character",
+  "name": "Lolo Ernesto",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Older uncle, about 62, reading glasses and light collared shirt.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 319,
+  "height": 371,
+  "sha256": "ab7996ae2d62af7080cced2865ba967100fd022b26aa58dfea634e7e4a2c4713",
+  "sizeBytes": 42736,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "family",
+  "sheet": "family-01",
+  "cell": 9,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "0417230ac353eaff05cee073537934db6e0e7a50266666e0133ba6de1d1cff6d",
+  "thumbnailSizeBytes": 9990,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 276,
+      "height": 509,
+      "sha256": "565411845f62645460fe65e8be065fee715173b074826865d49de37f37e9e298",
+      "sizeBytes": 40288,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-family-02"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.042167352537722906,
+    "testLocation": "ancestral-house-sala",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "lolo-ernesto.exojoint",
+  "exojointSha256": "6f23c5f4a86564d8de8815cb0dba25dec2347f0c62775852f9e9823335540902",
+  "exojointSizeBytes": 141550
+}

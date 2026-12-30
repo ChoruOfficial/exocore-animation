@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/heritage-church-plaza",
+  "kind": "location",
+  "name": "Heritage church plaza",
+  "description": "Historic stone Catholic church exterior with bell tower, large trees, stone steps and town plaza.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "2edf521816e3994c031bb2b20967516b2ef4e748abf7c5f62e54eb0d11d919cb",
+  "sizeBytes": 99954,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "religious",
+    "heritage",
+    "outdoor"
+  ],
+  "batch": "school-civic",
+  "cell": 7,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

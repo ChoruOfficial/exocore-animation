@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/family-kitchen",
+  "kind": "location",
+  "name": "Family kitchen",
+  "description": "Compact tiled kitchen with rice cooker, gas stove, wood cupboards, refrigerator and louvered windows.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "1ece0b070d4d0de4943e799a73ad555d782942fe156f24b8e8b93871bedb7491",
+  "sizeBytes": 60124,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "home",
+    "interior",
+    "kitchen"
+  ],
+  "batch": "home-civic",
+  "cell": 2,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

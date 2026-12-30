@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/kuya-benjie",
+  "kind": "character",
+  "name": "Kuya Benjie",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Stocky middle-aged tricycle driver, cap, plain shirt and towel.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 307,
+  "height": 441,
+  "sha256": "5c151791ffa0e63aa34d87605b94f9ec3be2820d739ab093efdc809e41ccddb7",
+  "sizeBytes": 53354,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "community",
+  "sheet": "barangay-02",
+  "cell": 2,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "3e4f5b60d40335212187503fa50e988455bdcff8dcb5953d8ad6e8cdb5e3e55d",
+  "thumbnailSizeBytes": 9664,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 336,
+      "height": 557,
+      "sha256": "13fdf5ef5ca87194b6b15037f24d0aaf10ad900220c24276cd345bcbeb621ef8",
+      "sizeBytes": 61972,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-community-03"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.05314471879286694,
+    "testLocation": "bus-jeepney-terminal",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "kuya-benjie.exojoint",
+  "exojointSha256": "de2e81318e90d13cf516c1d2975e0638ae32e270a7ede356755d8ce09b295a45",
+  "exojointSizeBytes": 203820
+}

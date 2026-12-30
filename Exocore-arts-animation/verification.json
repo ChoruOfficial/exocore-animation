@@ -1,95 +1,156 @@
 {
-  "native": {
-    "name": "exomotion-local",
-    "version": "1.1.4"
-  },
-  "frames": [
-    0,
-    35,
-    71,
-    72,
-    103,
-    137,
-    138,
-    170,
-    209,
-    210,
-    264,
-    323
-  ],
-  "scene_count": 4,
-  "project_archive_bytes": 1462652,
-  "archive_sha256": "38fe35313aabf51d4625ba44c91eaa38f7cfe3e8d5c59d4a8d0307c1488446a4",
-  "reopen_preview_identity_frames": [
-    35,
-    103,
-    170,
-    264
-  ],
-  "scene_checks": [
+  "duration_frames": 1440,
+  "fps": 24,
+  "scenes": [
     {
-      "name": "layer-1798615344467550380-1",
+      "layer_id": "layer-1798621200468569422-12",
+      "name": "12 | Hanggang sa muli \u2014 riverside park 1",
+      "stats": {
+        "import_note": "",
+        "media": 7,
+        "objects": 7,
+        "triangles": 14
+      }
+    },
+    {
+      "layer_id": "layer-1798621198343616979-11",
+      "name": "11 | The message inside 1",
+      "stats": {
+        "import_note": "",
+        "media": 3,
+        "objects": 3,
+        "triangles": 6
+      }
+    },
+    {
+      "layer_id": "layer-1798621192481652030-10",
+      "name": "10 | Farewell at the school gate 1",
+      "stats": {
+        "import_note": "",
+        "media": 7,
+        "objects": 7,
+        "triangles": 14
+      }
+    },
+    {
+      "layer_id": "layer-1798621186045297487-9",
+      "name": "09 | Mika waits at the school gate 1",
+      "stats": {
+        "import_note": "",
+        "media": 5,
+        "objects": 5,
+        "triangles": 10
+      }
+    },
+    {
+      "layer_id": "layer-1798621178840334374-8",
+      "name": "08 | Ren returns the letter at the park 1",
+      "stats": {
+        "import_note": "",
+        "media": 7,
+        "objects": 7,
+        "triangles": 14
+      }
+    },
+    {
+      "layer_id": "layer-1798621176596004375-7",
+      "name": "07 | Letter lands at the riverside park 1",
+      "stats": {
+        "import_note": "",
+        "media": 2,
+        "objects": 2,
+        "triangles": 4
+      }
+    },
+    {
+      "layer_id": "layer-1798621167809621718-6",
+      "name": "06 | Ren chases the letter down the lane 1",
+      "stats": {
+        "import_note": "",
+        "media": 8,
+        "objects": 8,
+        "triangles": 16
+      }
+    },
+    {
+      "layer_id": "layer-1798621162943926717-5",
+      "name": "05 | Wind at the sari-sari store 1",
+      "stats": {
+        "import_note": "",
+        "media": 7,
+        "objects": 7,
+        "triangles": 14
+      }
+    },
+    {
+      "layer_id": "layer-1798621157191574132-4",
+      "name": "04 | Lia meets Ren at the sari-sari store 1",
+      "stats": {
+        "import_note": "",
+        "media": 7,
+        "objects": 7,
+        "triangles": 14
+      }
+    },
+    {
+      "layer_id": "layer-1798621154240711517-3",
+      "name": "03 | Ren on the barangay street 1",
+      "stats": {
+        "import_note": "",
+        "media": 7,
+        "objects": 7,
+        "triangles": 14
+      }
+    },
+    {
+      "layer_id": "layer-1798621153318778545-2",
+      "name": "02 | Writing a farewell letter 1",
+      "stats": {
+        "import_note": "",
+        "media": 3,
+        "objects": 3,
+        "triangles": 6
+      }
+    },
+    {
+      "layer_id": "layer-1798621149882645802-1",
+      "name": "01 | A promise at home 1",
       "stats": {
         "import_note": "",
         "media": 6,
         "objects": 6,
         "triangles": 12
-      },
-      "camera_keys": 2,
-      "part_names": [
-        "School walkway \u2014 far plane",
-        "Ren \u2014 far arm",
-        "Ren \u2014 far leg",
-        "Ren \u2014 near leg",
-        "Ren \u2014 head and torso",
-        "Ren \u2014 near arm"
-      ]
-    },
-    {
-      "name": "layer-1798615345404333167-2",
-      "stats": {
-        "import_note": "",
-        "media": 3,
-        "objects": 3,
-        "triangles": 6
-      },
-      "camera_keys": 2,
-      "part_names": [
-        "Campus \u2014 far plane",
-        "Mika \u2014 speaking",
-        "Ren \u2014 foreground listening"
-      ]
-    },
-    {
-      "name": "layer-1798615347378150297-3",
-      "stats": {
-        "import_note": "",
-        "media": 3,
-        "objects": 3,
-        "triangles": 6
-      },
-      "camera_keys": 2,
-      "part_names": [
-        "Campus \u2014 far plane",
-        "Ren \u2014 speaking",
-        "Mika \u2014 foreground listening"
-      ]
-    },
-    {
-      "name": "layer-1798615349234697796-4",
-      "stats": {
-        "import_note": "",
-        "media": 3,
-        "objects": 3,
-        "triangles": 6
-      },
-      "camera_keys": 2,
-      "part_names": [
-        "Campus \u2014 far plane",
-        "Mika \u2014 smile",
-        "Ren \u2014 smile"
-      ]
+      }
     }
   ],
-  "note": "Native 2.5D media planes with real 3D camera and object keyframes; no weighted rig or lip sync. Native desktop smoke test only."
+  "reopen_exact": [
+    6,
+    252,
+    1344
+  ],
+  "shot_frames": [
+    6,
+    12,
+    48,
+    144,
+    252,
+    372,
+    480,
+    588,
+    696,
+    804,
+    924,
+    1044,
+    1176,
+    1344
+  ],
+  "wordIntervals": 69,
+  "intraWordEstimatedCues": 244,
+  "subtitleLayers": 25,
+  "subtitleShadowEnabled": false,
+  "subtitleBackingShapes": 0,
+  "videoFramesDecoded": 1440,
+  "decodedMixedSpeechCorrelation": 0.99348,
+  "bestLagSamplesAt16kHz": 0,
+  "notes": "Desktop native proof; synthetic word-segment speech, estimated intra-word timing; original character identity retained. Physical-device performance and perceptual accent quality are unverified."
 }

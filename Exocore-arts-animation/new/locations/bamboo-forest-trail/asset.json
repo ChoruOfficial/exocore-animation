@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/bamboo-forest-trail",
+  "kind": "location",
+  "name": "Bamboo forest trail",
+  "description": "Narrow dirt path winding through dense green bamboo shafts and dappled afternoon light.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "4c857456c23657c1f9c9c2fbfcfcea196bf7b5839215107c9cdd94cef0f8e03e",
+  "sizeBytes": 109472,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "nature",
+    "forest",
+    "hiking"
+  ],
+  "batch": "nature-countryside",
+  "cell": 9,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

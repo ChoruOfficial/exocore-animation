@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/tropical-island-beach",
+  "kind": "location",
+  "name": "Tropical island beach",
+  "description": "Bright sandy shore, emerald sea, coconut palms and rocky island coast.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "3ccb26f3d37aaeef6f4daadc2c447fd77e3214235d96f7ccf0879a05dad84709",
+  "sizeBytes": 89544,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "nature",
+    "coastal",
+    "beach"
+  ],
+  "batch": "nature-countryside",
+  "cell": 1,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

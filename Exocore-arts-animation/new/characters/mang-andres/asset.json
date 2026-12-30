@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/mang-andres",
+  "kind": "character",
+  "name": "Mang Andres",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Middle-aged small farmer, woven hat, olive vest and a towel.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 345,
+  "height": 372,
+  "sha256": "53e50225c8a476f2cbffa8a82d8ca5da5d75280180c279be3934403e3844bbfb",
+  "sizeBytes": 55360,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "rig_status": "native_compile_and_pose_verified",
+  "roleGroup": "adult-work",
+  "sheet": "workers-04",
+  "cell": 6,
+  "thumbnailSha256": "f0a7712053f230fd37dc6128b5550676c4b04dcae6caff004039bb3317b544b3",
+  "thumbnailSizeBytes": 12944,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 276,
+      "height": 517,
+      "sha256": "e4a05589ce9d32c19e7aeeab5a3f77f5084a4294920c062f7dcc1535a3be61c5",
+      "sizeBytes": 55078,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-workers-07"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.05870713305898491,
+    "testLocation": "rural-vegetable-farm",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "mang-andres.exojoint",
+  "exojointSha256": "13e60dbe46ccf0e998bea913843d06bd2aa119ade8f7be6e4ff7fcd0479643f3",
+  "exojointSizeBytes": 186691
+}

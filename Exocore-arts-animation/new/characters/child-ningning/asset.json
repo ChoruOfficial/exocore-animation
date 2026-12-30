@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/child-ningning",
+  "kind": "character",
+  "name": "Ningning",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Nine-year-old girl with pigtails, bows and pale blue dress.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 271,
+  "height": 336,
+  "sha256": "bf6aa546d2d26f90cbef85846f9a6554ca58f9700a19bf17b1143c476546064c",
+  "sizeBytes": 43868,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "youth",
+  "sheet": "youth-03",
+  "cell": 6,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "0af81fabdcaccb34415ab6008171c8b26bc0fcbc5d7e75004cd0004fddf0b3eb",
+  "thumbnailSizeBytes": 12696,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 233,
+      "height": 494,
+      "sha256": "876685886f8dbdcb6028b7ee29ee357c580bfee8514f05229c953a5c02b8787e",
+      "sizeBytes": 42898,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-youth-05"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 13,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.04565157750342935,
+    "testLocation": "family-living-room",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "child-ningning.exojoint",
+  "exojointSha256": "bef01733a0d49636d5fae429ddba1adbb42fcbaa9db531a0ce8eef3fd0130b1a",
+  "exojointSizeBytes": 136664
+}

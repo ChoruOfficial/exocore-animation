@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "location/school-gate",
+  "kind": "location",
+  "name": "Mabuhay school gate",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Fictional Philippine high-school gate and courtyard.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 1600,
+  "height": 900,
+  "sha256": "144c18379d825de780b092eba799916079fd3a9e568295fd5c4045fb4a6fd6c1",
+  "sizeBytes": 157696,
+  "sourceCredit": "Original Choru-style vector drawing.",
+  "sourceKind": "illustrated location plate"
+}

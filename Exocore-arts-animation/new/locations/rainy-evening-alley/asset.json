@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/rainy-evening-alley",
+  "kind": "location",
+  "name": "Rainy evening alley",
+  "description": "Rain-soaked neighborhood lane at dusk with warm shop windows, awnings, streetlight and reflective puddles.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "fce131b461002166465be2a06a69d971ae74025a06ca00f602ad4c1aaa7a12bb",
+  "sizeBytes": 97108,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "urban",
+    "rain",
+    "evening"
+  ],
+  "batch": "urban-workplaces",
+  "cell": 1,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

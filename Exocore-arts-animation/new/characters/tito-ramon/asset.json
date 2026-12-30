@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/tito-ramon",
+  "kind": "character",
+  "name": "Tito Ramon",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Uncle, about 48, mustache, salt-and-pepper hair, striped shirt.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 327,
+  "height": 373,
+  "sha256": "9b693ddc74e915f1ad0da1c4562a4654289a3feb0c81efff564308271473b8df",
+  "sizeBytes": 45252,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "family",
+  "sheet": "family-01",
+  "cell": 5,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "f0ea5ea0a4e511e268571df18156bc72b90a10de441d5514dcd72dd6d2fd27ff",
+  "thumbnailSizeBytes": 10650,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 290,
+      "height": 568,
+      "sha256": "7bdfdbf30cd16a9dda681898f5ab85c86b80aad88fd366134b5ec07f9b6d33a0",
+      "sizeBytes": 56194,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-family-01"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.055517832647462274,
+    "testLocation": "ancestral-house-sala",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "tito-ramon.exojoint",
+  "exojointSha256": "232d18e333c01e974e526ebbf1a1a65ba9a464c4049c10e1509ff66663d48fbc",
+  "exojointSizeBytes": 173632
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/kapitana-lucia",
+  "kind": "character",
+  "name": "Kapitana Lucia",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Adult barangay chairperson, warm brown bob, cream blouse and thoughtful expression.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 308,
+  "height": 365,
+  "sha256": "9450783fac420fd8fc73ec36e3ba066ef2edaa60e3cc733325c87c5561b1e868",
+  "sizeBytes": 46970,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "rig_status": "native_compile_and_pose_verified",
+  "roleGroup": "adult-work",
+  "sheet": "workers-04",
+  "cell": 2,
+  "thumbnailSha256": "613a5a0b0ff35246a37841bc170434733c0cc76133b384d3091bf850d7b74195",
+  "thumbnailSizeBytes": 12102,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 228,
+      "height": 507,
+      "sha256": "6fcd3e2fa460216c6181d51a65e3ffd19862cb196c68d59378a47f5a95897e16",
+      "sizeBytes": 39166,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-workers-07"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.038364197530864196,
+    "testLocation": "barangay-hall-chamber",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "kapitana-lucia.exojoint",
+  "exojointSha256": "e754d09fcf8f834cf3136c3f2f66a60b2569f4a452d898c578d9221d9291199b",
+  "exojointSizeBytes": 131868
+}

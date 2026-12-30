@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/neighborhood-coffee-shop",
+  "kind": "location",
+  "name": "Neighborhood coffee shop",
+  "description": "Golden-hour caf\u00e9 interior with wood tables, large windows, plants, espresso counter and pastry case.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "155a2b93018ebecd6ba98db6896e378842ad78c799e9b45e2fde5c852addf4e1",
+  "sizeBytes": 89120,
+  "width": 508,
+  "height": 338,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "commerce",
+    "coffee",
+    "interior"
+  ],
+  "batch": "urban-workplaces",
+  "cell": 6,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

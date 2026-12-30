@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/college-anton",
+  "kind": "character",
+  "name": "Anton",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Young adult, tied-back longer hair, faint stubble and sand-colored shirt.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 366,
+  "height": 375,
+  "sha256": "acbfb6d7f89ace79a0a02b9ab79fa07daeee0a7448cbbdb8dbdf36802f649fb5",
+  "sizeBytes": 50834,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "youth",
+  "sheet": "youth-03",
+  "cell": 11,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "63dbc1ca235085df3733cd37d70400e6511bcc131f12679f398e113e8129500d",
+  "thumbnailSizeBytes": 11794,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 289,
+      "height": 521,
+      "sha256": "87b10d583caa0d8639636ecef4407a21c6a6d9deef5d088cd2b1f6e983e3e5b0",
+      "sizeBytes": 42990,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-youth-06"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.041272290809327844,
+    "testLocation": "neighborhood-coffee-shop",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "college-anton.exojoint",
+  "exojointSha256": "626297dda716b73dcb2d75bb836dd68f6c7d2bf160e68b8c4c7563ed506d90d6",
+  "exojointSizeBytes": 150804
+}

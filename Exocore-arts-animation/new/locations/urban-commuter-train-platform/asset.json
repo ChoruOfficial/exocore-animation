@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/urban-commuter-train-platform",
+  "kind": "location",
+  "name": "Urban commuter train platform",
+  "description": "Elevated railway platform with a silver commuter train and glowing morning skyline.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "0ba01ac5d14ca1e4bcc0e7f743e4f3b95217d05fd24f07d462e17f50c5c6b096",
+  "sizeBytes": 81594,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "transport",
+    "urban",
+    "railway"
+  ],
+  "batch": "urban-workplaces",
+  "cell": 7,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

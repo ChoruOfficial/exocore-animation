@@ -1,0 +1,5 @@
+# Original vector illustration recipes
+
+The WebP source plates in the new art catalog are used by the native ExoMotion project. This optional authoring source preserves the original illustrated geometry, perspective, foliage, surface detail and color choices. The shared cloud/foliage details come from Choru's own prior artwork, adapted with permission.
+
+These recipes are **not loaded/executed by ExoMotion**. They are included for artists and developers who want to adapt the drawings. Rendering the optional location recipe requires Python, Pillow and Inkscape. Running `locations/draw_locations.py` writes editable SVGs plus optimized WebP versions alongside that script. Native ExoMotion usage requires only the resulting WebP; no Python or Inkscape runtime is required. For the veranda, `draw_veranda.py` exposes `draw()` and `foreground()` for source artwork. Its original demo main also assumes an independently supplied Lia PNG; use the provided catalog WebP for Lia rather than attempting to regenerate a missing file.

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/neighborhood-laundromat",
+  "kind": "location",
+  "name": "Neighborhood laundromat",
+  "description": "Bright compact laundry shop with washing machines, baskets, folding table and shelves of detergent.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "13262722db3b3450d11c0fba7c14e2a5c8a233bed03db65570e36d37fd18028a",
+  "sizeBytes": 84836,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "commerce",
+    "laundry",
+    "interior"
+  ],
+  "batch": "urban-workplaces",
+  "cell": 9,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/lola-rosita",
+  "kind": "character",
+  "name": "Lola Rosita",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Older aunt, short gray curls, patterned blue top and gold earrings.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 326,
+  "height": 372,
+  "sha256": "21a9cad8ad41caad76e63b994a4e2f42773ea0b29eebd14ffc3c38065b79af19",
+  "sizeBytes": 52236,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "family",
+  "sheet": "family-01",
+  "cell": 10,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "d089985474a9913f1044865f0c800442e492b0f7709d061955e9536b18114ae3",
+  "thumbnailSizeBytes": 12626,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 278,
+      "height": 506,
+      "sha256": "88c39253b89020049471c607cd2aa78e5ee70d8be07de0c55d05785567623cc4",
+      "sizeBytes": 43860,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-family-02"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 13,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.05003772290809328,
+    "testLocation": "shaded-home-terrace",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "lola-rosita.exojoint",
+  "exojointSha256": "cc65e38d6b7e2fa5a8252e33aece3264cb4449b1a0f7d72e88eea5f09e1cdb35",
+  "exojointSizeBytes": 146274
+}

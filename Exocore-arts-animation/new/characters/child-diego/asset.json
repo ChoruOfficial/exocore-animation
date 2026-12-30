@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/child-diego",
+  "kind": "character",
+  "name": "Diego",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Twelve-year-old boy, round cheeks, gray hoodie and backpack.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 341,
+  "height": 348,
+  "sha256": "6e6942502042b5d1f1585fb2e64160dc872cf8ad45152fcaadfd51cff5beed28",
+  "sizeBytes": 44858,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "youth",
+  "sheet": "youth-03",
+  "cell": 8,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "3ec62131e51bb4b35743a1ab2bf0a27b31fc645e408e15bedae29417fbaa8bd1",
+  "thumbnailSizeBytes": 11688,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 256,
+      "height": 486,
+      "sha256": "7ae3f65e237757f8de07efdd1b0df51d4d61b0e3320aca9f4cbdedf8832befaa",
+      "sizeBytes": 37728,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-youth-06"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.04367969821673525,
+    "testLocation": "family-living-room",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "child-diego.exojoint",
+  "exojointSha256": "12d3b0ff33364b9de888430b22453c459db6274d76de4bb5f96bd0bb254ed492",
+  "exojointSizeBytes": 132749
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/sir-emil",
+  "kind": "character",
+  "name": "Sir Emil",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Adult male teacher with neat dark hair and checked collared shirt.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 286,
+  "height": 447,
+  "sha256": "a72dd4998dc119fb55eba1e0514804b16aa0f723a7d95ad8b1dc7d586a5711db",
+  "sizeBytes": 58186,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "community",
+  "sheet": "barangay-02",
+  "cell": 10,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "3a5abfe33c44c163ff851f362333253cae87ec46bae9e73d590af7da6f95d249",
+  "thumbnailSizeBytes": 10140,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 320,
+      "height": 744,
+      "sha256": "914c8a53d412e7ba92aec167698bf15eb7373668ea020f8fc952e4bcd478fcd3",
+      "sizeBytes": 68532,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-community-04"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.04532921810699588,
+    "testLocation": "school-science-laboratory",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "sir-emil.exojoint",
+  "exojointSha256": "c3267035b2afdf07837bee310c0719b2218e22c92fa8ad6788583fee98e69781",
+  "exojointSizeBytes": 223444
+}

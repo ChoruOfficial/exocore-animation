@@ -4,16 +4,16 @@
     {
       "id": "org.exocore.animation",
       "name": "Exocore Animation",
-      "description": "Original Choru campus story with a native 3D Studio cutout walk, expressive characters and editable captions.",
+      "description": "Original 60-second Choru anime story with five distinct Filipino locations, editable audio-linked mouth poses, native camera and unboxed subtitles.",
       "author": "Choru Official / Exocore Organization",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "folder": "Exocore-arts-animation",
       "thumbnail": "thumbnail.webp",
       "project": "project.zip",
       "skills": "SKILL.md",
       "archive": "template.zip",
-      "sha256": "e004de3c1ea12346d15d69e83a2084f610688300f8ac0fec941b3591891e416e",
-      "sizeBytes": 1050314
+      "sha256": "af5b4c30585e1094fa254439317457d7939059c5370d10e59158d03a614bb5e3",
+      "sizeBytes": 3370078
     }
   ]
 }

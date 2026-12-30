@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/neighborhood-internet-cafe",
+  "kind": "location",
+  "name": "Neighborhood internet caf\u00e9",
+  "description": "Local computer shop with partitioned PC stations, white chairs, fans and sunlit louvered windows.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "571557291218dbe66235989ceb057a5734e9c82fcb2f7716f81709b7a6cba4d5",
+  "sizeBytes": 80828,
+  "width": 508,
+  "height": 338,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "workplace",
+    "technology",
+    "interior"
+  ],
+  "batch": "urban-workplaces",
+  "cell": 5,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

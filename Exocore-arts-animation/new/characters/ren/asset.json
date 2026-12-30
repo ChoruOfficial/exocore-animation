@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "character/ren",
+  "kind": "character",
+  "name": "Ren",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Original Choru anime character; preserve the approved design and existing expression artwork.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 620,
+  "height": 629,
+  "sha256": "02c713333f9a9555b887fd1c2e1e513d4dbc502551c983c63d30541771e27339",
+  "sizeBytes": 55072,
+  "sourceCredit": "Original user-provided Choru Art Engine v0.13 source.",
+  "sourceKind": "transparent illustration",
+  "poses": [
+    {
+      "id": "quiet",
+      "art": "ren-quiet.webp",
+      "sha256": "02c713333f9a9555b887fd1c2e1e513d4dbc502551c983c63d30541771e27339",
+      "sizeBytes": 55072
+    },
+    {
+      "id": "speaking",
+      "art": "ren-speaking.webp",
+      "sha256": "9b5f0fb7517989b161f9acd298858f990981509d2aee4020e633be2625129107",
+      "sizeBytes": 55810
+    },
+    {
+      "id": "full",
+      "art": "ren-full.webp",
+      "sha256": "90f05a1b703a470700b673cdff764309c9e2f2b59b74fc24b40f9f277b52d0bb",
+      "sizeBytes": 49938
+    },
+    {
+      "id": "profile-arm-far",
+      "art": "profile-arm-far.webp",
+      "sha256": "8cf0d4e8002608e2e32561d653623851b72d303e54eb283eb0358f5418b8936f",
+      "sizeBytes": 19450
+    },
+    {
+      "id": "profile-leg-far",
+      "art": "profile-leg-far.webp",
+      "sha256": "32920ddd94e3c806b276ae6d514ea99bcb019fa6842a32676ead81a39609cc56",
+      "sizeBytes": 26918
+    },
+    {
+      "id": "profile-leg",
+      "art": "profile-leg.webp",
+      "sha256": "bbd3c4f1446d574deaa96dbc9042b64b14398ec8a46eb9b756e87e38ade6a7a3",
+      "sizeBytes": 29622
+    },
+    {
+      "id": "profile-torso",
+      "art": "profile-torso.webp",
+      "sha256": "a9e7321d649c66746510a5b23c98cd72f359be273e1495de66d1ceaab28eb94b",
+      "sizeBytes": 60078
+    },
+    {
+      "id": "profile-arm",
+      "art": "profile-arm.webp",
+      "sha256": "5eda2544df80467ac267b4045587e94b405ef97aa6132a3110dc741b234b844f",
+      "sizeBytes": 21952
+    }
+  ],
+  "catalogOrigin": "established original cast",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.03419067215363512,
+    "testLocation": "covered-barangay-court",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "rig_status": "native_compile_and_pose_verified",
+  "exojoint": "ren.exojoint",
+  "exojointSha256": "8734f8e10b9e36e5b42d7e3b8f3c18aed2a7264d8b396cdc6bd6585e9e49c18b",
+  "exojointSizeBytes": 168223
+}

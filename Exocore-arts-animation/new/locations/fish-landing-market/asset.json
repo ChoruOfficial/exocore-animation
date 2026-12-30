@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/fish-landing-market",
+  "kind": "location",
+  "name": "Fish landing market",
+  "description": "Municipal fishing wharf with a shaded fish table, ice chests, moored bangka and bright water.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "819b7844f1820c02039d4c48218ab48df6e1a406702be14dd601add297f9cfd3",
+  "sizeBytes": 83122,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "commerce",
+    "coastal",
+    "market"
+  ],
+  "batch": "street-transit",
+  "cell": 8,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

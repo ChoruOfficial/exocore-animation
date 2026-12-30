@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/ate-mayet",
+  "kind": "character",
+  "name": "Ate Mayet",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Young market produce vendor, ponytail and green apron, holding vegetable basket.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 289,
+  "height": 436,
+  "sha256": "98bf3c3d56dcaf515d85950998e5b5cba341ac434aeb2eccb864a79927507566",
+  "sizeBytes": 57824,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "community",
+  "sheet": "barangay-02",
+  "cell": 4,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "87929cb88fd5480c3cfc1465637a43a72b199038319b6d88e866d9d6f3c68d38",
+  "thumbnailSizeBytes": 11106,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 282,
+      "height": 552,
+      "sha256": "db057f02dcc44aeb3bc71c3656b5c3eedd1767b27b01301556e85a205bc96880",
+      "sizeBytes": 54762,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-community-03"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 13,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.038892318244170096,
+    "testLocation": "public-wet-market",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "ate-mayet.exojoint",
+  "exojointSha256": "19aff15cc1bade7ae5a5ef8a8a51fed85329fa49a1314a069c8ae6b2cc720d77",
+  "exojointSizeBytes": 151759
+}

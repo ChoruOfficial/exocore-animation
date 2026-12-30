@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "location/riverside-park",
+  "kind": "location",
+  "name": "Riverside park",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Riverbank path, bench, shade tree and distant hills.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 1600,
+  "height": 900,
+  "sha256": "898fad6ac77faa38a6a79d78f32540deda04368e66471fa2c38627017e0aaa52",
+  "sizeBytes": 193714,
+  "sourceCredit": "Original Choru-style vector drawing.",
+  "sourceKind": "illustrated location plate"
+}

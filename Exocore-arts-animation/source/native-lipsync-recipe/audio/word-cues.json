@@ -1,0 +1,1825 @@
+[
+  {
+    "shot": 0,
+    "start": 0,
+    "end": 4,
+    "speaker": "Lia",
+    "text": "Huling araw na ni Mika sa school.",
+    "words": [
+      {
+        "word": "Huling",
+        "start": 0.22,
+        "end": 0.49762,
+        "visemes": [
+          {
+            "time": 0.22,
+            "pose": "E",
+            "token": "H"
+          },
+          {
+            "time": 0.4421,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "araw",
+        "start": 0.54719,
+        "end": 0.87444,
+        "visemes": [
+          {
+            "time": 0.5472,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 0.5789,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 0.6424,
+            "pose": "E",
+            "token": "r"
+          },
+          {
+            "time": 0.6741,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 0.801,
+            "pose": "E",
+            "token": "w"
+          },
+          {
+            "time": 0.8328,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "na",
+        "start": 0.924,
+        "end": 1.15206,
+        "visemes": [
+          {
+            "time": 0.924,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 0.9557,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 1.0509,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 1.1144,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "ni",
+        "start": 1.20162,
+        "end": 1.47925,
+        "visemes": [
+          {
+            "time": 1.2016,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 1.2651,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 1.4555,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "Mika",
+        "start": 1.52881,
+        "end": 2.48075,
+        "visemes": [
+          {
+            "time": 1.5288,
+            "pose": "closed",
+            "token": "M"
+          },
+          {
+            "time": 1.6557,
+            "pose": "E",
+            "token": "i"
+          },
+          {
+            "time": 1.8144,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "sa",
+        "start": 2.53031,
+        "end": 3.26412,
+        "visemes": [
+          {
+            "time": 2.5303,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 2.5938,
+            "pose": "E",
+            "token": "s"
+          },
+          {
+            "time": 2.7842,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "school.",
+        "start": 3.31369,
+        "end": 3.76981,
+        "visemes": [
+          {
+            "time": 3.3137,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 3.3454,
+            "pose": "E",
+            "token": "s"
+          },
+          {
+            "time": 3.5675,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 3.6627,
+            "pose": "E",
+            "token": "."
+          },
+          {
+            "time": 3.6945,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 0.9916201117318436
+  },
+  {
+    "shot": 1,
+    "start": 4,
+    "end": 8,
+    "speaker": "Lia",
+    "text": "May gusto akong ibigay sa kaniya.",
+    "words": [
+      {
+        "word": "May",
+        "start": 4.22,
+        "end": 4.46,
+        "visemes": [
+          {
+            "time": 4.22,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 4.284,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 4.38,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "gusto",
+        "start": 4.51,
+        "end": 5.054,
+        "visemes": [
+          {
+            "time": 4.51,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 4.542,
+            "pose": "E",
+            "token": "g"
+          },
+          {
+            "time": 4.67,
+            "pose": "O",
+            "token": "u"
+          },
+          {
+            "time": 4.734,
+            "pose": "E",
+            "token": "s"
+          },
+          {
+            "time": 4.894,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 4.958,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "akong",
+        "start": 5.104,
+        "end": 5.434,
+        "visemes": [
+          {
+            "time": 5.128,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 5.16,
+            "pose": "E",
+            "token": "k"
+          },
+          {
+            "time": 5.192,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 5.288,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 5.32,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "ibigay",
+        "start": 5.484,
+        "end": 5.984,
+        "visemes": [
+          {
+            "time": 5.484,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 5.516,
+            "pose": "E",
+            "token": "i"
+          },
+          {
+            "time": 5.708,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 5.868,
+            "pose": "E",
+            "token": "y"
+          },
+          {
+            "time": 5.9,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "sa",
+        "start": 6.034,
+        "end": 6.774,
+        "visemes": [
+          {
+            "time": 6.034,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 6.098,
+            "pose": "E",
+            "token": "s"
+          },
+          {
+            "time": 6.29,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "kaniya.",
+        "start": 6.824,
+        "end": 7.324,
+        "visemes": [
+          {
+            "time": 6.824,
+            "pose": "E",
+            "token": "k"
+          },
+          {
+            "time": 7.272,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 1
+  },
+  {
+    "shot": 2,
+    "start": 8,
+    "end": 13,
+    "speaker": "Ren",
+    "text": "Magkikita kami ni Lia sa tindahan.",
+    "words": [
+      {
+        "word": "Magkikita",
+        "start": 8.22,
+        "end": 8.924,
+        "visemes": [
+          {
+            "time": 8.22,
+            "pose": "closed",
+            "token": "M"
+          },
+          {
+            "time": 8.38,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 8.412,
+            "pose": "E",
+            "token": "g"
+          },
+          {
+            "time": 8.796,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "kami",
+        "start": 8.974,
+        "end": 9.264,
+        "visemes": [
+          {
+            "time": 8.996,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 9.028,
+            "pose": "E",
+            "token": "k"
+          },
+          {
+            "time": 9.092,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 9.156,
+            "pose": "closed",
+            "token": "m"
+          },
+          {
+            "time": 9.22,
+            "pose": "E",
+            "token": "i"
+          }
+        ]
+      },
+      {
+        "word": "ni",
+        "start": 9.314,
+        "end": 9.574,
+        "visemes": [
+          {
+            "time": 9.314,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 9.378,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 9.538,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "Lia",
+        "start": 9.624,
+        "end": 10.456,
+        "visemes": [
+          {
+            "time": 9.624,
+            "pose": "E",
+            "token": "L"
+          },
+          {
+            "time": 9.848,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "sa",
+        "start": 10.506,
+        "end": 11.53,
+        "visemes": [
+          {
+            "time": 10.506,
+            "pose": "closed",
+            "token": "\u2581"
+          }
+        ]
+      },
+      {
+        "word": "tindahan.",
+        "start": 11.58,
+        "end": 12.07,
+        "visemes": [
+          {
+            "time": 11.58,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 11.612,
+            "pose": "E",
+            "token": "t"
+          },
+          {
+            "time": 11.9,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 11.964,
+            "pose": "E",
+            "token": "n"
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 1
+  },
+  {
+    "shot": 3,
+    "start": 13,
+    "end": 18,
+    "speaker": "Lia",
+    "text": "Ren, tulungan mo akong ibigay ito kay Mika.",
+    "words": [
+      {
+        "word": "Ren,",
+        "start": 13.22,
+        "end": 13.41,
+        "visemes": [
+          {
+            "time": 13.22,
+            "pose": "E",
+            "token": "R"
+          }
+        ]
+      },
+      {
+        "word": "tulungan",
+        "start": 13.46,
+        "end": 14.1,
+        "visemes": [
+          {
+            "time": 13.46,
+            "pose": "E",
+            "token": "t"
+          },
+          {
+            "time": 13.652,
+            "pose": "O",
+            "token": "u"
+          },
+          {
+            "time": 13.684,
+            "pose": "E",
+            "token": "l"
+          },
+          {
+            "time": 13.748,
+            "pose": "O",
+            "token": "u"
+          },
+          {
+            "time": 13.78,
+            "pose": "E",
+            "token": "g"
+          },
+          {
+            "time": 13.908,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 13.972,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 14.004,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "mo",
+        "start": 14.15,
+        "end": 14.47,
+        "visemes": [
+          {
+            "time": 14.15,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 14.31,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 14.406,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "akong",
+        "start": 14.52,
+        "end": 14.85,
+        "visemes": [
+          {
+            "time": 14.544,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 14.576,
+            "pose": "E",
+            "token": "k"
+          },
+          {
+            "time": 14.608,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 14.704,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 14.736,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "ibigay",
+        "start": 14.9,
+        "end": 15.4,
+        "visemes": [
+          {
+            "time": 14.9,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 14.932,
+            "pose": "E",
+            "token": "i"
+          },
+          {
+            "time": 15.124,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 15.284,
+            "pose": "E",
+            "token": "y"
+          },
+          {
+            "time": 15.316,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "ito",
+        "start": 15.45,
+        "end": 15.792,
+        "visemes": [
+          {
+            "time": 15.472,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 15.536,
+            "pose": "E",
+            "token": "i"
+          },
+          {
+            "time": 15.696,
+            "pose": "O",
+            "token": "o"
+          }
+        ]
+      },
+      {
+        "word": "kay",
+        "start": 15.842,
+        "end": 16.052,
+        "visemes": [
+          {
+            "time": 15.864,
+            "pose": "E",
+            "token": "k"
+          },
+          {
+            "time": 15.928,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 16.024,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "Mika.",
+        "start": 16.102,
+        "end": 16.742,
+        "visemes": [
+          {
+            "time": 16.102,
+            "pose": "closed",
+            "token": "M"
+          },
+          {
+            "time": 16.23,
+            "pose": "E",
+            "token": "i"
+          },
+          {
+            "time": 16.39,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 1
+  },
+  {
+    "shot": 4,
+    "start": 18,
+    "end": 22,
+    "speaker": "Lia",
+    "text": "Hala! Yung liham!",
+    "words": [
+      {
+        "word": "Hala!",
+        "start": 18.22,
+        "end": 18.47,
+        "visemes": [
+          {
+            "time": 18.22,
+            "pose": "E",
+            "token": "H"
+          },
+          {
+            "time": 18.316,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 18.38,
+            "pose": "E",
+            "token": "l"
+          }
+        ]
+      },
+      {
+        "word": "Yung",
+        "start": 18.52,
+        "end": 18.776,
+        "visemes": [
+          {
+            "time": 18.52,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 18.552,
+            "pose": "E",
+            "token": "Y"
+          },
+          {
+            "time": 18.648,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "liham!",
+        "start": 18.826,
+        "end": 19.402,
+        "visemes": [
+          {
+            "time": 18.826,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 18.858,
+            "pose": "E",
+            "token": "l"
+          },
+          {
+            "time": 19.242,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 1
+  },
+  {
+    "shot": 5,
+    "start": 22,
+    "end": 27,
+    "speaker": "Ren",
+    "text": "Sandali! Ako na!",
+    "words": [
+      {
+        "word": "Sandali!",
+        "start": 22.22,
+        "end": 22.95,
+        "visemes": [
+          {
+            "time": 22.22,
+            "pose": "E",
+            "token": "S"
+          },
+          {
+            "time": 22.764,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "Ako",
+        "start": 23.0,
+        "end": 23.288,
+        "visemes": [
+          {
+            "time": 23.0,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 23.032,
+            "pose": "A",
+            "token": "A"
+          },
+          {
+            "time": 23.192,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 23.224,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "na!",
+        "start": 23.338,
+        "end": 23.528,
+        "visemes": [
+          {
+            "time": 23.338,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 23.466,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 23.498,
+            "pose": "E",
+            "token": "!"
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 1
+  },
+  {
+    "shot": 6,
+    "start": 27,
+    "end": 31,
+    "speaker": "Ren",
+    "text": "Nasa park lang pala ang liham!",
+    "words": [
+      {
+        "word": "Nasa",
+        "start": 27.22,
+        "end": 27.988,
+        "visemes": [
+          {
+            "time": 27.22,
+            "pose": "E",
+            "token": "N"
+          },
+          {
+            "time": 27.636,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "park",
+        "start": 28.038,
+        "end": 28.328,
+        "visemes": [
+          {
+            "time": 28.038,
+            "pose": "closed",
+            "token": "p"
+          },
+          {
+            "time": 28.134,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 28.166,
+            "pose": "E",
+            "token": "r"
+          },
+          {
+            "time": 28.326,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "lang",
+        "start": 28.378,
+        "end": 28.598,
+        "visemes": [
+          {
+            "time": 28.378,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 28.41,
+            "pose": "E",
+            "token": "l"
+          },
+          {
+            "time": 28.538,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "pala",
+        "start": 28.648,
+        "end": 28.928,
+        "visemes": [
+          {
+            "time": 28.648,
+            "pose": "closed",
+            "token": "p"
+          },
+          {
+            "time": 28.776,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 28.84,
+            "pose": "E",
+            "token": "l"
+          },
+          {
+            "time": 28.872,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 28.904,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "ang",
+        "start": 28.978,
+        "end": 29.746,
+        "visemes": [
+          {
+            "time": 28.978,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 29.074,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 29.106,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 29.362,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "liham!",
+        "start": 29.796,
+        "end": 30.052,
+        "visemes": [
+          {
+            "time": 29.796,
+            "pose": "E",
+            "token": "l"
+          },
+          {
+            "time": 29.988,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 1
+  },
+  {
+    "shot": 7,
+    "start": 31,
+    "end": 36,
+    "speaker": "Lia",
+    "text": "Salamat, Ren! Andoon si Mika sa gate.",
+    "words": [
+      {
+        "word": "Salamat,",
+        "start": 31.22,
+        "end": 32.04,
+        "visemes": [
+          {
+            "time": 31.22,
+            "pose": "E",
+            "token": "S"
+          },
+          {
+            "time": 31.54,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "Ren!",
+        "start": 32.09,
+        "end": 32.26,
+        "visemes": [
+          {
+            "time": 32.09,
+            "pose": "E",
+            "token": "R"
+          }
+        ]
+      },
+      {
+        "word": "Andoon",
+        "start": 32.31,
+        "end": 32.69,
+        "visemes": [
+          {
+            "time": 32.332,
+            "pose": "A",
+            "token": "A"
+          },
+          {
+            "time": 32.364,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 32.524,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 32.652,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "si",
+        "start": 32.74,
+        "end": 33.56,
+        "visemes": [
+          {
+            "time": 32.74,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 32.804,
+            "pose": "E",
+            "token": "s"
+          },
+          {
+            "time": 32.996,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "Mika",
+        "start": 33.61,
+        "end": 34.57,
+        "visemes": [
+          {
+            "time": 33.61,
+            "pose": "closed",
+            "token": "M"
+          },
+          {
+            "time": 33.738,
+            "pose": "E",
+            "token": "i"
+          },
+          {
+            "time": 33.898,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "sa",
+        "start": 34.62,
+        "end": 35.36,
+        "visemes": [
+          {
+            "time": 34.62,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 34.684,
+            "pose": "E",
+            "token": "s"
+          },
+          {
+            "time": 34.876,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "gate.",
+        "start": 35.41,
+        "end": 35.68,
+        "visemes": [
+          {
+            "time": 35.41,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 35.442,
+            "pose": "E",
+            "token": "g"
+          },
+          {
+            "time": 35.506,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 35.602,
+            "pose": "E",
+            "token": "."
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 1
+  },
+  {
+    "shot": 8,
+    "start": 36,
+    "end": 41,
+    "speaker": "Mika",
+    "text": "Akala ko hindi na kayo darating.",
+    "words": [
+      {
+        "word": "Akala",
+        "start": 36.22,
+        "end": 36.57,
+        "visemes": [
+          {
+            "time": 36.22,
+            "pose": "A",
+            "token": "A"
+          },
+          {
+            "time": 36.38,
+            "pose": "E",
+            "token": "k"
+          },
+          {
+            "time": 36.444,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 36.476,
+            "pose": "E",
+            "token": "l"
+          },
+          {
+            "time": 36.54,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "ko",
+        "start": 36.62,
+        "end": 37.004,
+        "visemes": [
+          {
+            "time": 36.62,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 36.684,
+            "pose": "E",
+            "token": "k"
+          },
+          {
+            "time": 36.812,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 36.94,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "hindi",
+        "start": 37.054,
+        "end": 37.374,
+        "visemes": [
+          {
+            "time": 37.054,
+            "pose": "E",
+            "token": "h"
+          },
+          {
+            "time": 37.342,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "na",
+        "start": 37.424,
+        "end": 37.644,
+        "visemes": [
+          {
+            "time": 37.424,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 37.488,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 37.584,
+            "pose": "A",
+            "token": "a"
+          }
+        ]
+      },
+      {
+        "word": "kayo",
+        "start": 37.694,
+        "end": 37.974,
+        "visemes": [
+          {
+            "time": 37.694,
+            "pose": "E",
+            "token": "k"
+          },
+          {
+            "time": 37.822,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 37.886,
+            "pose": "E",
+            "token": "y"
+          },
+          {
+            "time": 37.95,
+            "pose": "O",
+            "token": "o"
+          }
+        ]
+      },
+      {
+        "word": "darating.",
+        "start": 38.024,
+        "end": 38.614,
+        "visemes": [
+          {
+            "time": 38.024,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 38.056,
+            "pose": "E",
+            "token": "d"
+          },
+          {
+            "time": 38.184,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 38.216,
+            "pose": "E",
+            "token": "r"
+          },
+          {
+            "time": 38.312,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 38.376,
+            "pose": "E",
+            "token": "t"
+          },
+          {
+            "time": 38.568,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 1
+  },
+  {
+    "shot": 9,
+    "start": 41,
+    "end": 46,
+    "speaker": "Ren",
+    "text": "Para sa iyo. Galing sa amin ni Lia.",
+    "words": [
+      {
+        "word": "Para",
+        "start": 41.22,
+        "end": 41.6,
+        "visemes": [
+          {
+            "time": 41.242,
+            "pose": "closed",
+            "token": "P"
+          },
+          {
+            "time": 41.338,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 41.37,
+            "pose": "E",
+            "token": "r"
+          },
+          {
+            "time": 41.498,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 41.594,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "sa",
+        "start": 41.65,
+        "end": 42.674,
+        "visemes": [
+          {
+            "time": 41.65,
+            "pose": "closed",
+            "token": "\u2581"
+          }
+        ]
+      },
+      {
+        "word": "iyo.",
+        "start": 42.724,
+        "end": 43.012,
+        "visemes": [
+          {
+            "time": 42.724,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 42.756,
+            "pose": "E",
+            "token": "i"
+          },
+          {
+            "time": 42.884,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 42.916,
+            "pose": "E",
+            "token": "."
+          },
+          {
+            "time": 42.948,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "Galing",
+        "start": 43.062,
+        "end": 43.332,
+        "visemes": [
+          {
+            "time": 43.062,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 43.094,
+            "pose": "E",
+            "token": "G"
+          },
+          {
+            "time": 43.19,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 43.222,
+            "pose": "E",
+            "token": "l"
+          },
+          {
+            "time": 43.286,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "sa",
+        "start": 43.382,
+        "end": 44.406,
+        "visemes": [
+          {
+            "time": 43.382,
+            "pose": "closed",
+            "token": "\u2581"
+          }
+        ]
+      },
+      {
+        "word": "amin",
+        "start": 44.456,
+        "end": 44.806,
+        "visemes": [
+          {
+            "time": 44.456,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 44.552,
+            "pose": "closed",
+            "token": "m"
+          },
+          {
+            "time": 44.616,
+            "pose": "E",
+            "token": "i"
+          },
+          {
+            "time": 44.776,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "ni",
+        "start": 44.856,
+        "end": 45.116,
+        "visemes": [
+          {
+            "time": 44.856,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 44.92,
+            "pose": "E",
+            "token": "n"
+          },
+          {
+            "time": 45.08,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "Lia.",
+        "start": 45.166,
+        "end": 45.454,
+        "visemes": [
+          {
+            "time": 45.166,
+            "pose": "closed",
+            "token": "\u2581"
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 1
+  },
+  {
+    "shot": 10,
+    "start": 52,
+    "end": 56,
+    "speaker": "Mika",
+    "text": "Kahit malayo, magkaibigan pa rin tayo.",
+    "words": [
+      {
+        "word": "Kahit",
+        "start": 52.22,
+        "end": 52.46519,
+        "visemes": [
+          {
+            "time": 52.22,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 52.2514,
+            "pose": "E",
+            "token": "K"
+          },
+          {
+            "time": 52.3455,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 52.3769,
+            "pose": "E",
+            "token": "h"
+          },
+          {
+            "time": 52.4397,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "malayo,",
+        "start": 52.51425,
+        "end": 53.338,
+        "visemes": [
+          {
+            "time": 52.5142,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 52.6712,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 52.8908,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "magkaibigan",
+        "start": 53.38706,
+        "end": 54.22062,
+        "visemes": [
+          {
+            "time": 53.4086,
+            "pose": "closed",
+            "token": "m"
+          },
+          {
+            "time": 53.5028,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 53.5342,
+            "pose": "E",
+            "token": "k"
+          },
+          {
+            "time": 53.7538,
+            "pose": "closed",
+            "token": "b"
+          },
+          {
+            "time": 53.848,
+            "pose": "E",
+            "token": "i"
+          },
+          {
+            "time": 54.1304,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "pa",
+        "start": 54.26969,
+        "end": 55.05419,
+        "visemes": [
+          {
+            "time": 54.2697,
+            "pose": "closed",
+            "token": "p"
+          },
+          {
+            "time": 54.3952,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 54.458,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "rin",
+        "start": 55.10325,
+        "end": 55.45631,
+        "visemes": [
+          {
+            "time": 55.1033,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 55.166,
+            "pose": "E",
+            "token": "r"
+          },
+          {
+            "time": 55.3543,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "tayo.",
+        "start": 55.50538,
+        "end": 55.77013,
+        "visemes": [
+          {
+            "time": 55.5269,
+            "pose": "E",
+            "token": "t"
+          },
+          {
+            "time": 55.6211,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 55.6839,
+            "pose": "E",
+            "token": "y"
+          },
+          {
+            "time": 55.7152,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 55.7466,
+            "pose": "E",
+            "token": "."
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 0.9806629834254144
+  },
+  {
+    "shot": 11,
+    "start": 56,
+    "end": 60,
+    "speaker": "Mika",
+    "text": "Kita tayo ulit.",
+    "words": [
+      {
+        "word": "Kita",
+        "start": 56.22,
+        "end": 56.6,
+        "visemes": [
+          {
+            "time": 56.244,
+            "pose": "E",
+            "token": "K"
+          },
+          {
+            "time": 56.5,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 56.564,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "tayo",
+        "start": 56.65,
+        "end": 57.03,
+        "visemes": [
+          {
+            "time": 56.672,
+            "pose": "closed",
+            "token": "\u2581"
+          },
+          {
+            "time": 56.704,
+            "pose": "E",
+            "token": "t"
+          },
+          {
+            "time": 56.768,
+            "pose": "A",
+            "token": "a"
+          },
+          {
+            "time": 56.864,
+            "pose": "E",
+            "token": "y"
+          },
+          {
+            "time": 56.928,
+            "pose": "O",
+            "token": "o"
+          },
+          {
+            "time": 57.024,
+            "pose": "closed",
+            "token": "<eos>"
+          }
+        ]
+      },
+      {
+        "word": "ulit.",
+        "start": 57.08,
+        "end": 57.4,
+        "visemes": [
+          {
+            "time": 57.08,
+            "pose": "O",
+            "token": "u"
+          },
+          {
+            "time": 57.304,
+            "pose": "E",
+            "token": "l"
+          }
+        ]
+      }
+    ],
+    "speed_ratio": 1
+  }
+]

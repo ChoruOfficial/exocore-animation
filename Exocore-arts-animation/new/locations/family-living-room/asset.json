@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/family-living-room",
+  "kind": "location",
+  "name": "Family living room",
+  "description": "Sunlit Filipino family sala with woven sofa, pale green walls, TV console, indoor plants and rattan table.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "532400ac800097da3e6b57c077e8086913e69c67553175510004255f10df213d",
+  "sizeBytes": 81332,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "home",
+    "interior",
+    "day"
+  ],
+  "batch": "home-civic",
+  "cell": 1,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

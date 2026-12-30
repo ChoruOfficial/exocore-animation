@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/kuya-rodel",
+  "kind": "character",
+  "name": "Kuya Rodel",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Young adult bicycle courier with backwards cap, dark windbreaker and backpack.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 305,
+  "height": 447,
+  "sha256": "9dce9a297d43f2ad1e9959e32ca04505b7cf149ca222ee0b468cbf359ca0b72e",
+  "sizeBytes": 52258,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "community",
+  "sheet": "barangay-02",
+  "cell": 11,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "63aa9523da8c908f71a838c5acbfa1882dff8b999a05b2c8232563c0002ba95c",
+  "thumbnailSizeBytes": 9466,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 329,
+      "height": 759,
+      "sha256": "32471f58c6b2bda0dfb5b5a786c59170f25af1b7eb6caf050b349f9baa381408",
+      "sizeBytes": 70520,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-community-04"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.04524691358024691,
+    "testLocation": "barangay-residential-lane",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "kuya-rodel.exojoint",
+  "exojointSha256": "c27912c80ecb695bd9bcaf1f441e5b42e87d3e2a84a7141ade010ce6a5f66ba8",
+  "exojointSizeBytes": 231829
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/pinsan-joel",
+  "kind": "character",
+  "name": "Pinsan Joel",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Teen cousin boy, dark tousled hair, sand overshirt and a backpack.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 328,
+  "height": 374,
+  "sha256": "61c982ea02996f0ccf71504b2d5d175f4d3f9b27e4b234c2317bff5919e89aea",
+  "sizeBytes": 40450,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "family",
+  "sheet": "family-01",
+  "cell": 11,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "d22aed67be7076f35c3475809c7ac1811339d2f7d8cd02ea1470c1c8c14bde1e",
+  "thumbnailSizeBytes": 10152,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 260,
+      "height": 518,
+      "sha256": "8bae86b85608a171746f1fa817efa675717dfbf015bc1f636a9c503a30fa711a",
+      "sizeBytes": 41890,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-family-02"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.043521947873799725,
+    "testLocation": "bus-jeepney-terminal",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "pinsan-joel.exojoint",
+  "exojointSha256": "1d33cbf27c73bba65dcc78b37c82cd513b8f3b6fccabd8218e0143c773811204",
+  "exojointSizeBytes": 146390
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/stone-riverbank-path",
+  "kind": "location",
+  "name": "Stone riverbank path",
+  "description": "Sunlit stone pathway alongside a jungle river with a small canoe and rounded river rocks.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "44448cb67044d2e86db43d260e1218bdc9d25998ba1c2f5cb5aa02bef655334a",
+  "sizeBytes": 104304,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "nature",
+    "river",
+    "outdoor"
+  ],
+  "batch": "nature-countryside",
+  "cell": 7,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

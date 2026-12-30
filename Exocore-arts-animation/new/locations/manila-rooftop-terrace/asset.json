@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/manila-rooftop-terrace",
+  "kind": "location",
+  "name": "Manila rooftop terrace",
+  "description": "Rooftop laundry terrace at sunset with potted flowers, water tank, hanging clothes and distant towers.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "2e8271eb38e49895a5abeb83f7fb0779c2ad8dc2fc3abd8c7068f5136499abe6",
+  "sizeBytes": 92326,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "urban",
+    "home",
+    "sunset"
+  ],
+  "batch": "urban-workplaces",
+  "cell": 8,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

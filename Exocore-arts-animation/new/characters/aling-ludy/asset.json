@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/aling-ludy",
+  "kind": "character",
+  "name": "Aling Ludy",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Middle-aged sari-sari shopkeeper, dark bun, floral blouse and red apron.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 299,
+  "height": 423,
+  "sha256": "cf9bb4f19266d6f5686392c3cfc2c2702af5dc168f2b22036ebc0bccd1ff24fa",
+  "sizeBytes": 53356,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "community",
+  "sheet": "barangay-02",
+  "cell": 1,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "9e300318b4737fafc293383d810803d785917c3ea15e7b7147eb441ae730cb8f",
+  "thumbnailSizeBytes": 10868,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 280,
+      "height": 514,
+      "sha256": "ea8b58308a700c588080d743ed67f9a1e5e98a3656e8d0ebc414ae61eaf65c79",
+      "sizeBytes": 45110,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-family-02"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 13,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.04304869684499314,
+    "testLocation": "barangay-residential-lane",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "aling-ludy.exojoint",
+  "exojointSha256": "5c6a365be90c838f75f869f60598a2e2e9062d7e9a6e34487cdf0db870bfb631",
+  "exojointSizeBytes": 149972
+}

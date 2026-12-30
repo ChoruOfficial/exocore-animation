@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/college-ella",
+  "kind": "character",
+  "name": "Ella",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Young adult, short curly hair, olive collared shirt and white headphones.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 328,
+  "height": 370,
+  "sha256": "dd528ba6129be0d4c2bb5597ce8d73cb2bce65b373f5002771daf5f0ea170b67",
+  "sizeBytes": 52184,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "youth",
+  "sheet": "youth-03",
+  "cell": 12,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "cca2826eb3010d9e9c40219380a4025d97ccbd1d1de93a3d76a471fc7fbf4975",
+  "thumbnailSizeBytes": 11944,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 264,
+      "height": 508,
+      "sha256": "cae1e1f3a881b1d9f5fb40f8d605f5d27902514be2bb79e7fd4bb5304bc42254",
+      "sizeBytes": 41378,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-youth-06"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.03787722908093279,
+    "testLocation": "community-reading-center",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "college-ella.exojoint",
+  "exojointSha256": "a8e1739ff632de27e073223374c6dff82822543be86cd1a2711239495d356622",
+  "exojointSizeBytes": 136198
+}

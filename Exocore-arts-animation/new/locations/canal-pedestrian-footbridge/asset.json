@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/canal-pedestrian-footbridge",
+  "kind": "location",
+  "name": "Canal pedestrian footbridge",
+  "description": "Roofed green-railed footbridge over a quiet urban canal with houses and tropical trees.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "09b4473cbc03f4b3720b88fb0e8bdcca1b9864aef041e0849abd17640f228e6d",
+  "sizeBytes": 93430,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "transport",
+    "bridge",
+    "outdoor"
+  ],
+  "batch": "street-transit",
+  "cell": 9,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

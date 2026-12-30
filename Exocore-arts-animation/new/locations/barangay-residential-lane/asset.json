@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/barangay-residential-lane",
+  "kind": "location",
+  "name": "Barangay residential lane",
+  "description": "Warm residential street with a parked tricycle, garden walls, bougainvillea, utility cables and concrete homes.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "68e40de15951d928b8151e6a85cc5aab98fb5d822193d2fdd05d77a936ba8363",
+  "sizeBytes": 99048,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "street",
+    "barangay",
+    "day"
+  ],
+  "batch": "street-transit",
+  "cell": 1,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

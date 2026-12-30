@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/mang-efren",
+  "kind": "character",
+  "name": "Mang Efren",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Elderly fisherman, gray stubble, woven straw hat and fishing rope.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 312,
+  "height": 438,
+  "sha256": "7591ef3b7bc86215db626332c36d4db26c53f05ff261315676c504517f019b40",
+  "sizeBytes": 72952,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "community",
+  "sheet": "barangay-02",
+  "cell": 3,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "e0fe66aab5903b3ffa9540e87b9dbcbe2514e4f584ab06a5be39d982ba4a0044",
+  "thumbnailSizeBytes": 12470,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 302,
+      "height": 557,
+      "sha256": "f69bbff8858895338677efb7495ac17f7402843f15fcd32b4009553d6c214f5f",
+      "sizeBytes": 58328,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-community-03"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.044348422496570644,
+    "testLocation": "fish-landing-market",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "mang-efren.exojoint",
+  "exojointSha256": "4168d0559811577bb0d9d2a4c408703dd40de723e2d45522bd6885357f0e32fd",
+  "exojointSizeBytes": 182657
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/luzon-rice-terraces",
+  "kind": "location",
+  "name": "Luzon rice terraces",
+  "description": "Stepped emerald rice terraces with water-filled paddy plots and misty mountain ridges.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "915afb9c1e5d231d79a42eeb8f10cf2188bd69d07e0afa120cd45be1835a1e9c",
+  "sizeBytes": 101616,
+  "width": 508,
+  "height": 338,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "nature",
+    "rural",
+    "agriculture"
+  ],
+  "batch": "nature-countryside",
+  "cell": 4,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/rural-vegetable-farm",
+  "kind": "location",
+  "name": "Rural vegetable farm",
+  "description": "Cultivated eggplant, leafy vegetables and tomatoes with a bahay kubo and dirt garden path.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "97300ad6e2260198df93761d42e6d0e2861c45a5eb5f79b3f3a90ce1f9f11582",
+  "sizeBytes": 110338,
+  "width": 508,
+  "height": 338,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "rural",
+    "agriculture",
+    "farm"
+  ],
+  "batch": "nature-countryside",
+  "cell": 5,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

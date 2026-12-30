@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/student-karina",
+  "kind": "character",
+  "name": "Karina",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Athletic teenage schoolgirl, high ponytail, white blouse and navy school vest.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 324,
+  "height": 344,
+  "sha256": "601581e74f9d0402c7ba9c454706cfc4370d0252d2b97b597b62e648490bb8d8",
+  "sizeBytes": 52250,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "youth",
+  "sheet": "youth-03",
+  "cell": 2,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "a268abeeed87af1cb47bac2794bb79cb0291970bf230566cb8513b101c686ccc",
+  "thumbnailSizeBytes": 14450,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 225,
+      "height": 516,
+      "sha256": "31ed7e61074c035fda132529c574aacd2fa4d4ac34e9dac763cf63b46befce3a",
+      "sizeBytes": 40284,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-youth-05"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 13,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.03969821673525377,
+    "testLocation": "covered-barangay-court",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "student-karina.exojoint",
+  "exojointSha256": "d041d374d2c94326e930e688b082243689d03ba48b782d5abb77ed153e363452",
+  "exojointSizeBytes": 124067
+}

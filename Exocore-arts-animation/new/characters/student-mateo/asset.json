@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "character/student-mateo",
+  "kind": "character",
+  "name": "Mateo",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Quiet male student, tousled hair and glasses, plain white collared shirt.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 324,
+  "height": 353,
+  "sha256": "4f65d83cac3752ea9bf6a0994480a9b72f15aa37fa088a76a9696026e826d39a",
+  "sizeBytes": 40176,
+  "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
+  "sourceKind": "transparent half-body concept reference",
+  "reviewStatus": "reviewed by owner; approved for public publication",
+  "roleGroup": "youth",
+  "sheet": "youth-03",
+  "cell": 3,
+  "rig_status": "native_compile_and_pose_verified",
+  "thumbnailSha256": "d3c4fa7c8caa770185f64894f01a30d8079f1dae94232d76c3687f8821b02102",
+  "thumbnailSizeBytes": 10030,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 237,
+      "height": 518,
+      "sha256": "6052f30b347b470ae689849d3747459f420585a0dfe460dc301ba5faa529c6fe",
+      "sizeBytes": 37040,
+      "sourceKind": "identity-preserving transparent full-body companion concept for manual cutout segmentation",
+      "rig_status": "not_rigged",
+      "reviewStatus": "awaiting_owner_visual_approval",
+      "sourceSheet": "companion-youth-05"
+    }
+  ],
+  "catalogOrigin": "new review library",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.038103566529492455,
+    "testLocation": "covered-barangay-court",
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  },
+  "exojoint": "student-mateo.exojoint",
+  "exojointSha256": "fcfeebec3a2366600583cbc8df1e159515fa429616d441a7bdb83e05a5c9dd0e",
+  "exojointSizeBytes": 125859
+}

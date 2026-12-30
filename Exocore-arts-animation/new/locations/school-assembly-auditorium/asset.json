@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/school-assembly-auditorium",
+  "kind": "location",
+  "name": "School assembly auditorium",
+  "description": "Assembly hall with lectern, stage, red curtain, Philippine flag and chairs under steel roof.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "47d5b2b3e80285afdb9dc630bdb72f80ed8d412fd8d2fd3611bcd3d19c5c1db8",
+  "sizeBytes": 79322,
+  "width": 508,
+  "height": 338,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "education",
+    "assembly",
+    "interior"
+  ],
+  "batch": "school-civic",
+  "cell": 5,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/jungle-waterfall",
+  "kind": "location",
+  "name": "Jungle waterfall",
+  "description": "Hidden tropical waterfall and turquoise pool surrounded by lush rocks, ferns and vines.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "89aa2d2fb6e6e1e0fff2ecdb32cfc6b115eb3e9975c76b686ed71cf4cea4f45a",
+  "sizeBytes": 104826,
+  "width": 508,
+  "height": 337,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "nature",
+    "forest",
+    "water"
+  ],
+  "batch": "nature-countryside",
+  "cell": 3,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}

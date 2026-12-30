@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "location/barangay-street",
+  "kind": "location",
+  "name": "Barangay street",
+  "author": "Choru Official / Exocore Organization",
+  "version": "1.0.0",
+  "description": "Residential lane with houses, palms, tricycle and overhead lines.",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "width": 1600,
+  "height": 900,
+  "sha256": "e407e608b563ad63fe26a70d054f4b29dc823712c34e9192f47b282895ade763",
+  "sizeBytes": 153334,
+  "sourceCredit": "Original Choru-style vector drawing.",
+  "sourceKind": "illustrated location plate"
+}

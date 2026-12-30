@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "location/school-canteen",
+  "kind": "location",
+  "name": "School canteen",
+  "description": "Open airy canteen with food display counter, long tables, flower garden and bright covered dining area.",
+  "author": "Exocore Organization / Choru Official",
+  "art": "art.webp",
+  "thumbnail": "thumbnail.webp",
+  "sha256": "dedc5795aa9dc233e4492607f89b164131b9b766a4ee62285e1a07081e7c7175",
+  "sizeBytes": 91564,
+  "width": 508,
+  "height": 338,
+  "sourceKind": "Original AI-generated Philippine anime environment concept reference; cropped cell of a unified nine-panel design sheet, not a 3D model or full-resolution production plate.",
+  "sourceCredit": "Generated for Choru reference library using original Choru environment artwork as style reference.",
+  "tags": [
+    "education",
+    "food",
+    "interior"
+  ],
+  "batch": "school-civic",
+  "cell": 4,
+  "catalogOrigin": "new review library",
+  "reviewStatus": "reviewed by owner; approved for public publication"
+}
