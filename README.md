@@ -4,7 +4,7 @@ A catalog of individually downloadable, native ExoMotion templates. Each entry i
 
 ## Templates
 
-- [Ang Ilaw sa Dulo ng Daan](Ang-Ilaw-sa-Dulo-ng-Daan/README.md): native 3D story starter, optional 60-shot editable collection, reusable worlds and complete ten-minute preview.
+- [Exocore 3D Animation](Ang-Ilaw-sa-Dulo-ng-Daan/README.md): native 3D story starter, optional 60-shot editable collection, reusable worlds and complete ten-minute preview.
 
 - [Exocore Animation](Exocore-arts-animation/README.md): original Choru campus animation adapted to editable native 3D Studio.
 

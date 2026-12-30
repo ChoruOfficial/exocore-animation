@@ -1,12 +1,12 @@
 ---
-name: ang-ilaw-3d-story
+name: exocore-3d-animation
 description: Author original native ExoMotion 3D animated stories with expressive articulated characters, Filipino worlds and intentional camera staging.
-version: "1.0.0"
+version: "1.0.1"
 author: Choru Official / Exocore Organization
 template_id: org.exocore.ang-ilaw
 ---
-# Ang Ilaw sa Dulo ng Daan
-This is a native 3D story template, separate from the original 2D Choru animation catalog. The downloaded project is the editable eight-second opening scene; the full 10-minute story comprises 60 separate editable projects, available on demand in the four companion shot archives. Do not concatenate all scenes into one large project on low-memory devices.
+# Exocore 3D Animation
+The sample film is Ang Ilaw sa Dulo ng Daan. This is a native 3D story template, separate from the original 2D Choru animation catalog. The downloaded project is the editable eight-second opening scene; the full 10-minute story comprises 60 separate editable projects, available on demand in the four companion shot archives. Do not concatenate all scenes into one large project on low-memory devices.
 
 ## Native editing workflow
 1. Ask for the story, length, characters, locations, language, and aspect ratio only when unspecified. Do not replace an existing project to continue it.

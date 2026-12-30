@@ -17,17 +17,17 @@
     },
     {
       "id": "org.exocore.ang-ilaw",
-      "name": "Ang Ilaw sa Dulo ng Daan",
-      "description": "Original 10-minute Filipino native 3D story; editable opening template with optional 60-shot project collection, 9 worlds and 8 character designs.",
+      "name": "Exocore 3D Animation",
+      "description": "Reusable native 3D character animation and Filipino world template, including an editable starter and optional 60-shot sample story.",
       "author": "Choru Official / Exocore Organization",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "folder": "Ang-Ilaw-sa-Dulo-ng-Daan",
       "thumbnail": "thumbnail.webp",
       "project": "project.zip",
       "skills": "SKILL.md",
       "archive": "template.zip",
-      "sha256": "7a5c63d234a8477efd4ebd90cd5a111cac9aa808338df06d6e87f64923c051c9",
-      "sizeBytes": 667258
+      "sha256": "e70dbafe2e25a6b4fbe89ae1b737b7c8419953ecd6270d01bc2b1707857fd35b",
+      "sizeBytes": 693624
     }
   ]
 }

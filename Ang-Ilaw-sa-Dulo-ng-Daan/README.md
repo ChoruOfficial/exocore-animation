@@ -1,7 +1,7 @@
-# Ang Ilaw sa Dulo ng Daan
-**Exocore Organization / Choru Official • v1.0.0**
+# Exocore 3D Animation
+**Exocore Organization / Choru Official • v1.0.1**
 
-A ten-minute original Filipino animated story about Jun and Tatay Ben building a useful light for their barangay. Native ExoMotion 3D with 60 shots and nine distinct sets.
+The example film, **Ang Ilaw sa Dulo ng Daan**, is a ten-minute original Filipino animated story about Jun and Tatay Ben building a useful light for their barangay. Native ExoMotion 3D with 60 shots and nine distinct sets.
 
 ## Download
 - [Starter template](template.zip): small, independently editable first scene, thumbnail and guide.
