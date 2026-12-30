@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "templates": [
+    {
+      "id": "org.exocore.animation",
+      "name": "Exocore Animation",
+      "description": "Original Choru campus story with a native 3D Studio cutout walk, expressive characters and editable captions.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Exocore-arts-animation",
+      "thumbnail": "thumbnail.webp",
+      "project": "project.zip",
+      "skills": "SKILL.md",
+      "archive": "template.zip",
+      "sha256": "e004de3c1ea12346d15d69e83a2084f610688300f8ac0fec941b3591891e416e",
+      "sizeBytes": 1050314
+    }
+  ]
+}

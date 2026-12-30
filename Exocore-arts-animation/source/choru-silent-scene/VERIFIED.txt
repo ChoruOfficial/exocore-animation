@@ -1,0 +1,2 @@
+Byte-identical rerender
+Validated with Node.js 24.24.0 and FFmpeg 7.1.6, 324 frames, duration 13.5 seconds. Existing locked dependencies used.

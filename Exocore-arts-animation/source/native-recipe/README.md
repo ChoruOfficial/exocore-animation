@@ -1,0 +1,2 @@
+# Native authoring recipe
+For developers only: set EXOMOTION_BINARY to your local official ExoMotion desktop executable and run python3 build_native.py. The packaged project does not require Python, Node.js, a compiler, or the original Choru engine. This script uses Python's standard library as an MCP client, with all scene construction, rendering, project ZIP export/import, and preview checks performed by the actual native application. It creates a separate native-session/ and native-template-output/ locally. Never point these at an existing project.

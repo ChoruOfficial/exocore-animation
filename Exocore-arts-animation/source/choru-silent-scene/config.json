@@ -1,0 +1,14 @@
+{
+  "width": 768,
+  "height": 960,
+  "background": "#ffffff",
+  "stroke": "#29272b",
+  "strokeWidth": 2.5,
+  "maxPaths": 10000,
+  "maxInputBytes": 4000000,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  }
+}
