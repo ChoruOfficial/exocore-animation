@@ -1,0 +1,1697 @@
+{
+  "title": "Ang Ilaw sa Dulo ng Daan",
+  "story_seconds": 600,
+  "native_cel_fps": 12,
+  "native_decoded_frames": 7200,
+  "delivery_fps": 24,
+  "delivery_decoded_frames": 14400,
+  "delivery_dimensions": [
+    360,
+    640
+  ],
+  "audio_streams": 0,
+  "source": "60 actual native ExoMotion MCP exports with coherent editable mesh scenes; every native frame is repeated once for 24 fps playback",
+  "all_seconds_review_samples": 600,
+  "minimum_central_rgb_stddev": 24.291929244995117,
+  "suspected_blank_seconds": [],
+  "shots": [
+    {
+      "index": 1,
+      "seconds": 8,
+      "native_frames": 96,
+      "native_fps": 12,
+      "world": "porch",
+      "cast": [
+        "CHILD",
+        "FATHER"
+      ],
+      "focus": "wide",
+      "key_edits": 346,
+      "plant_max_error_source_units": 3.471587394339382e-07,
+      "project": "project-1798662629503671080-7-2",
+      "seconds_to_render": 36.15384096699927,
+      "sha256": "ba0b331bf8905489f904fd54bf1153582197035fdbe0c61e3c6ccebc8191365c",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "index": 2,
+      "seconds": 12,
+      "native_frames": 144,
+      "native_fps": 12,
+      "world": "porch",
+      "cast": [
+        "CHILD",
+        "FATHER"
+      ],
+      "focus": "FATHER",
+      "key_edits": 94,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662653572600443-22-2",
+      "seconds_to_render": 92.72168476800107,
+      "sha256": "33633ddede114918f9e80bdb32a646bc07af479a85a09974560e86002e031562",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "12.000000",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "index": 3,
+      "seconds": 7,
+      "native_frames": 84,
+      "native_fps": 12,
+      "world": "home",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "FATHER"
+      ],
+      "focus": "CHILD",
+      "key_edits": 107,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662653580867115-23-2",
+      "seconds_to_render": 36.68017791100101,
+      "sha256": "e83bfbb42505be84e4e57933d36b419b832944c7ff3e776af906a5a3921dd41d",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "7.000000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "index": 4,
+      "seconds": 11,
+      "native_frames": 132,
+      "native_fps": 12,
+      "world": "home",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "FATHER"
+      ],
+      "focus": "MOTHER",
+      "key_edits": 109,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662653597622487-26-2",
+      "seconds_to_render": 63.94887995799945,
+      "sha256": "16bc1b4623fa5d829bf78118d9ec75079f3903d6cc0eacc0106e1ec697be5c55",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "11.000000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "index": 5,
+      "seconds": 9,
+      "native_frames": 108,
+      "native_fps": 12,
+      "world": "home",
+      "cast": [
+        "CHILD",
+        "MOTHER"
+      ],
+      "focus": "book",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662653564793853-24-2",
+      "seconds_to_render": 39.15402239299874,
+      "sha256": "ee3fd9fa20e5e24ca450ee18e39ee837a97ddb28769705d3486536a323c80fc4",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "9.000000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "index": 6,
+      "seconds": 13,
+      "native_frames": 156,
+      "native_fps": 12,
+      "world": "porch",
+      "cast": [
+        "CHILD",
+        "FATHER"
+      ],
+      "focus": "wide",
+      "key_edits": 384,
+      "plant_max_error_source_units": 3.471587394339382e-07,
+      "project": "project-1798662653648043298-25-2",
+      "seconds_to_render": 62.754889407999144,
+      "sha256": "6c22587cf1929b1b2d505e690db7caa5faa509889ff042e8399ca47c8632adb0",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "13.000000",
+        "nb_read_frames": "156"
+      }
+    },
+    {
+      "index": 7,
+      "seconds": 9,
+      "native_frames": 108,
+      "native_fps": 12,
+      "world": "school",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER"
+      ],
+      "focus": "wide",
+      "key_edits": 365,
+      "plant_max_error_source_units": 2.0943453566848105e-07,
+      "project": "project-1798662699050894021-105-2",
+      "seconds_to_render": 30.640299541000786,
+      "sha256": "f831064715b800df62b67b9d5e4421f70be5773b060847c9201829108660922f",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "9.000000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "index": 8,
+      "seconds": 11,
+      "native_frames": 132,
+      "native_fps": 12,
+      "world": "class",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER"
+      ],
+      "focus": "TEACHER",
+      "key_edits": 109,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662700191206940-109-2",
+      "seconds_to_render": 55.09819045699987,
+      "sha256": "2dd2688198ab62109c3811163ed54207d87c1f4a1509e1c1e3908756ac377f08",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "11.000000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "index": 9,
+      "seconds": 8,
+      "native_frames": 96,
+      "native_fps": 12,
+      "world": "class",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER"
+      ],
+      "focus": "CHILD",
+      "key_edits": 101,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662726271344372-143-2",
+      "seconds_to_render": 44.358188600001085,
+      "sha256": "371d02bf390cf1c6f18746721e6ef9d1f9900ea2a2faab075f109d2d1131cb4c",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "index": 10,
+      "seconds": 12,
+      "native_frames": 144,
+      "native_fps": 12,
+      "world": "class",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER"
+      ],
+      "focus": "FRIEND",
+      "key_edits": 123,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662726450078423-147-2",
+      "seconds_to_render": 70.70033754199903,
+      "sha256": "d0588ac326326a72f8a5071b2ba68c5e883fa26b64df9b95c6a705674a94d4cf",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "12.000000",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "index": 11,
+      "seconds": 7,
+      "native_frames": 84,
+      "native_fps": 12,
+      "world": "class",
+      "cast": [
+        "CHILD",
+        "FRIEND"
+      ],
+      "focus": "notebook",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662736853866562-181-2",
+      "seconds_to_render": 42.774697630000446,
+      "sha256": "1e8d91f3424ae189ec4e3646beee1755fcd7e7776d023927b774b251fc3d2399",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "7.000000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "index": 12,
+      "seconds": 13,
+      "native_frames": 156,
+      "native_fps": 12,
+      "world": "school",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER"
+      ],
+      "focus": "wide",
+      "key_edits": 385,
+      "plant_max_error_source_units": 2.0943453566848105e-07,
+      "project": "project-1798662756749278946-200-2",
+      "seconds_to_render": 46.3570076369997,
+      "sha256": "14b0446bd614d7d594977c935ea9472c7bf41f23c58549b69214a997ab956e5a",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "13.000000",
+        "nb_read_frames": "156"
+      }
+    },
+    {
+      "index": 13,
+      "seconds": 8,
+      "native_frames": 96,
+      "native_fps": 12,
+      "world": "market",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "VENDOR"
+      ],
+      "focus": "wide",
+      "key_edits": 365,
+      "plant_max_error_source_units": 2.673532949895058e-07,
+      "project": "project-1798662762320300500-208-2",
+      "seconds_to_render": 32.21214723100093,
+      "sha256": "a6570c9d61d79f2762a5a5046dc50411134487d5bfa1b0fcf5a6b665e2830fa4",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "index": 14,
+      "seconds": 12,
+      "native_frames": 144,
+      "native_fps": 12,
+      "world": "market",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "VENDOR"
+      ],
+      "focus": "VENDOR",
+      "key_edits": 113,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662777145531740-238-2",
+      "seconds_to_render": 67.2426050489994,
+      "sha256": "69ed18ad29e16168370b76bed7aa228c53947c3ff982a3127c70527961c51ba7",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "12.000000",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "index": 15,
+      "seconds": 7,
+      "native_frames": 84,
+      "native_fps": 12,
+      "world": "market",
+      "cast": [
+        "CHILD",
+        "VENDOR"
+      ],
+      "focus": "jar",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662786817118630-257-2",
+      "seconds_to_render": 33.34547792000012,
+      "sha256": "de45fd363d0755b0a503265b1623f081f18040f2d781fdbf048b33da9d3aa9a1",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "7.000000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "index": 16,
+      "seconds": 11,
+      "native_frames": 132,
+      "native_fps": 12,
+      "world": "market",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "VENDOR"
+      ],
+      "focus": "MOTHER",
+      "key_edits": 109,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662803809463399-276-2",
+      "seconds_to_render": 70.37011254599929,
+      "sha256": "ee6079bffc38421bd958bf864b0d1e24398ae004528fbbf701333d77d7eb5981",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "11.000000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "index": 17,
+      "seconds": 9,
+      "native_frames": 108,
+      "native_fps": 12,
+      "world": "market",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "VENDOR"
+      ],
+      "focus": "CHILD",
+      "key_edits": 77,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662805136554448-280-2",
+      "seconds_to_render": 56.63553141400007,
+      "sha256": "f35cd697bd809fc6d3fea90e608b07dfa238d353265a1342be875cca4a5ffb35",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "9.000000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "index": 18,
+      "seconds": 13,
+      "native_frames": 156,
+      "native_fps": 12,
+      "world": "home",
+      "cast": [
+        "CHILD",
+        "MOTHER"
+      ],
+      "focus": "jar",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662810030925474-292-2",
+      "seconds_to_render": 63.20248216099935,
+      "sha256": "5ebf4b6cb8606532a9062b0375f3b7f063f3ca2fb97e73bc02fbc21f44b388ee",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "13.000000",
+        "nb_read_frames": "156"
+      }
+    },
+    {
+      "index": 19,
+      "seconds": 11,
+      "native_frames": 132,
+      "native_fps": 12,
+      "world": "workshop",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "MECHANIC"
+      ],
+      "focus": "wide",
+      "key_edits": 385,
+      "plant_max_error_source_units": 1.688327058782654e-07,
+      "project": "project-1798662827259565588-333-2",
+      "seconds_to_render": 54.078751278999334,
+      "sha256": "cad4450611e4f5672d81be95bde9acddd115348bf9c6d059b10e76e8ec154296",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "11.000000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "index": 20,
+      "seconds": 8,
+      "native_frames": 96,
+      "native_fps": 12,
+      "world": "workshop",
+      "cast": [
+        "FATHER",
+        "MECHANIC",
+        "CHILD"
+      ],
+      "focus": "vehicle",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662853363891856-352-2",
+      "seconds_to_render": 79.51629832300023,
+      "sha256": "c4985a8433c920394713405cd9f25ce74d9e040d09a126072d662896c0deebdb",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "index": 21,
+      "seconds": 12,
+      "native_frames": 144,
+      "native_fps": 12,
+      "world": "workshop",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "MECHANIC"
+      ],
+      "focus": "FATHER",
+      "key_edits": 77,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662869433255594-371-2",
+      "seconds_to_render": 72.0166981729999,
+      "sha256": "91b26843c10468ff30c151f334ded3a5b1a4aab78b6224706148ff45c9f20fdd",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "12.000000",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "index": 22,
+      "seconds": 7,
+      "native_frames": 84,
+      "native_fps": 12,
+      "world": "workshop",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "MECHANIC"
+      ],
+      "focus": "CHILD",
+      "key_edits": 97,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662879552732823-390-2",
+      "seconds_to_render": 43.73366491200068,
+      "sha256": "21153effa2366170c3661b0fe11c5dc7bc0241b3aeb6d2959ef0c771a4571585",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "7.000000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "index": 23,
+      "seconds": 9,
+      "native_frames": 108,
+      "native_fps": 12,
+      "world": "porch",
+      "cast": [
+        "CHILD",
+        "FATHER"
+      ],
+      "focus": "FATHER",
+      "key_edits": 84,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662882938862468-398-2",
+      "seconds_to_render": 74.78818575100013,
+      "sha256": "dc02336b7101295d5da4c3ce773b9346080133e92b1c7f4519ee4c0794c26b0e",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "9.000000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "index": 24,
+      "seconds": 13,
+      "native_frames": 156,
+      "native_fps": 12,
+      "world": "porch",
+      "cast": [
+        "CHILD",
+        "FATHER"
+      ],
+      "focus": "wide",
+      "key_edits": 58,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662890183978908-417-2",
+      "seconds_to_render": 67.70146722600111,
+      "sha256": "85d9fd7d9342f3bad99d46728e24d0cce9a654d35fe4d70a3345855a1bcc62b9",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "13.000000",
+        "nb_read_frames": "156"
+      }
+    },
+    {
+      "index": 25,
+      "seconds": 8,
+      "native_frames": 96,
+      "native_fps": 12,
+      "world": "street",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "wide",
+      "key_edits": 676,
+      "plant_max_error_source_units": 1.9283461114050824e-07,
+      "project": "project-1798662930795535403-447-2",
+      "seconds_to_render": 30.651315503999285,
+      "sha256": "a9b0a4874a716ddfca66fa13550132d7f535186d082072fdb385b42bd436913c",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "index": 26,
+      "seconds": 12,
+      "native_frames": 144,
+      "native_fps": 12,
+      "world": "street",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "ELDER",
+      "key_edits": 97,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662946234341203-466-2",
+      "seconds_to_render": 58.745937850999326,
+      "sha256": "472e885b44bbbc60bb33fa4a3a23220b467ac07a0fa1edc01d497d216ec6a451",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "12.000000",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "index": 27,
+      "seconds": 7,
+      "native_frames": 84,
+      "native_fps": 12,
+      "world": "street",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "CHILD",
+      "key_edits": 77,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662949372924972-470-2",
+      "seconds_to_render": 41.57245214999966,
+      "sha256": "dd99a4abd355906e563e15e1c36e1870440debd31e56ccdc655a2816f04c0c73",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "7.000000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "index": 28,
+      "seconds": 11,
+      "native_frames": 132,
+      "native_fps": 12,
+      "world": "street",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "shed",
+      "key_edits": 109,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663579968876464-20-1",
+      "seconds_to_render": 43.918929282001045,
+      "sha256": "979d8e83b4cbdb13d67c6191f9e782bc6c390c11cb0a46e19a48e62f2dca0137",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "11.000000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "index": 29,
+      "seconds": 9,
+      "native_frames": 108,
+      "native_fps": 12,
+      "world": "street",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "FATHER",
+      "key_edits": 103,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662967530679528-508-2",
+      "seconds_to_render": 53.64914069899896,
+      "sha256": "a996a0328451fe254e548ee200631904a9e6ce879f3dca11ad73b90d0c151a2d",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "9.000000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "index": 30,
+      "seconds": 13,
+      "native_frames": 156,
+      "native_fps": 12,
+      "world": "home",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "FATHER"
+      ],
+      "focus": "wide",
+      "key_edits": 77,
+      "plant_max_error_source_units": null,
+      "project": "project-1798662975320559966-532-2",
+      "seconds_to_render": 56.493058821000886,
+      "sha256": "6d791aa8a29da9b3fe3bee488d28a33fc07cb776fac8c58a361ff7260606bf73",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "13.000000",
+        "nb_read_frames": "156"
+      }
+    },
+    {
+      "index": 31,
+      "seconds": 9,
+      "native_frames": 108,
+      "native_fps": 12,
+      "world": "class",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER"
+      ],
+      "focus": "wide",
+      "key_edits": 365,
+      "plant_max_error_source_units": 2.77155050685291e-07,
+      "project": "project-1798662999885109200-561-2",
+      "seconds_to_render": 39.99831573800111,
+      "sha256": "d2371b3c2ca0eacab72f9f8cecbb6efcab7a817d640d7bafffa6177c3ecf5dd4",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "9.000000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "index": 32,
+      "seconds": 11,
+      "native_frames": 132,
+      "native_fps": 12,
+      "world": "class",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER"
+      ],
+      "focus": "FRIEND",
+      "key_edits": 109,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663012814300077-580-2",
+      "seconds_to_render": 79.45850428599988,
+      "sha256": "7bcdab9eb21df71ca6655f9fbcbfefd29834c0f97117db7fe0eb198f3f1d442c",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "11.000000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "index": 33,
+      "seconds": 8,
+      "native_frames": 96,
+      "native_fps": 12,
+      "world": "class",
+      "cast": [
+        "CHILD",
+        "FRIEND"
+      ],
+      "focus": "notebook",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663023038604095-591-2",
+      "seconds_to_render": 50.491114575999745,
+      "sha256": "97943330b890ae984898f3c75f56048cb496a58608f494b8c420acedd2a194ea",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "index": 34,
+      "seconds": 12,
+      "native_frames": 144,
+      "native_fps": 12,
+      "world": "class",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER"
+      ],
+      "focus": "TEACHER",
+      "key_edits": 113,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663030016485293-607-2",
+      "seconds_to_render": 74.42504556200038,
+      "sha256": "b57a5cecedd1e9be2da9bc8f380ccf2e6ce27ad00b832b274b73b81c2f810b06",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "12.000000",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "index": 35,
+      "seconds": 7,
+      "native_frames": 84,
+      "native_fps": 12,
+      "world": "workshop",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "MECHANIC"
+      ],
+      "focus": "bench",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663040130173437-637-2",
+      "seconds_to_render": 50.881204186000105,
+      "sha256": "a85f5f53be47ef45f920b56da78b4038a1e71bdd2e5d785bb64c6fd77b566b4c",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "7.000000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "index": 36,
+      "seconds": 13,
+      "native_frames": 156,
+      "native_fps": 12,
+      "world": "workshop",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "MECHANIC"
+      ],
+      "focus": "wide",
+      "key_edits": 125,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663046600507280-645-2",
+      "seconds_to_render": 70.54290346800008,
+      "sha256": "d2fea2c151e21948fb9e560e4312152b3d26d8625411a55bec727fe8e4df078f",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "13.000000",
+        "nb_read_frames": "156"
+      }
+    },
+    {
+      "index": 37,
+      "seconds": 8,
+      "native_frames": 96,
+      "native_fps": 12,
+      "world": "home",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "FATHER"
+      ],
+      "focus": "lamp",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663083028134989-675-2",
+      "seconds_to_render": 38.73593185699974,
+      "sha256": "cbce4b489065535b5c7e4e6f0a201ab14f836dc5697d04a5e54f1e713f8ce536",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "index": 38,
+      "seconds": 12,
+      "native_frames": 144,
+      "native_fps": 12,
+      "world": "home",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "FATHER"
+      ],
+      "focus": "CHILD",
+      "key_edits": 117,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663100127884635-694-2",
+      "seconds_to_render": 68.6771121239999,
+      "sha256": "35c02fb78a5128de5f32e94be22b74eddd5150f3db4f29715b1bc836db7d490f",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "12.000000",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "index": 39,
+      "seconds": 7,
+      "native_frames": 84,
+      "native_fps": 12,
+      "world": "home",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "FATHER"
+      ],
+      "focus": "FATHER",
+      "key_edits": 97,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663102157582050-698-2",
+      "seconds_to_render": 39.52650654399986,
+      "sha256": "0c2cfbee5b631392494a0d136c4525f9a8796f1f0716ef984ace260fb3b92f95",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "7.000000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "index": 40,
+      "seconds": 11,
+      "native_frames": 132,
+      "native_fps": 12,
+      "world": "workshop",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "MECHANIC"
+      ],
+      "focus": "MECHANIC",
+      "key_edits": 129,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663112627466179-715-2",
+      "seconds_to_render": 60.290901244999986,
+      "sha256": "27bdbd8557413b60af40857d71fe3a87612d6f11efa970c3acb62b7783f0d44f",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "11.000000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "index": 41,
+      "seconds": 9,
+      "native_frames": 108,
+      "native_fps": 12,
+      "world": "workshop",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "MECHANIC"
+      ],
+      "focus": "lamp",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663126781024157-751-2",
+      "seconds_to_render": 50.17207466999935,
+      "sha256": "efc3a25932668e0b6f9b6156cf150012e885e47c747d5e6ce9ade946ccf4634d",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "9.000000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "index": 42,
+      "seconds": 13,
+      "native_frames": 156,
+      "native_fps": 12,
+      "world": "porch",
+      "cast": [
+        "CHILD",
+        "FATHER"
+      ],
+      "focus": "wide",
+      "key_edits": 126,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663137154091319-770-2",
+      "seconds_to_render": 63.72991547100173,
+      "sha256": "8f0a86f361f51fe3077b49be18de779317447ddeaf66dd237ebbab7a27a667fd",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "13.000000",
+        "nb_read_frames": "156"
+      }
+    },
+    {
+      "index": 43,
+      "seconds": 11,
+      "native_frames": 132,
+      "native_fps": 12,
+      "world": "fair",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER",
+        "FATHER"
+      ],
+      "focus": "wide",
+      "key_edits": 404,
+      "plant_max_error_source_units": 2.673532949895058e-07,
+      "project": "project-1798663152321492426-789-2",
+      "seconds_to_render": 43.026538332998825,
+      "sha256": "4f6375c32848572feadaec1cf50488aa3bacf41ec8fe432d3f5d8048147f4797",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "11.000000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "index": 44,
+      "seconds": 8,
+      "native_frames": 96,
+      "native_fps": 12,
+      "world": "fair",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER",
+        "FATHER"
+      ],
+      "focus": "FRIEND",
+      "key_edits": 120,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663180775436692-808-2",
+      "seconds_to_render": 49.382933417999084,
+      "sha256": "5326c6280c61a8fbe6bcbda02cb7796fba993b53e5de7e80e76564d518f7929d",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "index": 45,
+      "seconds": 12,
+      "native_frames": 144,
+      "native_fps": 12,
+      "world": "fair",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER",
+        "FATHER"
+      ],
+      "focus": "CHILD",
+      "key_edits": 132,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663181599448247-812-2",
+      "seconds_to_render": 66.90069615299944,
+      "sha256": "a5b4bce23d1bb0acea1e14aa960504f7e6c001f15988e7cf354956af69a14fe2",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "12.000000",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "index": 46,
+      "seconds": 7,
+      "native_frames": 84,
+      "native_fps": 12,
+      "world": "fair",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER",
+        "FATHER"
+      ],
+      "focus": "lamp",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663183831319299-820-2",
+      "seconds_to_render": 34.980533830999775,
+      "sha256": "b6a7328989288eb266ab9bbb680e9b0ee364a5641dc5be8b1e496d175ada234a",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "7.000000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "index": 47,
+      "seconds": 9,
+      "native_frames": 108,
+      "native_fps": 12,
+      "world": "fair",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER",
+        "FATHER"
+      ],
+      "focus": "TEACHER",
+      "key_edits": 122,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663204087787533-865-2",
+      "seconds_to_render": 44.95295183000053,
+      "sha256": "51d5a6a6dff91ad24b62d58c312f1f0d16d55fd945950eb74b0ca141cd89957f",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "9.000000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "index": 48,
+      "seconds": 13,
+      "native_frames": 156,
+      "native_fps": 12,
+      "world": "fair",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER",
+        "FATHER"
+      ],
+      "focus": "wide",
+      "key_edits": 192,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663212189220083-884-2",
+      "seconds_to_render": 51.68994208699951,
+      "sha256": "0e10ee32e43335de74e8c16e15c405ff2f435a8bc7236fbf6a4f74f1c1fa80c1",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "13.000000",
+        "nb_read_frames": "156"
+      }
+    },
+    {
+      "index": 49,
+      "seconds": 8,
+      "native_frames": 96,
+      "native_fps": 12,
+      "world": "fair",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER",
+        "FATHER"
+      ],
+      "focus": "TEACHER",
+      "key_edits": 120,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663225602276999-903-2",
+      "seconds_to_render": 36.271026114998676,
+      "sha256": "229f1936d1f1d143adadcdadeb076567c1ba035bdc10c0e16aaf2af6ca65dbe1",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "index": 50,
+      "seconds": 12,
+      "native_frames": 144,
+      "native_fps": 12,
+      "world": "fair",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER",
+        "FATHER"
+      ],
+      "focus": "CHILD",
+      "key_edits": 228,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663236887078270-922-2",
+      "seconds_to_render": 60.90193825999995,
+      "sha256": "25c13e04401bba8753c18db1a4a74125cffd8fdfad320f5ee6169b976680cace",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "12.000000",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "index": 51,
+      "seconds": 7,
+      "native_frames": 84,
+      "native_fps": 12,
+      "world": "school",
+      "cast": [
+        "CHILD",
+        "FRIEND",
+        "TEACHER"
+      ],
+      "focus": "wide",
+      "key_edits": 385,
+      "plant_max_error_source_units": 2.0943453566848105e-07,
+      "project": "project-1798663255233500874-941-2",
+      "seconds_to_render": 24.84353899099915,
+      "sha256": "6ef27b1022d8637497508f6fd1c434cc16be64f85f6a64df67aaf63af0f5d883",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "7.000000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "index": 52,
+      "seconds": 11,
+      "native_frames": 132,
+      "native_fps": 12,
+      "world": "street",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "shed",
+      "key_edits": 129,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663580467192776-22-1",
+      "seconds_to_render": 44.142865339999844,
+      "sha256": "41c8bb8637d49f44ef25d250df83db54c83e2af009f0eb3d511e32ea2b847c1c",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "11.000000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "index": 53,
+      "seconds": 9,
+      "native_frames": 108,
+      "native_fps": 12,
+      "world": "street",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "ELDER",
+      "key_edits": 103,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663269849535360-979-2",
+      "seconds_to_render": 44.82584375700026,
+      "sha256": "b8ff72c6e02149dee95fec216ec25be42656f031132f5b0626bc17a566d823ae",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "9.000000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "index": 54,
+      "seconds": 13,
+      "native_frames": 156,
+      "native_fps": 12,
+      "world": "evening",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "wide",
+      "key_edits": 155,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663270837317477-983-2",
+      "seconds_to_render": 49.27099979999912,
+      "sha256": "83c7f8fb27324523b8500fd760d08114763731c11063201dd4e8f74e62874ec3",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "13.000000",
+        "nb_read_frames": "156"
+      }
+    },
+    {
+      "index": 55,
+      "seconds": 9,
+      "native_frames": 108,
+      "native_fps": 12,
+      "world": "evening",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "lamp",
+      "key_edits": 0,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663579923750941-19-1",
+      "seconds_to_render": 33.958568547999676,
+      "sha256": "4a1fb16fc20f0636f58aef4775332ec7709289d516c7683fbc0f3b100949a35d",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "9.000000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "index": 56,
+      "seconds": 11,
+      "native_frames": 132,
+      "native_fps": 12,
+      "world": "porch",
+      "cast": [
+        "CHILD",
+        "FATHER"
+      ],
+      "focus": "FATHER",
+      "key_edits": 90,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663306714943849-1036-2",
+      "seconds_to_render": 90.01541654600078,
+      "sha256": "716d3925a4a07187f09511801b08c38b1e8f3c8da4610f653d08f5049cddc68b",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "11.000000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "index": 57,
+      "seconds": 8,
+      "native_frames": 96,
+      "native_fps": 12,
+      "world": "home",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "FATHER"
+      ],
+      "focus": "wide",
+      "key_edits": 365,
+      "plant_max_error_source_units": 1.688327058782654e-07,
+      "project": "project-1798663310747344567-1040-2",
+      "seconds_to_render": 36.541183737999745,
+      "sha256": "64be8f612e1d37c05f0ea04cf4749e7dac32b2b213e7dd8ebcd6797d2b022dcb",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "index": 58,
+      "seconds": 12,
+      "native_frames": 144,
+      "native_fps": 12,
+      "world": "home",
+      "cast": [
+        "CHILD",
+        "MOTHER",
+        "FATHER"
+      ],
+      "focus": "CHILD",
+      "key_edits": 113,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663323841283763-1074-2",
+      "seconds_to_render": 70.45259457000066,
+      "sha256": "f1698503ef2acd1ff89bcd85813b8772e21b39cb81a83d47f5502874a8ec0cf9",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "12.000000",
+        "nb_read_frames": "144"
+      }
+    },
+    {
+      "index": 59,
+      "seconds": 7,
+      "native_frames": 84,
+      "native_fps": 12,
+      "world": "evening",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "wide",
+      "key_edits": 117,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663328012768192-1078-2",
+      "seconds_to_render": 27.925750868998875,
+      "sha256": "247a7450f8046857c3109fe26118c065f61953166f0c42320dd47a28aed53c32",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "7.000000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "index": 60,
+      "seconds": 13,
+      "native_frames": 156,
+      "native_fps": 12,
+      "world": "evening",
+      "cast": [
+        "CHILD",
+        "FATHER",
+        "ELDER"
+      ],
+      "focus": "lamp",
+      "key_edits": 57,
+      "plant_max_error_source_units": null,
+      "project": "project-1798663580448343781-21-1",
+      "seconds_to_render": 44.11331663800047,
+      "sha256": "315dc8cd8be907ef0240292c48a0d94c129cf0cb651e2d8415bf9b9446599ece",
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "12/1",
+        "duration": "13.000000",
+        "nb_read_frames": "156"
+      }
+    }
+  ],
+  "sha256": "28b15dc1e11675b126b7db5cebbccf5efdc6ce68123c0671d44600bf2774f437",
+  "size": 24244326
+}

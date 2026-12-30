@@ -1,0 +1,1170 @@
+[
+  {
+    "set": "porch",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "walk",
+      "FATHER": "wave"
+    },
+    "seconds": 8,
+    "captions": [
+      "ANG ILAW SA DULO NG DAAN",
+      "Isang kuwento ng munting pangarap."
+    ],
+    "index": 1
+  },
+  {
+    "set": "porch",
+    "focus": "FATHER",
+    "cast": [
+      "CHILD",
+      "FATHER"
+    ],
+    "acts": {
+      "FATHER": "talk",
+      "CHILD": "listen"
+    },
+    "seconds": 12,
+    "captions": [
+      "Tatay: Jun, maaga pa. Kumain ka muna.",
+      "Jun: May importanteng sasabihin po ako!"
+    ],
+    "index": 2
+  },
+  {
+    "set": "home",
+    "focus": "CHILD",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "excited",
+      "MOTHER": "listen",
+      "FATHER": "listen"
+    },
+    "seconds": 7,
+    "captions": [
+      "Jun: May science fair daw sa school!"
+    ],
+    "index": 3
+  },
+  {
+    "set": "home",
+    "focus": "MOTHER",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "FATHER"
+    ],
+    "acts": {
+      "MOTHER": "talk",
+      "CHILD": "nod",
+      "FATHER": "listen"
+    },
+    "seconds": 11,
+    "captions": [
+      "Nanay: Anong proyekto ang balak mo?",
+      "Gumawa ka ng makakatulong sa ibang tao."
+    ],
+    "index": 4
+  },
+  {
+    "set": "home",
+    "focus": "book",
+    "cast": [
+      "CHILD",
+      "MOTHER"
+    ],
+    "acts": {
+      "CHILD": "write",
+      "MOTHER": "listen"
+    },
+    "seconds": 9,
+    "captions": [
+      "Jun: Ilaw sa hintayan ng tricycle!",
+      "Para hindi na madilim pag gabi."
+    ],
+    "index": 5
+  },
+  {
+    "set": "porch",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "walk",
+      "FATHER": "point"
+    },
+    "seconds": 13,
+    "captions": [
+      "Tatay: Magandang ideya. Pero simulan sa kaya natin.",
+      "Jun: Opo! Makakahanap ako ng paraan."
+    ],
+    "index": 6
+  },
+  {
+    "set": "school",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER"
+    ],
+    "acts": {
+      "CHILD": "walk",
+      "FRIEND": "wave",
+      "TEACHER": "listen"
+    },
+    "seconds": 9,
+    "captions": [
+      "Sa paaralan, nakita ni Jun ang kanyang kaibigang si Ana."
+    ],
+    "index": 7
+  },
+  {
+    "set": "class",
+    "focus": "TEACHER",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER"
+    ],
+    "acts": {
+      "TEACHER": "point",
+      "CHILD": "listen",
+      "FRIEND": "listen"
+    },
+    "seconds": 11,
+    "captions": [
+      "Ma’am Rosa: Ang hamon ninyo ay isang kapaki-pakinabang na imbensyon.",
+      "Hindi kailangang mamahalin."
+    ],
+    "index": 8
+  },
+  {
+    "set": "class",
+    "focus": "CHILD",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER"
+    ],
+    "acts": {
+      "CHILD": "talk",
+      "FRIEND": "listen",
+      "TEACHER": "nod"
+    },
+    "seconds": 8,
+    "captions": [
+      "Jun: Ma’am, gusto kong gumawa ng ilaw para sa barangay."
+    ],
+    "index": 9
+  },
+  {
+    "set": "class",
+    "focus": "FRIEND",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER"
+    ],
+    "acts": {
+      "FRIEND": "excited",
+      "CHILD": "nod",
+      "TEACHER": "smile"
+    },
+    "seconds": 12,
+    "captions": [
+      "Ana: Mag-team tayo! May lumang kahon kami.",
+      "Jun: Ako ang bahala sa paghahanap ng ibang gamit."
+    ],
+    "index": 10
+  },
+  {
+    "set": "class",
+    "focus": "notebook",
+    "cast": [
+      "CHILD",
+      "FRIEND"
+    ],
+    "acts": {
+      "CHILD": "write",
+      "FRIEND": "point"
+    },
+    "seconds": 7,
+    "captions": [
+      "Sinulat nila ang plano: maliit, ligtas, at madaling gamitin."
+    ],
+    "index": 11
+  },
+  {
+    "set": "school",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER"
+    ],
+    "acts": {
+      "CHILD": "walk",
+      "FRIEND": "wave",
+      "TEACHER": "wave"
+    },
+    "seconds": 13,
+    "captions": [
+      "Ana: Magkita tayo bukas, Jun!",
+      "Jun: Sige. May isang linggo pa tayong maghahanda."
+    ],
+    "index": 12
+  },
+  {
+    "set": "market",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "VENDOR"
+    ],
+    "acts": {
+      "CHILD": "walk",
+      "MOTHER": "listen",
+      "VENDOR": "wave"
+    },
+    "seconds": 8,
+    "captions": [
+      "Pagkatapos ng klase, pumunta si Jun sa pamilihan kasama si Nanay."
+    ],
+    "index": 13
+  },
+  {
+    "set": "market",
+    "focus": "VENDOR",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "VENDOR"
+    ],
+    "acts": {
+      "VENDOR": "talk",
+      "CHILD": "listen",
+      "MOTHER": "nod"
+    },
+    "seconds": 12,
+    "captions": [
+      "Aling Tess: Bakit ka naghahanap ng lumang garapon?",
+      "Jun: Gagamitin po namin sa proyekto."
+    ],
+    "index": 14
+  },
+  {
+    "set": "market",
+    "focus": "jar",
+    "cast": [
+      "CHILD",
+      "VENDOR"
+    ],
+    "acts": {
+      "CHILD": "reach",
+      "VENDOR": "offer"
+    },
+    "seconds": 7,
+    "captions": [
+      "Binigyan siya ni Aling Tess ng garapon na itatapon na sana."
+    ],
+    "index": 15
+  },
+  {
+    "set": "market",
+    "focus": "MOTHER",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "VENDOR"
+    ],
+    "acts": {
+      "MOTHER": "talk",
+      "CHILD": "nod",
+      "VENDOR": "smile"
+    },
+    "seconds": 11,
+    "captions": [
+      "Nanay: Magpasalamat tayo.",
+      "Jun: Salamat po! Ibabalik ko ang kabutihan ninyo."
+    ],
+    "index": 16
+  },
+  {
+    "set": "market",
+    "focus": "CHILD",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "VENDOR"
+    ],
+    "acts": {
+      "CHILD": "think",
+      "MOTHER": "listen",
+      "VENDOR": "listen"
+    },
+    "seconds": 9,
+    "captions": [
+      "Nakita ni Jun ang presyo ng ibang materyales.",
+      "Kulang ang kanyang ipon."
+    ],
+    "index": 17
+  },
+  {
+    "set": "home",
+    "focus": "jar",
+    "cast": [
+      "CHILD",
+      "MOTHER"
+    ],
+    "acts": {
+      "CHILD": "write",
+      "MOTHER": "point"
+    },
+    "seconds": 13,
+    "captions": [
+      "Binilang niya ang baryang naipon niya.",
+      "Jun: Kapag may konting sipag, may paraan."
+    ],
+    "index": 18
+  },
+  {
+    "set": "workshop",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "MECHANIC"
+    ],
+    "acts": {
+      "FATHER": "wave",
+      "MECHANIC": "work",
+      "CHILD": "walk"
+    },
+    "seconds": 11,
+    "captions": [
+      "Kinagabihan, kakaunti ang pasahero ni Tatay.",
+      "May problema na naman ang tricycle."
+    ],
+    "index": 19
+  },
+  {
+    "set": "workshop",
+    "focus": "vehicle",
+    "cast": [
+      "FATHER",
+      "MECHANIC",
+      "CHILD"
+    ],
+    "acts": {
+      "MECHANIC": "work",
+      "FATHER": "think",
+      "CHILD": "listen"
+    },
+    "seconds": 8,
+    "captions": [
+      "Mang Ruel: Kailangan nating ipaayos ito nang maingat."
+    ],
+    "index": 20
+  },
+  {
+    "set": "workshop",
+    "focus": "FATHER",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "MECHANIC"
+    ],
+    "acts": {
+      "FATHER": "sad",
+      "CHILD": "listen",
+      "MECHANIC": "nod"
+    },
+    "seconds": 12,
+    "captions": [
+      "Tatay: Medyo kapos tayo ngayon. Baka hindi ko mabili ang gamit mo.",
+      "Jun: Ayos lang po, Tay."
+    ],
+    "index": 21
+  },
+  {
+    "set": "workshop",
+    "focus": "CHILD",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "MECHANIC"
+    ],
+    "acts": {
+      "CHILD": "offer",
+      "FATHER": "listen",
+      "MECHANIC": "listen"
+    },
+    "seconds": 7,
+    "captions": [
+      "Jun: Ito po ang ipon ko. Pangdagdag sa pag-aayos."
+    ],
+    "index": 22
+  },
+  {
+    "set": "porch",
+    "focus": "FATHER",
+    "cast": [
+      "CHILD",
+      "FATHER"
+    ],
+    "acts": {
+      "FATHER": "talk",
+      "CHILD": "listen"
+    },
+    "seconds": 9,
+    "captions": [
+      "Tatay: Anak, huwag mong isakripisyo ang pangarap mo.",
+      "Magtutulungan tayo."
+    ],
+    "index": 23
+  },
+  {
+    "set": "porch",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FATHER"
+    ],
+    "acts": {
+      "FATHER": "wave",
+      "CHILD": "nod"
+    },
+    "seconds": 13,
+    "captions": [
+      "Hindi sumuko si Jun. Naisip niyang gumamit na lang ng mga lumang materyales.",
+      "Mas mahalaga ang ideya kaysa presyo."
+    ],
+    "index": 24
+  },
+  {
+    "set": "street",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "CHILD": "walk",
+      "FATHER": "point",
+      "ELDER": "walk"
+    },
+    "seconds": 8,
+    "captions": [
+      "Kinabukasan, umulan sa barangay.",
+      "Nawala ang kuryente sa may hintayan."
+    ],
+    "index": 25
+  },
+  {
+    "set": "street",
+    "focus": "ELDER",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "ELDER": "worried",
+      "FATHER": "reach",
+      "CHILD": "listen"
+    },
+    "seconds": 12,
+    "captions": [
+      "Lola: Pasensya na, apo. Hindi ko makita ang daan.",
+      "Tatay: Dito po kayo, dahan-dahan."
+    ],
+    "index": 26
+  },
+  {
+    "set": "street",
+    "focus": "CHILD",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "CHILD": "reach",
+      "FATHER": "listen",
+      "ELDER": "nod"
+    },
+    "seconds": 7,
+    "captions": [
+      "Tinulungan ni Jun si Lola makaupo sa ligtas na lugar."
+    ],
+    "index": 27
+  },
+  {
+    "set": "street",
+    "focus": "shed",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "CHILD": "point",
+      "FATHER": "listen",
+      "ELDER": "listen"
+    },
+    "seconds": 11,
+    "captions": [
+      "Jun: Tay, eto pala ang tunay na dahilan ng proyekto natin.",
+      "Kapag madilim, kailangan may gabay."
+    ],
+    "index": 28
+  },
+  {
+    "set": "street",
+    "focus": "FATHER",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "FATHER": "talk",
+      "CHILD": "nod",
+      "ELDER": "smile"
+    },
+    "seconds": 9,
+    "captions": [
+      "Tatay: Tama. Ang magandang imbensyon ay nakakatulong sa tao."
+    ],
+    "index": 29
+  },
+  {
+    "set": "home",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "write",
+      "MOTHER": "listen",
+      "FATHER": "listen"
+    },
+    "seconds": 13,
+    "captions": [
+      "Umuwi si Jun na may bagong layunin.",
+      "Hindi lang para manalo sa science fair, kundi para sa barangay."
+    ],
+    "index": 30
+  },
+  {
+    "set": "class",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER"
+    ],
+    "acts": {
+      "CHILD": "walk",
+      "FRIEND": "wave",
+      "TEACHER": "listen"
+    },
+    "seconds": 9,
+    "captions": [
+      "Ikinuwento ni Jun kay Ana ang nangyari sa ulan."
+    ],
+    "index": 31
+  },
+  {
+    "set": "class",
+    "focus": "FRIEND",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER"
+    ],
+    "acts": {
+      "FRIEND": "point",
+      "CHILD": "listen",
+      "TEACHER": "nod"
+    },
+    "seconds": 11,
+    "captions": [
+      "Ana: Gawin nating madali dalhin ang ilaw.",
+      "Jun: At dapat ligtas, kahit umuulan."
+    ],
+    "index": 32
+  },
+  {
+    "set": "class",
+    "focus": "notebook",
+    "cast": [
+      "CHILD",
+      "FRIEND"
+    ],
+    "acts": {
+      "CHILD": "write",
+      "FRIEND": "point"
+    },
+    "seconds": 8,
+    "captions": [
+      "Nagbago ang kanilang sketch. Mas matibay ang lalagyan at mas malinaw ang disenyo."
+    ],
+    "index": 33
+  },
+  {
+    "set": "class",
+    "focus": "TEACHER",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER"
+    ],
+    "acts": {
+      "TEACHER": "talk",
+      "CHILD": "listen",
+      "FRIEND": "nod"
+    },
+    "seconds": 12,
+    "captions": [
+      "Ma’am Rosa: Mahusay ang plano. Magpatulong sa nakatatanda sa pagbuo.",
+      "Kaligtasan muna bago lahat."
+    ],
+    "index": 34
+  },
+  {
+    "set": "workshop",
+    "focus": "bench",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "MECHANIC"
+    ],
+    "acts": {
+      "CHILD": "work",
+      "FATHER": "work",
+      "MECHANIC": "point"
+    },
+    "seconds": 7,
+    "captions": [
+      "Sa pagawaan, tinulungan sila ng matanda sa ligtas na pagbuo."
+    ],
+    "index": 35
+  },
+  {
+    "set": "workshop",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "MECHANIC"
+    ],
+    "acts": {
+      "CHILD": "excited",
+      "FATHER": "smile",
+      "MECHANIC": "nod"
+    },
+    "seconds": 13,
+    "captions": [
+      "May bago nang lalagyan ang maliit na ilaw!",
+      "Jun: Hindi pa tapos. Kailangan pa nating subukan."
+    ],
+    "index": 36
+  },
+  {
+    "set": "home",
+    "focus": "lamp",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "work",
+      "MOTHER": "listen",
+      "FATHER": "listen"
+    },
+    "seconds": 8,
+    "captions": [
+      "Sa unang pagsubok, hindi umilaw ang kanilang proyekto."
+    ],
+    "index": 37
+  },
+  {
+    "set": "home",
+    "focus": "CHILD",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "sad",
+      "MOTHER": "reach",
+      "FATHER": "think"
+    },
+    "seconds": 12,
+    "captions": [
+      "Jun: Baka hindi talaga ako magaling.",
+      "Nanay: Huwag mong husgahan ang sarili sa unang pagkakamali."
+    ],
+    "index": 38
+  },
+  {
+    "set": "home",
+    "focus": "FATHER",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "FATHER"
+    ],
+    "acts": {
+      "FATHER": "talk",
+      "CHILD": "listen",
+      "MOTHER": "nod"
+    },
+    "seconds": 7,
+    "captions": [
+      "Tatay: Kapag may hindi gumana, alamin kung ano ang dapat baguhin."
+    ],
+    "index": 39
+  },
+  {
+    "set": "workshop",
+    "focus": "MECHANIC",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "MECHANIC"
+    ],
+    "acts": {
+      "MECHANIC": "point",
+      "CHILD": "listen",
+      "FATHER": "work"
+    },
+    "seconds": 11,
+    "captions": [
+      "Mang Ruel: Suriin natin ang proyekto nang ligtas.",
+      "Dahan-dahan lang at huwag magmadali."
+    ],
+    "index": 40
+  },
+  {
+    "set": "workshop",
+    "focus": "lamp",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "MECHANIC"
+    ],
+    "acts": {
+      "CHILD": "work",
+      "FATHER": "work",
+      "MECHANIC": "nod"
+    },
+    "seconds": 9,
+    "captions": [
+      "Muling sinubukan ang ilaw. Sa pagkakataong ito, gumana ito!"
+    ],
+    "index": 41
+  },
+  {
+    "set": "porch",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "celebrate",
+      "FATHER": "wave"
+    },
+    "seconds": 13,
+    "captions": [
+      "Jun: Tay! Umilaw na!",
+      "Tatay: Kita mo? Ang tiyaga, may liwanag."
+    ],
+    "index": 42
+  },
+  {
+    "set": "fair",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "walk",
+      "FRIEND": "wave",
+      "TEACHER": "listen",
+      "FATHER": "wave"
+    },
+    "seconds": 11,
+    "captions": [
+      "Dumating ang araw ng science fair.",
+      "May kaba si Jun, pero nandoon ang pamilya at kaibigan niya."
+    ],
+    "index": 43
+  },
+  {
+    "set": "fair",
+    "focus": "FRIEND",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER",
+      "FATHER"
+    ],
+    "acts": {
+      "FRIEND": "talk",
+      "CHILD": "listen",
+      "TEACHER": "nod",
+      "FATHER": "smile"
+    },
+    "seconds": 8,
+    "captions": [
+      "Ana: Handa na tayo. Sabihin mo lang ang totoong kuwento."
+    ],
+    "index": 44
+  },
+  {
+    "set": "fair",
+    "focus": "CHILD",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "point",
+      "FRIEND": "listen",
+      "TEACHER": "listen",
+      "FATHER": "nod"
+    },
+    "seconds": 12,
+    "captions": [
+      "Jun: Gumawa po kami ng munting ilaw para sa madilim na hintayan.",
+      "Para ligtas ang matatanda at mga batang umuuwi."
+    ],
+    "index": 45
+  },
+  {
+    "set": "fair",
+    "focus": "lamp",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "reach",
+      "FRIEND": "offer",
+      "TEACHER": "listen",
+      "FATHER": "listen"
+    },
+    "seconds": 7,
+    "captions": [
+      "Ipinakita nila ang buong proyekto sa mga guro."
+    ],
+    "index": 46
+  },
+  {
+    "set": "fair",
+    "focus": "TEACHER",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER",
+      "FATHER"
+    ],
+    "acts": {
+      "TEACHER": "talk",
+      "CHILD": "nod",
+      "FRIEND": "smile",
+      "FATHER": "listen"
+    },
+    "seconds": 9,
+    "captions": [
+      "Ma’am Rosa: Maganda ang layunin. Paano ninyo mapapakinabangan sa barangay?"
+    ],
+    "index": 47
+  },
+  {
+    "set": "fair",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "talk",
+      "FRIEND": "point",
+      "TEACHER": "nod",
+      "FATHER": "smile"
+    },
+    "seconds": 13,
+    "captions": [
+      "Jun: Ibibigay po namin ang unang ilaw sa hintayan.",
+      "Ana: Para sa lahat po, hindi lang para sa amin."
+    ],
+    "index": 48
+  },
+  {
+    "set": "fair",
+    "focus": "TEACHER",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER",
+      "FATHER"
+    ],
+    "acts": {
+      "TEACHER": "talk",
+      "CHILD": "listen",
+      "FRIEND": "listen",
+      "FATHER": "nod"
+    },
+    "seconds": 8,
+    "captions": [
+      "Ma’am Rosa: Ang inyong proyekto ay napili para sa Community Choice."
+    ],
+    "index": 49
+  },
+  {
+    "set": "fair",
+    "focus": "CHILD",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "celebrate",
+      "FRIEND": "celebrate",
+      "TEACHER": "smile",
+      "FATHER": "wave"
+    },
+    "seconds": 12,
+    "captions": [
+      "Nagpalakpakan ang lahat.",
+      "Jun: Salamat po. Para po ito sa barangay!"
+    ],
+    "index": 50
+  },
+  {
+    "set": "school",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FRIEND",
+      "TEACHER"
+    ],
+    "acts": {
+      "CHILD": "walk",
+      "FRIEND": "wave",
+      "TEACHER": "wave"
+    },
+    "seconds": 7,
+    "captions": [
+      "Nagpaalam sila at inihanda ang ibibigay nilang ilaw."
+    ],
+    "index": 51
+  },
+  {
+    "set": "street",
+    "focus": "shed",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "CHILD": "offer",
+      "FATHER": "work",
+      "ELDER": "listen"
+    },
+    "seconds": 11,
+    "captions": [
+      "Inilagay nila ang munting ilaw sa ligtas na bahagi ng hintayan.",
+      "Tinulungan sila ng barangay at ng mga nakatatanda."
+    ],
+    "index": 52
+  },
+  {
+    "set": "street",
+    "focus": "ELDER",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "ELDER": "talk",
+      "CHILD": "listen",
+      "FATHER": "smile"
+    },
+    "seconds": 9,
+    "captions": [
+      "Lola: Apo, para sa amin pala ang pinaghirapan ninyo.",
+      "Jun: Opo, Lola. Para walang matakot sa dilim."
+    ],
+    "index": 53
+  },
+  {
+    "set": "evening",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "CHILD": "point",
+      "FATHER": "wave",
+      "ELDER": "wave"
+    },
+    "seconds": 13,
+    "captions": [
+      "Nang dumilim ang kalangitan, umilaw ang munting proyekto.",
+      "Napangiti ang mga naghihintay ng masasakyan."
+    ],
+    "index": 54
+  },
+  {
+    "set": "evening",
+    "focus": "lamp",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "CHILD": "point",
+      "FATHER": "nod",
+      "ELDER": "smile"
+    },
+    "seconds": 9,
+    "captions": [
+      "Isang munting ilaw, isang malaking pagbabago."
+    ],
+    "index": 55
+  },
+  {
+    "set": "porch",
+    "focus": "FATHER",
+    "cast": [
+      "CHILD",
+      "FATHER"
+    ],
+    "acts": {
+      "FATHER": "talk",
+      "CHILD": "listen"
+    },
+    "seconds": 11,
+    "captions": [
+      "Tatay: Jun, proud ako sa iyo.",
+      "Hindi dahil nanalo ka, kundi dahil marunong kang tumulong."
+    ],
+    "index": 56
+  },
+  {
+    "set": "home",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "walk",
+      "MOTHER": "wave",
+      "FATHER": "smile"
+    },
+    "seconds": 8,
+    "captions": [
+      "Umuwi silang masaya. Sa simpleng salu-salo, nagpasalamat sila."
+    ],
+    "index": 57
+  },
+  {
+    "set": "home",
+    "focus": "CHILD",
+    "cast": [
+      "CHILD",
+      "MOTHER",
+      "FATHER"
+    ],
+    "acts": {
+      "CHILD": "talk",
+      "MOTHER": "listen",
+      "FATHER": "nod"
+    },
+    "seconds": 12,
+    "captions": [
+      "Jun: Akala ko kailangan kong maging mayaman para may maibigay.",
+      "Ngayon alam ko na, may maitutulong kahit maliit."
+    ],
+    "index": 58
+  },
+  {
+    "set": "evening",
+    "focus": "wide",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "CHILD": "wave",
+      "FATHER": "wave",
+      "ELDER": "wave"
+    },
+    "seconds": 7,
+    "captions": [
+      "Sa bawat gabing dumadaan, patuloy na nagbibigay liwanag ang munting pangarap."
+    ],
+    "index": 59
+  },
+  {
+    "set": "evening",
+    "focus": "lamp",
+    "cast": [
+      "CHILD",
+      "FATHER",
+      "ELDER"
+    ],
+    "acts": {
+      "CHILD": "smile",
+      "FATHER": "smile",
+      "ELDER": "smile"
+    },
+    "seconds": 13,
+    "captions": [
+      "ANG ILAW SA DULO NG DAAN",
+      "Ang liwanag na ibinabahagi ay hindi kailanman nauubos.\nExocore Organization"
+    ],
+    "index": 60
+  }
+]
