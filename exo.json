@@ -6,14 +6,14 @@
       "name": "Exocore Animation",
       "description": "Original 60-second Choru anime story with five distinct Filipino locations, editable audio-linked mouth poses, native camera and unboxed subtitles.",
       "author": "Choru Official / Exocore Organization",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "folder": "Exocore-arts-animation",
       "thumbnail": "thumbnail.webp",
       "project": "project.zip",
       "skills": "SKILL.md",
       "archive": "template.zip",
-      "sha256": "af5b4c30585e1094fa254439317457d7939059c5370d10e59158d03a614bb5e3",
-      "sizeBytes": 3370078
+      "sha256": "d05ebbc865a1555cebcc20f3520eb21391df32b24ebef5e8329efeec06c4e55c",
+      "sizeBytes": 3344342
     }
   ]
 }
