@@ -5,17 +5,10 @@
   "newLocations": 45,
   "establishedOriginalCast": 3,
   "totalCatalogEntries": 113,
-  "nativeCompileAndPoseVerified": 57,
-  "newCharacterRigsVerified": 55,
-  "referenceOnlyIds": [
-    "character/artist-selena",
-    "character/cafe-gabriel",
-    "character/foreman-nilo",
-    "character/freelancer-rica",
-    "character/lia",
-    "character/mang-arturo"
-  ],
-  "verification": "Actual native desktop MCP compile, rest/moved rendered frame pixel difference, named joint count. Individual rigid joints may need manual refinement for extreme poses; no skinning/IK or mobile-device validation. Published by owner approval; technical verification limits remain.",
+  "nativeCompileAndPoseVerified": 63,
+  "newCharacterRigsVerified": 60,
+  "referenceOnlyIds": [],
+  "verification": "All 63 characters passed actual native desktop MCP compile and rest/moved frame checks, with named rigid joints. Individual rigid joints may need manual refinement for extreme poses; no skinning/IK or mobile-device validation. Published by owner approval; technical verification limits remain.",
   "assets": [
     {
       "id": "character/aling-ludy",
@@ -88,9 +81,10 @@
       "catalogOrigin": "new review library",
       "reviewStatus": "reviewed by owner; approved for public publication",
       "exojoint": "artist-selena.exojoint",
-      "exojointStatus": "reference_only_not_a_movable_rig",
-      "exojointSha256": "b02991b7c669f366446b034fd3340c49a9c652af65190ef53fca8391ee951aa6",
-      "exojointSizeBytes": 68747
+      "exojointStatus": "native_compile_and_pose_verified",
+      "exojointSha256": "76e338cd54240a9742a9212dc88920f5e85d7322394cde355d7cccf48e90ad78",
+      "exojointSizeBytes": 405119,
+      "replacesReferenceSha256": "b02991b7c669f366446b034fd3340c49a9c652af65190ef53fca8391ee951aa6"
     },
     {
       "id": "character/ate-mayet",
@@ -118,9 +112,10 @@
       "catalogOrigin": "new review library",
       "reviewStatus": "reviewed by owner; approved for public publication",
       "exojoint": "cafe-gabriel.exojoint",
-      "exojointStatus": "reference_only_not_a_movable_rig",
-      "exojointSha256": "471cabb8542a400f09f802f63eb5cc5ed566116519216baa2efc397b9dc73e69",
-      "exojointSizeBytes": 59133
+      "exojointStatus": "native_compile_and_pose_verified",
+      "exojointSha256": "4de06a42ef6a45acf8925ed99c5c406deda5bf1ff40027e3130a0ff5da714303",
+      "exojointSizeBytes": 280655,
+      "replacesReferenceSha256": "471cabb8542a400f09f802f63eb5cc5ed566116519216baa2efc397b9dc73e69"
     },
     {
       "id": "character/child-carmela",
@@ -253,9 +248,10 @@
       "catalogOrigin": "new review library",
       "reviewStatus": "reviewed by owner; approved for public publication",
       "exojoint": "foreman-nilo.exojoint",
-      "exojointStatus": "reference_only_not_a_movable_rig",
-      "exojointSha256": "229a4c8625c095581a9b8c4fb6fa9438e506f981b4fbdcbe59290cd49fcf60e5",
-      "exojointSizeBytes": 61514
+      "exojointStatus": "native_compile_and_pose_verified",
+      "exojointSha256": "20aae68a6b2f21da7a9fdfd527952c42dbf0cdba85b05092db2c2e2f62ea813d",
+      "exojointSizeBytes": 397607,
+      "replacesReferenceSha256": "229a4c8625c095581a9b8c4fb6fa9438e506f981b4fbdcbe59290cd49fcf60e5"
     },
     {
       "id": "character/freelancer-rica",
@@ -268,9 +264,10 @@
       "catalogOrigin": "new review library",
       "reviewStatus": "reviewed by owner; approved for public publication",
       "exojoint": "freelancer-rica.exojoint",
-      "exojointStatus": "reference_only_not_a_movable_rig",
-      "exojointSha256": "c6e761a93a5a01ba1d278db6fd46779d28fdc1913906b94493288959da0b6266",
-      "exojointSizeBytes": 59957
+      "exojointStatus": "native_compile_and_pose_verified",
+      "exojointSha256": "b2c7c89825ad25b72515ca1ff91bec43886c609297c6d0960552440c95cf5342",
+      "exojointSizeBytes": 297574,
+      "replacesReferenceSha256": "c6e761a93a5a01ba1d278db6fd46779d28fdc1913906b94493288959da0b6266"
     },
     {
       "id": "character/guard-nestor",
@@ -373,9 +370,10 @@
       "catalogOrigin": "established original cast",
       "reviewStatus": "reviewed by owner; approved for public publication",
       "exojoint": "lia.exojoint",
-      "exojointStatus": "reference_only_not_a_movable_rig",
-      "exojointSha256": "507be17af4c5e5b79d64d424e4606e41fae934f89bd91a964587487012d08104",
-      "exojointSizeBytes": 215571
+      "exojointStatus": "native_compile_and_pose_verified",
+      "exojointSha256": "22f02e7258f1746c1d7147b758abe2743e376650d73d72e4cac506b713e0fffa",
+      "exojointSizeBytes": 278050,
+      "replacesReferenceSha256": "507be17af4c5e5b79d64d424e4606e41fae934f89bd91a964587487012d08104"
     },
     {
       "id": "character/lola-adelina",
@@ -523,9 +521,10 @@
       "catalogOrigin": "new review library",
       "reviewStatus": "reviewed by owner; approved for public publication",
       "exojoint": "mang-arturo.exojoint",
-      "exojointStatus": "reference_only_not_a_movable_rig",
-      "exojointSha256": "7ebefd4356807ccd8c522bddf6b3363d318ade159af1e792b436d54a2f82952d",
-      "exojointSizeBytes": 67560
+      "exojointStatus": "native_compile_and_pose_verified",
+      "exojointSha256": "df2a4bc0d71e9be44130e598acf90f6b1613ef8c89bba01f6f2c20a168122443",
+      "exojointSizeBytes": 347635,
+      "replacesReferenceSha256": "7ebefd4356807ccd8c522bddf6b3363d318ade159af1e792b436d54a2f82952d"
     },
     {
       "id": "character/mang-dindo",

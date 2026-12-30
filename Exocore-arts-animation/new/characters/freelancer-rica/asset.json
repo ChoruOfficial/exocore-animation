@@ -4,7 +4,7 @@
   "kind": "character",
   "name": "Rica",
   "author": "Choru Official / Exocore Organization",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Adult freelancer with dark pixie haircut, round glasses, faded denim and laptop.",
   "art": "art.webp",
   "thumbnail": "thumbnail.webp",
@@ -15,15 +15,49 @@
   "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
   "sourceKind": "transparent half-body concept reference",
   "reviewStatus": "reviewed by owner; approved for public publication",
-  "rig_status": "awaiting_full_body_source_or_assembly",
+  "rig_status": "native_compile_and_pose_verified",
   "roleGroup": "adult-work",
   "sheet": "workers-04",
   "cell": 10,
   "thumbnailSha256": "aee6692de87bcdac69f309fc8593d12edbcc57b72ce95547cbc452d23e3e7ded",
   "thumbnailSizeBytes": 12072,
   "catalogOrigin": "new review library",
-  "exojointStatus": "reference_only_not_a_movable_rig",
+  "exojointStatus": "native_compile_and_pose_verified",
   "exojoint": "freelancer-rica.exojoint",
-  "exojointSha256": "c6e761a93a5a01ba1d278db6fd46779d28fdc1913906b94493288959da0b6266",
-  "exojointSizeBytes": 59957
+  "exojointSha256": "b2c7c89825ad25b72515ca1ff91bec43886c609297c6d0960552440c95cf5342",
+  "exojointSizeBytes": 297574,
+  "fullBodySource": "full-body-source.webp",
+  "fullBodySha256": "beceb58bfaad6e3a97b57aa534216ef7b08768a876cb42218c6da9231c687232",
+  "fullBodySizeBytes": 93520,
+  "fullBodyDimensions": [
+    418,
+    960
+  ],
+  "rigParts": 15,
+  "poseFps": 24,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 418,
+      "height": 960,
+      "sha256": "beceb58bfaad6e3a97b57aa534216ef7b08768a876cb42218c6da9231c687232",
+      "sizeBytes": 93520,
+      "sourceKind": "identity-preserving transparent full-body companion",
+      "rig_status": "native_compile_and_pose_verified",
+      "reviewStatus": "reviewed by owner; approved for public publication"
+    }
+  ],
+  "replacesReferenceSha256": "c6e761a93a5a01ba1d278db6fd46779d28fdc1913906b94493288959da0b6266",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.12638888888888888,
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "runtimeVersion": "1.1.5",
+    "runtimeSha256": "5ca2dbac103b4b7b433be40b6fa91585f0faa347aaaca4fcdf88e98cb9ec6daa",
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  }
 }

@@ -4,7 +4,7 @@
   "kind": "character",
   "name": "Lia",
   "author": "Choru Official / Exocore Organization",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Original brunette anime cel, olive jacket; transparent half-body pose.",
   "art": "art.webp",
   "thumbnail": "thumbnail.webp",
@@ -16,9 +16,43 @@
   "sourceKind": "transparent illustration",
   "catalogOrigin": "established original cast",
   "reviewStatus": "reviewed by owner; approved for public publication",
-  "exojointStatus": "reference_only_not_a_movable_rig",
-  "rig_status": "awaiting_full_body_source_or_assembly",
+  "exojointStatus": "native_compile_and_pose_verified",
+  "rig_status": "native_compile_and_pose_verified",
   "exojoint": "lia.exojoint",
-  "exojointSha256": "507be17af4c5e5b79d64d424e4606e41fae934f89bd91a964587487012d08104",
-  "exojointSizeBytes": 215571
+  "exojointSha256": "22f02e7258f1746c1d7147b758abe2743e376650d73d72e4cac506b713e0fffa",
+  "exojointSizeBytes": 278050,
+  "fullBodySource": "full-body-source.webp",
+  "fullBodySha256": "1baf9f564906a0160518cdf8457cbcfb8bea779c57bf7e868404b7590679c667",
+  "fullBodySizeBytes": 90204,
+  "fullBodyDimensions": [
+    421,
+    960
+  ],
+  "rigParts": 15,
+  "poseFps": 24,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 421,
+      "height": 960,
+      "sha256": "1baf9f564906a0160518cdf8457cbcfb8bea779c57bf7e868404b7590679c667",
+      "sizeBytes": 90204,
+      "sourceKind": "identity-preserving transparent full-body companion",
+      "rig_status": "native_compile_and_pose_verified",
+      "reviewStatus": "reviewed by owner; approved for public publication"
+    }
+  ],
+  "replacesReferenceSha256": "507be17af4c5e5b79d64d424e4606e41fae934f89bd91a964587487012d08104",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.12811342592592592,
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "runtimeVersion": "1.1.5",
+    "runtimeSha256": "5ca2dbac103b4b7b433be40b6fa91585f0faa347aaaca4fcdf88e98cb9ec6daa",
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  }
 }

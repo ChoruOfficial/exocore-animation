@@ -4,7 +4,7 @@
   "kind": "character",
   "name": "Mang Arturo",
   "author": "Choru Official / Exocore Organization",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Jeepney driver with gray temples, mustache, pastel polo and checkered scarf.",
   "art": "art.webp",
   "thumbnail": "thumbnail.webp",
@@ -15,15 +15,49 @@
   "sourceCredit": "AI-generated original reference art, matched to the supplied Choru anime illustration direction. Not a rigged character.",
   "sourceKind": "transparent half-body concept reference",
   "reviewStatus": "reviewed by owner; approved for public publication",
-  "rig_status": "awaiting_full_body_source_or_assembly",
+  "rig_status": "native_compile_and_pose_verified",
   "roleGroup": "adult-work",
   "sheet": "workers-04",
   "cell": 9,
   "thumbnailSha256": "88ef2000dc8c0f54188af058fda2f42c7e028e8e8fd058a613af6ea543e1cbfe",
   "thumbnailSizeBytes": 13716,
   "catalogOrigin": "new review library",
-  "exojointStatus": "reference_only_not_a_movable_rig",
+  "exojointStatus": "native_compile_and_pose_verified",
   "exojoint": "mang-arturo.exojoint",
-  "exojointSha256": "7ebefd4356807ccd8c522bddf6b3363d318ade159af1e792b436d54a2f82952d",
-  "exojointSizeBytes": 67560
+  "exojointSha256": "df2a4bc0d71e9be44130e598acf90f6b1613ef8c89bba01f6f2c20a168122443",
+  "exojointSizeBytes": 347635,
+  "fullBodySource": "full-body-source.webp",
+  "fullBodySha256": "dd7d802318e404bd890577f0f3e554fc7c4df6010397337404ddb51b3dbb9f0d",
+  "fullBodySizeBytes": 106340,
+  "fullBodyDimensions": [
+    478,
+    960
+  ],
+  "rigParts": 15,
+  "poseFps": 24,
+  "poses": [
+    {
+      "id": "full-body-neutral",
+      "art": "full-body-source.webp",
+      "width": 478,
+      "height": 960,
+      "sha256": "dd7d802318e404bd890577f0f3e554fc7c4df6010397337404ddb51b3dbb9f0d",
+      "sizeBytes": 106340,
+      "sourceKind": "identity-preserving transparent full-body companion",
+      "rig_status": "native_compile_and_pose_verified",
+      "reviewStatus": "reviewed by owner; approved for public publication"
+    }
+  ],
+  "replacesReferenceSha256": "7ebefd4356807ccd8c522bddf6b3363d318ade159af1e792b436d54a2f82952d",
+  "nativeTest": {
+    "joints": 15,
+    "poseFrames": 5,
+    "changedPixelFraction": 0.14530092592592592,
+    "nativeCompilePassed": true,
+    "actualRenderedPoseChanged": true,
+    "physicalMobileTested": false,
+    "runtimeVersion": "1.1.5",
+    "runtimeSha256": "5ca2dbac103b4b7b433be40b6fa91585f0faa347aaaca4fcdf88e98cb9ec6daa",
+    "notes": "Rigid cutout with independently bound native layers; not weighted deformation."
+  }
 }
