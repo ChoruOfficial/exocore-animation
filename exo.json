@@ -18,7 +18,7 @@
     {
       "id": "org.exocore.ang-ilaw",
       "name": "Exocore 3D Animation",
-      "description": "Reusable native 3D character animation and Filipino world template, including an editable starter and optional 60-shot sample story.",
+      "description": "Modular native 3D animation template. Optional v1.1.0 loose GLB/BLEND characters, rooms, props, guide and motion proofs in the GitHub folder; v1.0.1 starter archive retained.",
       "author": "Choru Official / Exocore Organization",
       "version": "1.0.1",
       "folder": "Ang-Ilaw-sa-Dulo-ng-Daan",

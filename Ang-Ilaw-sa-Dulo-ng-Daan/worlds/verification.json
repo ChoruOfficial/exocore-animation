@@ -1,0 +1,86 @@
+[
+  {
+    "world": "classroom",
+    "file": "classroom.glb",
+    "opened": true,
+    "mesh_objects": 557,
+    "triangles": 39001,
+    "bounds_blender": [
+      [
+        -3.7799999713897705,
+        -5.0,
+        -0.20999999344348907
+      ],
+      [
+        6.300000190734863,
+        5.679999828338623,
+        3.799999952316284
+      ]
+    ],
+    "size_bytes": 3975256,
+    "sha256": "bbae85ba546ecea1b4c4c8337ccd678d8325ac8a5ffc78a25fbd42621ce6c541"
+  },
+  {
+    "world": "classroom",
+    "file": "classroom-native.glb",
+    "opened": true,
+    "mesh_objects": 66,
+    "triangles": 38353,
+    "bounds_blender": [
+      [
+        -3.7799999713897705,
+        -5.0,
+        -0.20999999344348907
+      ],
+      [
+        6.300000190734863,
+        5.680000305175781,
+        3.799999952316284
+      ]
+    ],
+    "size_bytes": 1358704,
+    "sha256": "5183d92d644ddda55eee81662133709c4a54cf03994f383820d6e231000f614d"
+  },
+  {
+    "world": "house",
+    "file": "house.glb",
+    "opened": true,
+    "mesh_objects": 499,
+    "triangles": 27980,
+    "bounds_blender": [
+      [
+        -3.7799999713897705,
+        -5.0,
+        -0.20999999344348907
+      ],
+      [
+        6.300000190734863,
+        5.679999828338623,
+        3.799999952316284
+      ]
+    ],
+    "size_bytes": 3476832,
+    "sha256": "010f68fcf248f76f7207bb24732538ea29582140787556c35a43693d5c16ef51"
+  },
+  {
+    "world": "house",
+    "file": "house-native.glb",
+    "opened": true,
+    "mesh_objects": 61,
+    "triangles": 27332,
+    "bounds_blender": [
+      [
+        -3.7799999713897705,
+        -5.0,
+        -0.20999999344348907
+      ],
+      [
+        6.300000190734863,
+        5.680000305175781,
+        3.799999952316284
+      ]
+    ],
+    "size_bytes": 948288,
+    "sha256": "c30c374f2ec42cf71bfead77b9ebd23dad03850b92d7373c38985b91bb72138b"
+  }
+]

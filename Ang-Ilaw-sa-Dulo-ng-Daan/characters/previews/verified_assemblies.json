@@ -1,0 +1,29 @@
+[
+  {
+    "path": "assembled_examples/deep_school_uniform_short_hair.glb",
+    "sha256": "4c76352511aba97b05aff0a548ea8107bf5d29cf3dbe21ad598f8bc1e9a94979",
+    "size": 665480,
+    "triangles": 25252,
+    "mesh_count": 57,
+    "verified_sleeve_parent": "arm_L_upper",
+    "verified_hair_parent": "head"
+  },
+  {
+    "path": "assembled_examples/light_school_uniform_bob_hair.glb",
+    "sha256": "cb09a2c78ac9b8f926b1b0a4af68dc413e694d83fca730a99768fb50fd1454d9",
+    "size": 662300,
+    "triangles": 25252,
+    "mesh_count": 57,
+    "verified_sleeve_parent": "arm_L_upper",
+    "verified_hair_parent": "head"
+  },
+  {
+    "path": "assembled_examples/medium_daywear_short_hair.glb",
+    "sha256": "8518862fc058b6d3f63604682b33fa7c04a4cdcaac705e5b2bbd682e75153604",
+    "size": 651244,
+    "triangles": 24952,
+    "mesh_count": 54,
+    "verified_sleeve_parent": "arm_L_upper",
+    "verified_hair_parent": "head"
+  }
+]

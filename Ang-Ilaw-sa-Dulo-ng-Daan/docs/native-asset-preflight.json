@@ -1,0 +1,162 @@
+[
+  {
+    "path": "characters/accessories/bob_hair.glb",
+    "bytes": 142376,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 10,
+      "triangles": 5376
+    }
+  },
+  {
+    "path": "characters/accessories/daywear.glb",
+    "bytes": 139872,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 11,
+      "triangles": 5076
+    }
+  },
+  {
+    "path": "characters/accessories/school_uniform.glb",
+    "bytes": 151816,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 14,
+      "triangles": 5376
+    }
+  },
+  {
+    "path": "characters/accessories/short_hair.glb",
+    "bytes": 137848,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 10,
+      "triangles": 5376
+    }
+  },
+  {
+    "path": "characters/assembled_examples/deep_school_uniform_short_hair.glb",
+    "bytes": 665480,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 58,
+      "triangles": 25420
+    }
+  },
+  {
+    "path": "characters/assembled_examples/light_school_uniform_bob_hair.glb",
+    "bytes": 662300,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 58,
+      "triangles": 25420
+    }
+  },
+  {
+    "path": "characters/assembled_examples/medium_daywear_short_hair.glb",
+    "bytes": 651244,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 55,
+      "triangles": 25120
+    }
+  },
+  {
+    "path": "characters/bases/base_deep.glb",
+    "bytes": 371964,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 34,
+      "triangles": 14668
+    }
+  },
+  {
+    "path": "characters/bases/base_light.glb",
+    "bytes": 364092,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 34,
+      "triangles": 14668
+    }
+  },
+  {
+    "path": "characters/bases/base_medium.glb",
+    "bytes": 374220,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 34,
+      "triangles": 14668
+    }
+  },
+  {
+    "path": "props/chair/chair.glb",
+    "bytes": 801760,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle.",
+      "media": 0,
+      "objects": 8,
+      "triangles": 96
+    }
+  },
+  {
+    "path": "props/desk/desk.glb",
+    "bytes": 765996,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle.",
+      "media": 0,
+      "objects": 8,
+      "triangles": 96
+    }
+  },
+  {
+    "path": "props/notebook/notebook.glb",
+    "bytes": 34960,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle.",
+      "media": 0,
+      "objects": 21,
+      "triangles": 276
+    }
+  },
+  {
+    "path": "props/pencil/pencil.glb",
+    "bytes": 369596,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle.",
+      "media": 0,
+      "objects": 3,
+      "triangles": 70
+    }
+  },
+  {
+    "path": "worlds/classroom/classroom-native.glb",
+    "bytes": 1358704,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle.",
+      "media": 0,
+      "objects": 66,
+      "triangles": 38353
+    }
+  },
+  {
+    "path": "worlds/house/house-native.glb",
+    "bytes": 948288,
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle.",
+      "media": 0,
+      "objects": 61,
+      "triangles": 27332
+    }
+  }
+]

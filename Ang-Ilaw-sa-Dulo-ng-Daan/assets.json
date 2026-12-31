@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "id": "org.exocore.ang-ilaw",
+  "version": "1.1.0",
+  "files": [
+    {
+      "path": "characters/README.md",
+      "sizeBytes": 5773,
+      "sha256": "b73e7513fd0a0cc685006abd7c9bb91af0b3f66698cfec857970b6db9caeaae5"
+    },
+    {
+      "path": "characters/manifest.json",
+      "sizeBytes": 5947,
+      "sha256": "cb4e775f126010833129826f5d71e1c9ec7f34bfdbf6009b6b39bf5951e67df0"
+    },
+    {
+      "path": "characters/accessories/bob_hair.glb",
+      "sizeBytes": 142376,
+      "sha256": "842171d16393fc83e8cd921f21934c37de3abe56852c449371f2d7adc52f7daf"
+    },
+    {
+      "path": "characters/accessories/school_uniform.blend",
+      "sizeBytes": 170448,
+      "sha256": "161033a20ab46658721ffb39343ba92614847970e4aed3ab06f63fd056f77d55"
+    },
+    {
+      "path": "characters/accessories/short_hair.blend",
+      "sizeBytes": 161958,
+      "sha256": "9c120cec65a1368b1ebfb7d7fae2798a2dfe89964ee1c5946a1b2c3fa7b6a8f0"
+    },
+    {
+      "path": "characters/accessories/school_uniform.glb",
+      "sizeBytes": 151816,
+      "sha256": "4f9a72d0c8a839195e5b0ad48c90800b1230359589b679bc2c3fab4804ffcd00"
+    },
+    {
+      "path": "characters/accessories/daywear.blend",
+      "sizeBytes": 172031,
+      "sha256": "4bdee84525100ced0953847d3bc96ed5e4ece06032bd9f07aa00e8a0eff7ace5"
+    },
+    {
+      "path": "characters/accessories/daywear.glb",
+      "sizeBytes": 139872,
+      "sha256": "31322f759a3da34a662d7d33ccea8df18f00ab8af78158f32cd13a7184f65ffa"
+    },
+    {
+      "path": "characters/accessories/short_hair.glb",
+      "sizeBytes": 137848,
+      "sha256": "dc51098dac56109c4f18dc46c9b9651d3e392bb321bde5a11a920ec7f63fd22c"
+    },
+    {
+      "path": "characters/accessories/bob_hair.blend",
+      "sizeBytes": 159259,
+      "sha256": "668948d877d0f8bb536aba6f7a99d4c1f79cbb16767c6a1ea2f19b5c7d783af3"
+    },
+    {
+      "path": "characters/bases/base_light.glb",
+      "sizeBytes": 364092,
+      "sha256": "7e1b52ed0aed767ae3bc9c2097825038d0d9d007953fdba4a558058c19b46e15"
+    },
+    {
+      "path": "characters/bases/base_medium.glb",
+      "sizeBytes": 374220,
+      "sha256": "888fe83134db21f066a43ec024e696cfef8b5cffe5202d7977429b5d2856914d"
+    },
+    {
+      "path": "characters/bases/base_deep.glb",
+      "sizeBytes": 371964,
+      "sha256": "1635ce28dbb0967ac32a1bdd9f9238d4411017a86e9f4af77e829437fd6ee09e"
+    },
+    {
+      "path": "characters/bases/base_deep.blend",
+      "sizeBytes": 261018,
+      "sha256": "ea39fa0dde525dd351ef2b896e51d5e2a9a91e559efa020bd0d3ff01a31cbd17"
+    },
+    {
+      "path": "characters/bases/base_light.blend",
+      "sizeBytes": 240435,
+      "sha256": "a9492ac9e8dea1a8bec1d07c0f2545a1a9ffb4f2dfa158a94a628022b2b50e13"
+    },
+    {
+      "path": "characters/bases/base_medium.blend",
+      "sizeBytes": 253087,
+      "sha256": "66ee7460b350285c19bab40675cd34108248ef4ae4398b9bfb6692d120acde78"
+    },
+    {
+      "path": "characters/previews/dressed_examples.jpg",
+      "sizeBytes": 153662,
+      "sha256": "25b73a6115379b37315468b90414da428374d2434dd4b5067caefa7498c1523a"
+    },
+    {
+      "path": "characters/previews/verified_assemblies.json",
+      "sizeBytes": 914,
+      "sha256": "3f6b59fdc33030fe93a84439f70c8220e6f8bafe75df0c978aed619fbf3371b4"
+    },
+    {
+      "path": "characters/previews/neutral_bases.jpg",
+      "sizeBytes": 152738,
+      "sha256": "968ed0479927bbf6b46c050ef498926731dbede1030cd0c31a14a7294fe564ee"
+    },
+    {
+      "path": "characters/previews/verification.json",
+      "sizeBytes": 19860,
+      "sha256": "b7c0182d7bef44996662ae5f14cc91273d999e803dc1be38deb31ff7aa58e930"
+    },
+    {
+      "path": "characters/motion/medium_walk_cycle.blend",
+      "sizeBytes": 262267,
+      "sha256": "aace818f4a347a72cc6544011fae7c28a204a836d66181580feb514ba4dba7f9"
+    },
+    {
+      "path": "characters/motion/walk_verification.json",
+      "sizeBytes": 32115,
+      "sha256": "d4eba8d3ce0c41b9070021733138aec1f6b747d9c393af3b78fb2505ebc45c46"
+    },
+    {
+      "path": "characters/assembled_examples/light_school_uniform_bob_hair.glb",
+      "sizeBytes": 662300,
+      "sha256": "cb09a2c78ac9b8f926b1b0a4af68dc413e694d83fca730a99768fb50fd1454d9"
+    },
+    {
+      "path": "characters/assembled_examples/medium_daywear_short_hair.glb",
+      "sizeBytes": 651244,
+      "sha256": "8518862fc058b6d3f63604682b33fa7c04a4cdcaac705e5b2bbd682e75153604"
+    },
+    {
+      "path": "characters/assembled_examples/deep_school_uniform_short_hair.blend",
+      "sizeBytes": 420927,
+      "sha256": "f90c2650fe00b56382d0cd2b48933d87cac51858032bcf8457f7717efef9d20a"
+    },
+    {
+      "path": "characters/assembled_examples/deep_school_uniform_short_hair.glb",
+      "sizeBytes": 665480,
+      "sha256": "4c76352511aba97b05aff0a548ea8107bf5d29cf3dbe21ad598f8bc1e9a94979"
+    },
+    {
+      "path": "characters/assembled_examples/medium_daywear_short_hair.blend",
+      "sizeBytes": 414827,
+      "sha256": "2ad78fc1a6f42b53b3239b9dcd9019e4aba68870a69a8cb9a7b84c2dd9666b4d"
+    },
+    {
+      "path": "characters/assembled_examples/light_school_uniform_bob_hair.blend",
+      "sizeBytes": 414367,
+      "sha256": "3dca72f3ef8fe61661ecec4e587405ff0aa215a718c3cf1b54bcde239cd3532a"
+    },
+    {
+      "path": "characters/source/assemble_example.py",
+      "sizeBytes": 1312,
+      "sha256": "cd8970794d93a75db9670c2d7668c8739da841668b58e3ab4c5620433d818c07"
+    },
+    {
+      "path": "characters/source/verify_saved_walk.py",
+      "sizeBytes": 805,
+      "sha256": "659b6b3e45b400106a439bd859c13ffede401a98dd21d7ee7b3dd30058d04ec0"
+    },
+    {
+      "path": "characters/source/preview_dressed.py",
+      "sizeBytes": 1953,
+      "sha256": "56c0edec071d9ac33cddb0fc93d105ce2a112ca70a9da19c7f8e949b22b60255"
+    },
+    {
+      "path": "characters/source/verify_dressed.py",
+      "sizeBytes": 1133,
+      "sha256": "cba574eaeb914f8ee8a841769a70396a7691d296cace3ce4bf0eeff070e955ef"
+    },
+    {
+      "path": "characters/source/build_bases.py",
+      "sizeBytes": 13092,
+      "sha256": "9d3fb65f1de1c61498eac06a5e10c7301a17eca941d341388212783ece8724f3"
+    },
+    {
+      "path": "characters/source/verify_and_preview.py",
+      "sizeBytes": 4805,
+      "sha256": "4380df47d9b096cb8127fd88caa02a4926376fe6fe7c363f0a442fba956dd8c7"
+    },
+    {
+      "path": "characters/source/walk_cycle.py",
+      "sizeBytes": 3954,
+      "sha256": "e8f26c07dac2adeea9d89b84dbd95b8a78ef33db37656b58de40f2463d536018"
+    },
+    {
+      "path": "worlds/README.md",
+      "sizeBytes": 3417,
+      "sha256": "a8e8589256f0ecd852b86ad18478dac32d3297e5f678c81f0bdb2991d779b60c"
+    },
+    {
+      "path": "worlds/verification.json",
+      "sizeBytes": 1825,
+      "sha256": "943612c9c2d7c3f94aea12a5d9cf3a348dca5a7c1f0228350718335e96881e6b"
+    },
+    {
+      "path": "worlds/house/asset.json",
+      "sizeBytes": 1407,
+      "sha256": "efb504109578c1724c9f6f38de7d960305d77a2c7933a4306425641cb04e05a4"
+    },
+    {
+      "path": "worlds/house/house-native.glb",
+      "sizeBytes": 948288,
+      "sha256": "c30c374f2ec42cf71bfead77b9ebd23dad03850b92d7373c38985b91bb72138b"
+    },
+    {
+      "path": "worlds/house/native-import.json",
+      "sizeBytes": 340,
+      "sha256": "297f1968a3dc35e498904f6bc6bd76c48ea876c6fe7285be7c2d9e91ed5e1296"
+    },
+    {
+      "path": "worlds/house/house.blend",
+      "sizeBytes": 2166438,
+      "sha256": "d97fa53fcfbdab77bcb135a108478eb1afb40f85bc8fc4adea9e5eda67952291"
+    },
+    {
+      "path": "worlds/house/house.jpg",
+      "sizeBytes": 56831,
+      "sha256": "9daeff19b3cb4a83786b2922243787f29ab40556bbc424368954b7807e817066"
+    },
+    {
+      "path": "worlds/house/house.glb",
+      "sizeBytes": 3476832,
+      "sha256": "010f68fcf248f76f7207bb24732538ea29582140787556c35a43693d5c16ef51"
+    },
+    {
+      "path": "worlds/textures/Dark_Desk_Narra_base.png",
+      "sizeBytes": 361625,
+      "sha256": "06cd1672c154906309ecbfb1b7727ec375fa5f37c5b2dc47dc8fb887c470a0c7"
+    },
+    {
+      "path": "worlds/textures/Varnished_Narra_1_base.png",
+      "sizeBytes": 379400,
+      "sha256": "3a1470a3cf95917e8e20172ef897d627bd3387058611d85166ea4fefae35a79c"
+    },
+    {
+      "path": "worlds/textures/Varnished_Narra_2_base.png",
+      "sizeBytes": 397181,
+      "sha256": "b1efdcf237ed5bcea4abe64ddd5ac92fbec07c89d71ff8a3524060c70fb0b15d"
+    },
+    {
+      "path": "worlds/textures/Cafe_Cream_Plaster_base.png",
+      "sizeBytes": 399496,
+      "sha256": "756c6ed1d4e5af2a663e462cbbf5c6d85ba11966b4dee1ec6ca2f24a7f8dacd1"
+    },
+    {
+      "path": "worlds/textures/Warm_Ivory_Plaster_base.png",
+      "sizeBytes": 395334,
+      "sha256": "d8b7f11b49bb11ba6d7123757ccc8fc80aa4c2b8964ad2d0633a5ac3dff93168"
+    },
+    {
+      "path": "worlds/textures/Varnished_Narra_0_base.png",
+      "sizeBytes": 390786,
+      "sha256": "408ce21ce476d43dc61545891c479b83309014054172a5e56275f3eb312b1d74"
+    },
+    {
+      "path": "worlds/source/build_worlds.py",
+      "sizeBytes": 22911,
+      "sha256": "e5e8b611d317670a04f86a15b28adb54e0ffb3e81075d2c636c4675aabba7c85"
+    },
+    {
+      "path": "worlds/source/verify_worlds.py",
+      "sizeBytes": 1122,
+      "sha256": "2490d8b9d0f252f594338101f58aaa7bb6a1e2604407a41d9ce59e11bae8e907"
+    },
+    {
+      "path": "worlds/source/export_native.py",
+      "sizeBytes": 3870,
+      "sha256": "571ea0931ca4166a6da6d12100da9fda5b3641a407723751e51649fc9d95b0b5"
+    },
+    {
+      "path": "worlds/classroom/asset.json",
+      "sizeBytes": 1440,
+      "sha256": "49e0262b3943be6a0d62c1bdc2e8e7632acbdcc6e202da724d7ed8b86a6feb51"
+    },
+    {
+      "path": "worlds/classroom/classroom.glb",
+      "sizeBytes": 3975256,
+      "sha256": "bbae85ba546ecea1b4c4c8337ccd678d8325ac8a5ffc78a25fbd42621ce6c541"
+    },
+    {
+      "path": "worlds/classroom/classroom.blend",
+      "sizeBytes": 2328309,
+      "sha256": "bed79743439894c67252e147238c88e7d9043861eb8648e791621fb7c56f1a87"
+    },
+    {
+      "path": "worlds/classroom/classroom-native.glb",
+      "sizeBytes": 1358704,
+      "sha256": "5183d92d644ddda55eee81662133709c4a54cf03994f383820d6e231000f614d"
+    },
+    {
+      "path": "worlds/classroom/native-import.json",
+      "sizeBytes": 344,
+      "sha256": "6d855d8e5c775202f30b12b9b08a6eb2cc0104d6a4841436aee03574483ce633"
+    },
+    {
+      "path": "worlds/classroom/classroom.jpg",
+      "sizeBytes": 72647,
+      "sha256": "4fe69bbddf6ffdc8be1f04e610670a2c5b82bc0a2eb681d8f2c3b36307ba0080"
+    },
+    {
+      "path": "props/pencil/pencil.blend",
+      "sizeBytes": 2037613,
+      "sha256": "2706b80882ad470db3e55a18280d61447303db79e5ec7ef705c7d4a870367f41"
+    },
+    {
+      "path": "props/pencil/asset.json",
+      "sizeBytes": 227,
+      "sha256": "3eb8a3487fb0d194a086889e9f617ea1c0ed6d0574cf03974322f2c559274250"
+    },
+    {
+      "path": "props/pencil/pencil.glb",
+      "sizeBytes": 369596,
+      "sha256": "62a43a6ae1b0d36e76c3b5f73d712324c82bf312ab2c124a9e933d693905578e"
+    },
+    {
+      "path": "props/desk/asset.json",
+      "sizeBytes": 223,
+      "sha256": "988cebd384c89602dd0a784e21903ee3ed82aa121d8520367b9b2e7d3c37638f"
+    },
+    {
+      "path": "props/desk/desk.glb",
+      "sizeBytes": 765996,
+      "sha256": "16e59fb499955fb213807f9fb8fd75df8705c0a0c79c0d85affafd4f5e1a9d4b"
+    },
+    {
+      "path": "props/desk/desk.blend",
+      "sizeBytes": 2037948,
+      "sha256": "8691f97e25a0c05e8a558911fddbb82f4add748e4fb58a7b0b216b995bf94813"
+    },
+    {
+      "path": "props/chair/asset.json",
+      "sizeBytes": 225,
+      "sha256": "c4a84399bec300309726c1b63e92ef4fd74f76a54fd0a48ee9aaaa2e41a3b618"
+    },
+    {
+      "path": "props/chair/chair.glb",
+      "sizeBytes": 801760,
+      "sha256": "d0119ee3db8db2fc157331866ee6a9776b006fccfbce12af837fb803c85cbe4c"
+    },
+    {
+      "path": "props/chair/chair.blend",
+      "sizeBytes": 2037786,
+      "sha256": "2733f96261c5b9c2ef05ca8de123d61206e00dcdae37030ea65e62f4f186e028"
+    },
+    {
+      "path": "props/notebook/asset.json",
+      "sizeBytes": 232,
+      "sha256": "84a5580126ed2370a991e276024a7fa2b1fd2b8920b8f340fa069ec433714ca0"
+    },
+    {
+      "path": "props/notebook/notebook.glb",
+      "sizeBytes": 34960,
+      "sha256": "0af73adfbc1c4185798fd4a6c84c43c24e06eb4d8cd2a0d0198af29ed18c51d1"
+    },
+    {
+      "path": "props/notebook/notebook.blend",
+      "sizeBytes": 2041298,
+      "sha256": "efd326a3f4709c442b170f10ae8d3ed7ad7e091701aeef1e2e65b897cb0688dd"
+    }
+  ],
+  "download": "Choose files by intended asset. No mandatory full asset pack."
+}

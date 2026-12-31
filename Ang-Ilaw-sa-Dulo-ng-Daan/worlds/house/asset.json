@@ -1,0 +1,53 @@
+{
+  "id": "location/house-sunny-v2",
+  "name": "House \u2013 Luminous Interior",
+  "geometry": "house.glb",
+  "editable": "house.blend",
+  "preview": "house.jpg",
+  "axis": "Blender Z-up; glTF Y-up on export; origin floor center at (0,0,0)",
+  "stage_blender": {
+    "x": [
+      -1.1,
+      1.1
+    ],
+    "y": [
+      -1.7,
+      -0.4
+    ],
+    "z": 0
+  },
+  "camera_blender": {
+    "position": [
+      -2.1,
+      -4.15,
+      1.88
+    ],
+    "target": [
+      0.1,
+      1.35,
+      1.42
+    ],
+    "lens_mm": 25
+  },
+  "mesh_objects": 499,
+  "evaluated_triangles": 27980,
+  "shader": "GLB PBR base-color maps and scalar roughness/metalness; Blender scene includes micro-bump, real sun shadows, transparent louvers, emissive lamps and light rig; only verified native ExoMotion features may be claimed.",
+  "source": "Entirely original generated geometry and procedural wood/plaster texture; no reference video imagery.",
+  "native_geometry": "house-native.glb",
+  "native_mesh_objects": 61,
+  "native_triangles": 27332,
+  "files": {
+    "house.glb": {
+      "sizeBytes": 3476832,
+      "sha256": "010f68fcf248f76f7207bb24732538ea29582140787556c35a43693d5c16ef51",
+      "meshes": 499,
+      "imageMaps": 5
+    },
+    "house-native.glb": {
+      "sizeBytes": 948288,
+      "sha256": "c30c374f2ec42cf71bfead77b9ebd23dad03850b92d7373c38985b91bb72138b",
+      "meshes": 61,
+      "imageMaps": 0
+    }
+  }
+}

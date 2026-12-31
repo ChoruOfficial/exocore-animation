@@ -1,0 +1,7 @@
+{
+  "id": "prop/notebook",
+  "name": "notebook",
+  "mesh_parts": 21,
+  "author": "Exocore Organization",
+  "source": "Original authored classroom geometry; modular asset centered at origin. Native importer uses RGB geometry only."
+}

@@ -1,0 +1,2 @@
+# Native ExoMotion 3D starter — loose project sources
+Actual native export contents, unpacked as requested: project.xml with the bundled licensed typeface in fonts/. Original local native save/reopen test matched frame 65 pixel-for-pixel. ExoMotion's catalog v1.0.1 still uses the previous ZIP package; this new folder is a developer-readable source example, not a downloaded/installed template package.

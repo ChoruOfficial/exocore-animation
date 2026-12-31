@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "org.exocore.animation.character-bases",
+  "version": "2.0.0",
+  "author": "Choru Official / Exocore Organization",
+  "description": "Three hair-free/outfit-free stylized 3D neutral character bases with editable rigid joints, optional separable accessories and actual Blender walk proof.",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 5773,
+      "sha256": "b73e7513fd0a0cc685006abd7c9bb91af0b3f66698cfec857970b6db9caeaae5"
+    },
+    {
+      "path": "accessories/bob_hair.blend",
+      "size": 159259,
+      "sha256": "668948d877d0f8bb536aba6f7a99d4c1f79cbb16767c6a1ea2f19b5c7d783af3"
+    },
+    {
+      "path": "accessories/bob_hair.glb",
+      "size": 142376,
+      "sha256": "842171d16393fc83e8cd921f21934c37de3abe56852c449371f2d7adc52f7daf"
+    },
+    {
+      "path": "accessories/daywear.blend",
+      "size": 172031,
+      "sha256": "4bdee84525100ced0953847d3bc96ed5e4ece06032bd9f07aa00e8a0eff7ace5"
+    },
+    {
+      "path": "accessories/daywear.glb",
+      "size": 139872,
+      "sha256": "31322f759a3da34a662d7d33ccea8df18f00ab8af78158f32cd13a7184f65ffa"
+    },
+    {
+      "path": "accessories/school_uniform.blend",
+      "size": 170448,
+      "sha256": "161033a20ab46658721ffb39343ba92614847970e4aed3ab06f63fd056f77d55"
+    },
+    {
+      "path": "accessories/school_uniform.glb",
+      "size": 151816,
+      "sha256": "4f9a72d0c8a839195e5b0ad48c90800b1230359589b679bc2c3fab4804ffcd00"
+    },
+    {
+      "path": "accessories/short_hair.blend",
+      "size": 161958,
+      "sha256": "9c120cec65a1368b1ebfb7d7fae2798a2dfe89964ee1c5946a1b2c3fa7b6a8f0"
+    },
+    {
+      "path": "accessories/short_hair.glb",
+      "size": 137848,
+      "sha256": "dc51098dac56109c4f18dc46c9b9651d3e392bb321bde5a11a920ec7f63fd22c"
+    },
+    {
+      "path": "assembled_examples/deep_school_uniform_short_hair.blend",
+      "size": 420927,
+      "sha256": "f90c2650fe00b56382d0cd2b48933d87cac51858032bcf8457f7717efef9d20a"
+    },
+    {
+      "path": "assembled_examples/deep_school_uniform_short_hair.glb",
+      "size": 665480,
+      "sha256": "4c76352511aba97b05aff0a548ea8107bf5d29cf3dbe21ad598f8bc1e9a94979"
+    },
+    {
+      "path": "assembled_examples/light_school_uniform_bob_hair.blend",
+      "size": 414367,
+      "sha256": "3dca72f3ef8fe61661ecec4e587405ff0aa215a718c3cf1b54bcde239cd3532a"
+    },
+    {
+      "path": "assembled_examples/light_school_uniform_bob_hair.glb",
+      "size": 662300,
+      "sha256": "cb09a2c78ac9b8f926b1b0a4af68dc413e694d83fca730a99768fb50fd1454d9"
+    },
+    {
+      "path": "assembled_examples/medium_daywear_short_hair.blend",
+      "size": 414827,
+      "sha256": "2ad78fc1a6f42b53b3239b9dcd9019e4aba68870a69a8cb9a7b84c2dd9666b4d"
+    },
+    {
+      "path": "assembled_examples/medium_daywear_short_hair.glb",
+      "size": 651244,
+      "sha256": "8518862fc058b6d3f63604682b33fa7c04a4cdcaac705e5b2bbd682e75153604"
+    },
+    {
+      "path": "bases/base_deep.blend",
+      "size": 261018,
+      "sha256": "ea39fa0dde525dd351ef2b896e51d5e2a9a91e559efa020bd0d3ff01a31cbd17"
+    },
+    {
+      "path": "bases/base_deep.glb",
+      "size": 371964,
+      "sha256": "1635ce28dbb0967ac32a1bdd9f9238d4411017a86e9f4af77e829437fd6ee09e"
+    },
+    {
+      "path": "bases/base_light.blend",
+      "size": 240435,
+      "sha256": "a9492ac9e8dea1a8bec1d07c0f2545a1a9ffb4f2dfa158a94a628022b2b50e13"
+    },
+    {
+      "path": "bases/base_light.glb",
+      "size": 364092,
+      "sha256": "7e1b52ed0aed767ae3bc9c2097825038d0d9d007953fdba4a558058c19b46e15"
+    },
+    {
+      "path": "bases/base_medium.blend",
+      "size": 253087,
+      "sha256": "66ee7460b350285c19bab40675cd34108248ef4ae4398b9bfb6692d120acde78"
+    },
+    {
+      "path": "bases/base_medium.glb",
+      "size": 374220,
+      "sha256": "888fe83134db21f066a43ec024e696cfef8b5cffe5202d7977429b5d2856914d"
+    },
+    {
+      "path": "motion/medium_walk_cycle.blend",
+      "size": 262267,
+      "sha256": "aace818f4a347a72cc6544011fae7c28a204a836d66181580feb514ba4dba7f9"
+    },
+    {
+      "path": "motion/walk_verification.json",
+      "size": 32115,
+      "sha256": "d4eba8d3ce0c41b9070021733138aec1f6b747d9c393af3b78fb2505ebc45c46"
+    },
+    {
+      "path": "previews/dressed_examples.jpg",
+      "size": 153662,
+      "sha256": "25b73a6115379b37315468b90414da428374d2434dd4b5067caefa7498c1523a"
+    },
+    {
+      "path": "previews/neutral_bases.jpg",
+      "size": 152738,
+      "sha256": "968ed0479927bbf6b46c050ef498926731dbede1030cd0c31a14a7294fe564ee"
+    },
+    {
+      "path": "previews/verification.json",
+      "size": 19860,
+      "sha256": "b7c0182d7bef44996662ae5f14cc91273d999e803dc1be38deb31ff7aa58e930"
+    },
+    {
+      "path": "previews/verified_assemblies.json",
+      "size": 914,
+      "sha256": "3f6b59fdc33030fe93a84439f70c8220e6f8bafe75df0c978aed619fbf3371b4"
+    },
+    {
+      "path": "source/assemble_example.py",
+      "size": 1312,
+      "sha256": "cd8970794d93a75db9670c2d7668c8739da841668b58e3ab4c5620433d818c07"
+    },
+    {
+      "path": "source/build_bases.py",
+      "size": 13092,
+      "sha256": "9d3fb65f1de1c61498eac06a5e10c7301a17eca941d341388212783ece8724f3"
+    },
+    {
+      "path": "source/preview_dressed.py",
+      "size": 1953,
+      "sha256": "56c0edec071d9ac33cddb0fc93d105ce2a112ca70a9da19c7f8e949b22b60255"
+    },
+    {
+      "path": "source/verify_and_preview.py",
+      "size": 4805,
+      "sha256": "4380df47d9b096cb8127fd88caa02a4926376fe6fe7c363f0a442fba956dd8c7"
+    },
+    {
+      "path": "source/verify_dressed.py",
+      "size": 1133,
+      "sha256": "cba574eaeb914f8ee8a841769a70396a7691d296cace3ce4bf0eeff070e955ef"
+    },
+    {
+      "path": "source/verify_saved_walk.py",
+      "size": 805,
+      "sha256": "659b6b3e45b400106a439bd859c13ffede401a98dd21d7ee7b3dd30058d04ec0"
+    },
+    {
+      "path": "source/walk_cycle.py",
+      "size": 3954,
+      "sha256": "e8f26c07dac2adeea9d89b84dbd95b8a78ef33db37656b58de40f2463d536018"
+    }
+  ]
+}

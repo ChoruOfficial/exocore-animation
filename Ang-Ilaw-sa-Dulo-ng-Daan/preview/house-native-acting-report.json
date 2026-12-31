@@ -1,0 +1,23 @@
+{
+  "native_release": "v1.1.5",
+  "objects": 232,
+  "key_edits": 93,
+  "source_rig_count": 171,
+  "stance_samples": 0,
+  "maximum_sampled_ankle_plane_error_m": null,
+  "geometric_clamp_max_m": 0.0,
+  "duration_seconds": 4,
+  "fps": 24,
+  "render_seconds": 11.335706294000374,
+  "preflight": {
+    "elapsed_ms": 133,
+    "inserted": false,
+    "name": "house-cast-native",
+    "stats": {
+      "import_note": "Imported geometry and base RGB only. Textures (including KHR_texture_transform, BasisU and WebP), PBR shading, opacity, authored normals, rigs and animation are omitted. Vertex colors, when supplied, are averaged per triangle. Omitted visual extensions: KHR_materials_specular.",
+      "media": 0,
+      "objects": 232,
+      "triangles": 103292
+    }
+  }
+}

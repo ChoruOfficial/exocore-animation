@@ -1,0 +1,7 @@
+{
+  "file": "classroom-native.glb",
+  "mesh_objects": 66,
+  "triangles": 38353,
+  "format": "glTF 2.0 binary, grouped named geometry; base color factors only; no transparent glass panes, no texture dependencies",
+  "note": "Native support requires actual target importer test; source .blend and full colored textural GLB retained separately."
+}

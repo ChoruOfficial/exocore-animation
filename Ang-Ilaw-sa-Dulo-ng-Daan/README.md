@@ -1,12 +1,20 @@
 # Exocore 3D Animation
-**Exocore Organization / Choru Official • v1.0.1**
+**Exocore Organization / Choru Official · v1.1.0**
 
-The example film, **Ang Ilaw sa Dulo ng Daan**, is a ten-minute original Filipino animated story about Jun and Tatay Ben building a useful light for their barangay. Native ExoMotion 3D with 60 shots and nine distinct sets.
+Reusable 3D character and environment toolkit. The three neutral character bases are deliberately hair-free and garment-free non-anatomical mannequins for custom clothing. Select a skin palette, attach independent hair/outfits, adjust the face and pose. Three dressed examples, an analytically solved source walk, two original lit 3D interiors and independent props are included.
 
-## Download
-- [Starter template](template.zip): small, independently editable first scene, thumbnail and guide.
-- [Shots 01–15](editable-shots-01-15.zip), [16–30](editable-shots-16-30.zip), [31–45](editable-shots-31-45.zip) and [46–60](editable-shots-46-60.zip): import the individual project ZIPs from these collections in order.
-- [3D worlds and production source](worlds-and-source.zip): reusable eight character and nine world GLBs, story and production examples.
-- [Full film](film-web.mp4) and [shot contact sheet](contact-sheet.jpg): actual rendered results.
+## Folder layout (download files individually)
+- [characters/](characters/): base, accessories, assembled examples, motion, source, verification.
+- [worlds/](worlds/): classroom and house. Full BLEND / textured GLB + reduced native RGB GLB; original textures and previews.
+- [props/](props/): desk, chair, notebook, pencil (individual GLB and BLEND).
+- [examples/](examples/): native MCP and source assembly recipes.
+- [docs/](docs/): reference observations, actual quality checks and native compatibility limitations.
+- [preview/](preview/): genuine rendered native scene and separate Blender material/gait proofs.
 
-The catalog downloads only the three-file starter template. The rest is optional. The silent film is exactly 600 seconds, 360×640, with 7,200 authored 12 FPS samples presented at 24 FPS (14,400 decoded delivery frames). It uses native CPU shading for practical rendering. The existing Choru Animation template is unchanged.
+## Starter
+The public catalog retains its previous v1.0.1 downloadable archive because the owner requested loose folders only. This v1.1.0 toolkit includes the new native starter as loose source files under examples/native-project/ (project.xml and font); it is not an app-installed ZIP, and no new archive has been published. The updated standalone thumbnail and skill are visible here.
+
+The new loose native project shows three characters in the house, camera, blink and head reactions, and editable white captions with a dark outline and current word highlight. No old solid footer. The two-second dressed walking proof is from editable Blender animation, **not a claim of native walk correctness**. Native renderer v1.1.5 imports base RGB geometry only; full material shading belongs to the source BLEND until supported and verified. See [compatibility findings](docs/native-compatibility.md).
+
+## Previous example film
+Ang Ilaw sa Dulo ng Daan is the original 10-minute silent sample, retained as historical film and 60 editable shots. New caption styling applies to the new starter and future projects; older exports are not silently overwritten.

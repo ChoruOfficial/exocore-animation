@@ -1,27 +1,26 @@
 ---
 name: exocore-3d-animation
-description: Author original native ExoMotion 3D animated stories with expressive articulated characters, Filipino worlds and intentional camera staging.
-version: "1.0.1"
+description: Create native editable 3D motion stories with reusable modular characters, expressive physical acting, Filipino worlds and clean timed subtitles.
+version: "1.1.0"
 author: Choru Official / Exocore Organization
 template_id: org.exocore.ang-ilaw
 ---
 # Exocore 3D Animation
-The sample film is Ang Ilaw sa Dulo ng Daan. This is a native 3D story template, separate from the original 2D Choru animation catalog. The downloaded project is the editable eight-second opening scene; the full 10-minute story comprises 60 separate editable projects, available on demand in the four companion shot archives. Do not concatenate all scenes into one large project on low-memory devices.
+The template is a reusable toolkit, not a mandatory plot. Ang Ilaw sa Dulo ng Daan is the prior sample. Work through native ExoMotion MCP; never substitute flattened rendered footage for editable animation.
 
-## Native editing workflow
-1. Ask for the story, length, characters, locations, language, and aspect ratio only when unspecified. Do not replace an existing project to continue it.
-2. List actual MCP tools and capabilities. For existing work, list projects, locate the exact ID, inspect all layers/scene3d parts/keyframes, resume the same project, and preview before changing it. For a new work, open an independent copy of this template.
-3. Review the storyboard in story.json. Create new locations driven by story; preserve established character identity. The reusable worlds-and-source.zip contains eight character GLBs, nine native world GLBs, manifests and example source code. Use the existing native 3D import and scene tools, not a flattened video.
-4. Author real object, joint, camera and expression keyframes. Keep paths stable and use the actual scene/layer/part IDs. Inspect preview at start/middle/end of every shot. Preserve planted foot contacts and vary acting, camera position and timing. Avoid repeating the same pose or location without storytelling purpose.
-5. Keep effects and shader controls within the native renderer's actual advertised capabilities. Use simplified native material, shadow and light settings for low-end devices; compare real GPU/CPU samples before rerendering a long film. No claim of skinned meshes or full physically based materials unless the current engine implements them.
-6. For dialogue, obtain aligned word/phoneme timing before generating mouth poses. This example is silent with editable Filipino captions; it does not contain voice audio or true audio-aligned lip sync.
-7. Save each original character/world and continuity metadata in the configured private asset library, and verify readback. Save and reopen the project to check identity, timing, transforms and export. Never silently change a prior episode.
-8. Export native rendered video and validate actual duration, frame count and visible composition. Do not publish or delete user files without permission.
+## Start or resume
+Discover actual current tools and skill_read topics projects, templates, scene3d, text, preview, story_assets, media. Continuation: project_list → exact ID → paginate project_inspect → project_resume, then inspect named layers, scene parts and real previews. Never create a replacement project to continue. For a new story ask only for unknown story/length/format/style/voice; use template_list and download/open only exact selected template, read template_skill_read. Keep stable identities.
 
-## Full film and reusable examples
-- project.zip: actual opening shot, 8 seconds, native 12 FPS.
-- editable-shots-01-15.zip, editable-shots-16-30.zip, editable-shots-31-45.zip and editable-shots-46-60.zip: all 60 independently importable project ZIPs; sequential order is 01 to 60. Download only when needed.
-- worlds-and-source.zip: original authored 3D assets and production scripts. The scripts are documented production examples; the original development checkout and companion reference assets are not bundled, so running the entire build pipeline from scratch requires adapting paths/dependencies. GLBs and native project ZIPs are portable.
-- story.json and Film.srt: shot/story and subtitle timecodes.
-- film-web.mp4: full 600-second silent mobile preview, 360x640, authored 12 FPS and repeated-frame 24 FPS delivery. The long film uses native CPU shading, not full per-frame GPU cinematic finishing.
-- verification.json: original decoded native video and output checks. Technical verification is not a guarantee of artistic quality or physical mobile GPU compatibility.
+## Folder assets
+characters/bases: neutral light, medium, deep bases, no fixed clothes or hair. characters/accessories: optional separate garments and hairstyles. characters/assembled_examples: dressed examples, .blend and GLB. characters/motion: actual source gait and stance audit. worlds: independently selectable classroom/house assets with source materials and native-compatible variants. props: reusable small components if available. examples: verified native editing and captions. docs: reference and quality notes. Select files, do not download entire repository. Save new assets and continuity in user's actual private library, stable IDs and named parts, verify readback. Do not publish user-created files without authorization.
+
+## Native 3D quality
+Read model_preflight. Import original actual geometry; native official 1.1.5 omits textures/PBR/opacity/authored normals/rigs/animations. Recreate pivots and parent links using returned object IDs. Support light/medium/deep paletted skin, eye and mouth expression, distinct clothing and hair. Walk with actual shoulder/elbow/hip/knee/foot articulation, planted foot verification, root travel, counter-swing and head anticipation. Vary actions and locations according to story. Use coherent 3D camera, real props, rich source wood grain, sunlight and grounded contacts. Compare actual native and richer source shader proofs, never claim full PBR parity on unsupported backend. If renderer lacks features, explicitly document gaps instead of pretending. Use compact preview and bounded memory.
+
+## Subtitles
+Replace old opaque caption panel in new copy only; bold white with crisp dark stroke, active word gold/cyan/green, no block/shadow. Short groups, 1–2 lines near 65–80% height, no faces obscured. Align to real speech word intervals, or explicitly authored cues for silent preview. See examples/caption_recipe.py. Keep audio, unrelated layers and older source projects.
+
+## QA
+Verify import, object counts, named pivots, body action and gaze, floor contact, camera and prop framing; inspect actual preview and export at meaningful beats; save/reopen. Measure frame duration, memory and native vs source visual differences. Do not use external render to masquerade as native editable project. Preserve original reference footage privately only.
+
+**Current native compatibility gate:** Official v1.1.5 native walking tests showed detached projected limb meshes even while reported pivots matched numerical targets. Do not reuse failed native gait trials. Use verified source .blend gait and matching rig math, but only ship native gait after actual visual contact verification; see docs/native-compatibility.md. Native starter demonstrates intact head/eye reactions, camera and active-word captions. The original 10-minute story remains historical example, with older caption style, not the recommended subtitle recipe.

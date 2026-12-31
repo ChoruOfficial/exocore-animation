@@ -1,0 +1,7 @@
+{
+  "id": "prop/pencil",
+  "name": "pencil",
+  "mesh_parts": 3,
+  "author": "Exocore Organization",
+  "source": "Original authored classroom geometry; modular asset centered at origin. Native importer uses RGB geometry only."
+}

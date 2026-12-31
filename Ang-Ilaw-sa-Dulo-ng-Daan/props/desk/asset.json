@@ -1,0 +1,7 @@
+{
+  "id": "prop/desk",
+  "name": "desk",
+  "mesh_parts": 8,
+  "author": "Exocore Organization",
+  "source": "Original authored classroom geometry; modular asset centered at origin. Native importer uses RGB geometry only."
+}

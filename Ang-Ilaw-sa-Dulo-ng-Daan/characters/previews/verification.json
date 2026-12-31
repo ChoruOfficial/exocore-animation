@@ -1,0 +1,1035 @@
+[
+  {
+    "path": "accessories/bob_hair.glb",
+    "sha256": "842171d16393fc83e8cd921f21934c37de3abe56852c449371f2d7adc52f7daf",
+    "size": 142376,
+    "mesh_count": 10,
+    "triangles": 5376,
+    "bounds": [
+      [
+        -0.474,
+        -0.2,
+        1.185
+      ],
+      [
+        0.474,
+        0.283,
+        1.96608
+      ]
+    ],
+    "names": [
+      "hair_bob_back",
+      "hair_bob_fringe_0",
+      "hair_bob_fringe_1",
+      "hair_bob_fringe_2",
+      "hair_bob_side_L",
+      "hair_bob_side_R",
+      "hair_bob_strand_0",
+      "hair_bob_strand_1",
+      "hair_bob_strand_2",
+      "hair_bob_strand_3"
+    ]
+  },
+  {
+    "path": "accessories/daywear.glb",
+    "sha256": "31322f759a3da34a662d7d33ccea8df18f00ab8af78158f32cd13a7184f65ffa",
+    "size": 139872,
+    "mesh_count": 11,
+    "triangles": 5076,
+    "bounds": [
+      [
+        -0.343,
+        -0.16539,
+        0.53
+      ],
+      [
+        0.343,
+        0.15,
+        1.269
+      ]
+    ],
+    "names": [
+      "outfit_day_button_0",
+      "outfit_day_button_1",
+      "outfit_day_collar_L",
+      "outfit_day_collar_R",
+      "outfit_day_pocket",
+      "outfit_day_shirt",
+      "outfit_day_shirt_outline",
+      "outfit_day_shorts",
+      "outfit_day_sleeve_L",
+      "outfit_day_sleeve_R"
+    ]
+  },
+  {
+    "path": "accessories/school_uniform.glb",
+    "sha256": "4f9a72d0c8a839195e5b0ad48c90800b1230359589b679bc2c3fab4804ffcd00",
+    "size": 151816,
+    "mesh_count": 14,
+    "triangles": 5376,
+    "bounds": [
+      [
+        -0.363,
+        -0.192,
+        0.53
+      ],
+      [
+        0.363,
+        0.15,
+        1.269
+      ]
+    ],
+    "names": [
+      "outfit_school_button_0",
+      "outfit_school_button_1",
+      "outfit_school_collar_L",
+      "outfit_school_collar_R",
+      "outfit_school_id",
+      "outfit_school_id_clip",
+      "outfit_school_lanyard_L",
+      "outfit_school_lanyard_R",
+      "outfit_school_shirt",
+      "outfit_school_shirt_outline",
+      "outfit_school_shorts",
+      "outfit_school_sleeve_L",
+      "outfit_school_sleeve_R"
+    ]
+  },
+  {
+    "path": "accessories/short_hair.glb",
+    "sha256": "dc51098dac56109c4f18dc46c9b9651d3e392bb321bde5a11a920ec7f63fd22c",
+    "size": 137848,
+    "mesh_count": 10,
+    "triangles": 5376,
+    "bounds": [
+      [
+        -0.439,
+        -0.198,
+        1.409
+      ],
+      [
+        0.439,
+        0.199,
+        1.971
+      ]
+    ],
+    "names": [
+      "hair_cap",
+      "hair_fringe_0",
+      "hair_fringe_1",
+      "hair_fringe_2",
+      "hair_side_L",
+      "hair_side_R",
+      "hair_strand_0",
+      "hair_strand_1",
+      "hair_strand_2",
+      "hair_strand_3"
+    ]
+  },
+  {
+    "path": "assembled_examples/deep_school_uniform_short_hair.glb",
+    "sha256": "4c76352511aba97b05aff0a548ea8107bf5d29cf3dbe21ad598f8bc1e9a94979",
+    "size": 665480,
+    "mesh_count": 58,
+    "triangles": 25420,
+    "bounds": [
+      [
+        -0.464,
+        -0.20466,
+        0.001
+      ],
+      [
+        0.464,
+        0.2,
+        1.971
+      ]
+    ],
+    "names": [
+      "arm_L_forearm",
+      "arm_L_upper",
+      "arm_R_forearm",
+      "arm_R_upper",
+      "body_outline",
+      "brow_L",
+      "brow_R",
+      "catchlight_L",
+      "catchlight_R",
+      "cheek_L",
+      "cheek_R",
+      "ear_L",
+      "ear_R",
+      "ear_rim_L",
+      "ear_rim_R",
+      "eye_L",
+      "eye_R",
+      "eye_white_L",
+      "eye_white_R",
+      "foot_L",
+      "foot_R",
+      "hair_cap",
+      "hair_fringe_0",
+      "hair_fringe_1",
+      "hair_fringe_2",
+      "hair_side_L",
+      "hair_side_R",
+      "hair_strand_0",
+      "hair_strand_1",
+      "hair_strand_2",
+      "hair_strand_3",
+      "hand_L",
+      "hand_R",
+      "head",
+      "head_outline",
+      "leg_L_shin",
+      "leg_L_thigh",
+      "leg_R_shin",
+      "leg_R_thigh",
+      "mouth",
+      "neck",
+      "outfit_school_button_0",
+      "outfit_school_button_1",
+      "outfit_school_collar_L",
+      "outfit_school_collar_R",
+      "outfit_school_id",
+      "outfit_school_id_clip",
+      "outfit_school_lanyard_L",
+      "outfit_school_lanyard_R",
+      "outfit_school_shirt",
+      "outfit_school_shirt_outline",
+      "outfit_school_shorts",
+      "outfit_school_sleeve_L",
+      "outfit_school_sleeve_R",
+      "pupil_L",
+      "pupil_R",
+      "root_body",
+      "socket_face",
+      "socket_hair",
+      "socket_left_hand",
+      "socket_right_hand",
+      "socket_shirt",
+      "socket_waist"
+    ]
+  },
+  {
+    "path": "assembled_examples/light_school_uniform_bob_hair.glb",
+    "sha256": "cb09a2c78ac9b8f926b1b0a4af68dc413e694d83fca730a99768fb50fd1454d9",
+    "size": 662300,
+    "mesh_count": 58,
+    "triangles": 25420,
+    "bounds": [
+      [
+        -0.474,
+        -0.20466,
+        0.001
+      ],
+      [
+        0.474,
+        0.283,
+        1.96608
+      ]
+    ],
+    "names": [
+      "arm_L_forearm",
+      "arm_L_upper",
+      "arm_R_forearm",
+      "arm_R_upper",
+      "body_outline",
+      "brow_L",
+      "brow_R",
+      "catchlight_L",
+      "catchlight_R",
+      "cheek_L",
+      "cheek_R",
+      "ear_L",
+      "ear_R",
+      "ear_rim_L",
+      "ear_rim_R",
+      "eye_L",
+      "eye_R",
+      "eye_white_L",
+      "eye_white_R",
+      "foot_L",
+      "foot_R",
+      "hair_bob_back",
+      "hair_bob_fringe_0",
+      "hair_bob_fringe_1",
+      "hair_bob_fringe_2",
+      "hair_bob_side_L",
+      "hair_bob_side_R",
+      "hair_bob_strand_0",
+      "hair_bob_strand_1",
+      "hair_bob_strand_2",
+      "hair_bob_strand_3",
+      "hand_L",
+      "hand_R",
+      "head",
+      "head_outline",
+      "leg_L_shin",
+      "leg_L_thigh",
+      "leg_R_shin",
+      "leg_R_thigh",
+      "mouth",
+      "neck",
+      "outfit_school_button_0",
+      "outfit_school_button_1",
+      "outfit_school_collar_L",
+      "outfit_school_collar_R",
+      "outfit_school_id",
+      "outfit_school_id_clip",
+      "outfit_school_lanyard_L",
+      "outfit_school_lanyard_R",
+      "outfit_school_shirt",
+      "outfit_school_shirt_outline",
+      "outfit_school_shorts",
+      "outfit_school_sleeve_L",
+      "outfit_school_sleeve_R",
+      "pupil_L",
+      "pupil_R",
+      "root_body",
+      "socket_face",
+      "socket_hair",
+      "socket_left_hand",
+      "socket_right_hand",
+      "socket_shirt",
+      "socket_waist"
+    ]
+  },
+  {
+    "path": "assembled_examples/medium_daywear_short_hair.glb",
+    "sha256": "8518862fc058b6d3f63604682b33fa7c04a4cdcaac705e5b2bbd682e75153604",
+    "size": 651244,
+    "mesh_count": 55,
+    "triangles": 25120,
+    "bounds": [
+      [
+        -0.464,
+        -0.20466,
+        0.001
+      ],
+      [
+        0.464,
+        0.2,
+        1.971
+      ]
+    ],
+    "names": [
+      "arm_L_forearm",
+      "arm_L_upper",
+      "arm_R_forearm",
+      "arm_R_upper",
+      "body_outline",
+      "brow_L",
+      "brow_R",
+      "catchlight_L",
+      "catchlight_R",
+      "cheek_L",
+      "cheek_R",
+      "ear_L",
+      "ear_R",
+      "ear_rim_L",
+      "ear_rim_R",
+      "eye_L",
+      "eye_R",
+      "eye_white_L",
+      "eye_white_R",
+      "foot_L",
+      "foot_R",
+      "hair_cap",
+      "hair_fringe_0",
+      "hair_fringe_1",
+      "hair_fringe_2",
+      "hair_side_L",
+      "hair_side_R",
+      "hair_strand_0",
+      "hair_strand_1",
+      "hair_strand_2",
+      "hair_strand_3",
+      "hand_L",
+      "hand_R",
+      "head",
+      "head_outline",
+      "leg_L_shin",
+      "leg_L_thigh",
+      "leg_R_shin",
+      "leg_R_thigh",
+      "mouth",
+      "neck",
+      "outfit_day_button_0",
+      "outfit_day_button_1",
+      "outfit_day_collar_L",
+      "outfit_day_collar_R",
+      "outfit_day_pocket",
+      "outfit_day_shirt",
+      "outfit_day_shirt_outline",
+      "outfit_day_shorts",
+      "outfit_day_sleeve_L",
+      "outfit_day_sleeve_R",
+      "pupil_L",
+      "pupil_R",
+      "root_body",
+      "socket_face",
+      "socket_hair",
+      "socket_left_hand",
+      "socket_right_hand",
+      "socket_shirt",
+      "socket_waist"
+    ]
+  },
+  {
+    "path": "bases/base_deep.glb",
+    "sha256": "1635ce28dbb0967ac32a1bdd9f9238d4411017a86e9f4af77e829437fd6ee09e",
+    "size": 371964,
+    "mesh_count": 34,
+    "triangles": 14668,
+    "bounds": [
+      [
+        -0.464,
+        -0.20466,
+        0.001
+      ],
+      [
+        0.464,
+        0.2,
+        1.94
+      ]
+    ],
+    "names": [
+      "arm_L_forearm",
+      "arm_L_upper",
+      "arm_R_forearm",
+      "arm_R_upper",
+      "body_outline",
+      "brow_L",
+      "brow_R",
+      "catchlight_L",
+      "catchlight_R",
+      "cheek_L",
+      "cheek_R",
+      "ear_L",
+      "ear_R",
+      "ear_rim_L",
+      "ear_rim_R",
+      "eye_L",
+      "eye_R",
+      "eye_white_L",
+      "eye_white_R",
+      "foot_L",
+      "foot_R",
+      "hand_L",
+      "hand_R",
+      "head",
+      "head_outline",
+      "leg_L_shin",
+      "leg_L_thigh",
+      "leg_R_shin",
+      "leg_R_thigh",
+      "mouth",
+      "neck",
+      "pupil_L",
+      "pupil_R",
+      "root_body",
+      "socket_face",
+      "socket_hair",
+      "socket_left_hand",
+      "socket_right_hand",
+      "socket_shirt",
+      "socket_waist"
+    ],
+    "rig_test": {
+      "shoulder_drift": 0.0,
+      "hand_displacement": 0.2391800308789678
+    },
+    "joint_pivots": {
+      "root_body": {
+        "origin_xyz": [
+          0.0,
+          0.0,
+          0.625
+        ],
+        "parent": null
+      },
+      "head": {
+        "origin_xyz": [
+          0.0,
+          0.0,
+          1.276
+        ],
+        "parent": "root_body"
+      },
+      "arm_L_upper": {
+        "origin_xyz": [
+          -0.235,
+          0.0,
+          1.152
+        ],
+        "parent": "root_body"
+      },
+      "arm_L_forearm": {
+        "origin_xyz": [
+          -0.337,
+          -0.023,
+          0.95
+        ],
+        "parent": "arm_L_upper"
+      },
+      "hand_L": {
+        "origin_xyz": [
+          -0.305,
+          -0.052,
+          0.749
+        ],
+        "parent": "arm_L_forearm"
+      },
+      "arm_R_upper": {
+        "origin_xyz": [
+          0.235,
+          0.0,
+          1.152
+        ],
+        "parent": "root_body"
+      },
+      "arm_R_forearm": {
+        "origin_xyz": [
+          0.337,
+          -0.023,
+          0.95
+        ],
+        "parent": "arm_R_upper"
+      },
+      "hand_R": {
+        "origin_xyz": [
+          0.305,
+          -0.052,
+          0.749
+        ],
+        "parent": "arm_R_forearm"
+      },
+      "leg_L_thigh": {
+        "origin_xyz": [
+          -0.11,
+          0.008,
+          0.62
+        ],
+        "parent": "root_body"
+      },
+      "leg_L_shin": {
+        "origin_xyz": [
+          -0.125,
+          -0.008,
+          0.338
+        ],
+        "parent": "leg_L_thigh"
+      },
+      "foot_L": {
+        "origin_xyz": [
+          -0.125,
+          0.004,
+          0.057
+        ],
+        "parent": "leg_L_shin"
+      },
+      "leg_R_thigh": {
+        "origin_xyz": [
+          0.11,
+          0.008,
+          0.62
+        ],
+        "parent": "root_body"
+      },
+      "leg_R_shin": {
+        "origin_xyz": [
+          0.125,
+          -0.008,
+          0.338
+        ],
+        "parent": "leg_R_thigh"
+      },
+      "foot_R": {
+        "origin_xyz": [
+          0.125,
+          0.004,
+          0.057
+        ],
+        "parent": "leg_R_shin"
+      },
+      "eye_L": {
+        "origin_xyz": [
+          -0.15,
+          -0.164662,
+          1.593
+        ],
+        "parent": "head"
+      },
+      "eye_R": {
+        "origin_xyz": [
+          0.15,
+          -0.164662,
+          1.593
+        ],
+        "parent": "head"
+      },
+      "brow_L": {
+        "origin_xyz": [
+          -0.15,
+          -0.147151,
+          1.702
+        ],
+        "parent": "head"
+      },
+      "brow_R": {
+        "origin_xyz": [
+          0.15,
+          -0.147151,
+          1.702
+        ],
+        "parent": "head"
+      },
+      "mouth": {
+        "origin_xyz": [
+          0.0,
+          -0.170429,
+          1.45
+        ],
+        "parent": "head"
+      }
+    }
+  },
+  {
+    "path": "bases/base_light.glb",
+    "sha256": "7e1b52ed0aed767ae3bc9c2097825038d0d9d007953fdba4a558058c19b46e15",
+    "size": 364092,
+    "mesh_count": 34,
+    "triangles": 14668,
+    "bounds": [
+      [
+        -0.464,
+        -0.20466,
+        0.001
+      ],
+      [
+        0.464,
+        0.2,
+        1.94
+      ]
+    ],
+    "names": [
+      "arm_L_forearm",
+      "arm_L_upper",
+      "arm_R_forearm",
+      "arm_R_upper",
+      "body_outline",
+      "brow_L",
+      "brow_R",
+      "catchlight_L",
+      "catchlight_R",
+      "cheek_L",
+      "cheek_R",
+      "ear_L",
+      "ear_R",
+      "ear_rim_L",
+      "ear_rim_R",
+      "eye_L",
+      "eye_R",
+      "eye_white_L",
+      "eye_white_R",
+      "foot_L",
+      "foot_R",
+      "hand_L",
+      "hand_R",
+      "head",
+      "head_outline",
+      "leg_L_shin",
+      "leg_L_thigh",
+      "leg_R_shin",
+      "leg_R_thigh",
+      "mouth",
+      "neck",
+      "pupil_L",
+      "pupil_R",
+      "root_body",
+      "socket_face",
+      "socket_hair",
+      "socket_left_hand",
+      "socket_right_hand",
+      "socket_shirt",
+      "socket_waist"
+    ],
+    "rig_test": {
+      "shoulder_drift": 0.0,
+      "hand_displacement": 0.2391800308789678
+    },
+    "joint_pivots": {
+      "root_body": {
+        "origin_xyz": [
+          0.0,
+          0.0,
+          0.625
+        ],
+        "parent": null
+      },
+      "head": {
+        "origin_xyz": [
+          0.0,
+          0.0,
+          1.276
+        ],
+        "parent": "root_body"
+      },
+      "arm_L_upper": {
+        "origin_xyz": [
+          -0.235,
+          0.0,
+          1.152
+        ],
+        "parent": "root_body"
+      },
+      "arm_L_forearm": {
+        "origin_xyz": [
+          -0.337,
+          -0.023,
+          0.95
+        ],
+        "parent": "arm_L_upper"
+      },
+      "hand_L": {
+        "origin_xyz": [
+          -0.305,
+          -0.052,
+          0.749
+        ],
+        "parent": "arm_L_forearm"
+      },
+      "arm_R_upper": {
+        "origin_xyz": [
+          0.235,
+          0.0,
+          1.152
+        ],
+        "parent": "root_body"
+      },
+      "arm_R_forearm": {
+        "origin_xyz": [
+          0.337,
+          -0.023,
+          0.95
+        ],
+        "parent": "arm_R_upper"
+      },
+      "hand_R": {
+        "origin_xyz": [
+          0.305,
+          -0.052,
+          0.749
+        ],
+        "parent": "arm_R_forearm"
+      },
+      "leg_L_thigh": {
+        "origin_xyz": [
+          -0.11,
+          0.008,
+          0.62
+        ],
+        "parent": "root_body"
+      },
+      "leg_L_shin": {
+        "origin_xyz": [
+          -0.125,
+          -0.008,
+          0.338
+        ],
+        "parent": "leg_L_thigh"
+      },
+      "foot_L": {
+        "origin_xyz": [
+          -0.125,
+          0.004,
+          0.057
+        ],
+        "parent": "leg_L_shin"
+      },
+      "leg_R_thigh": {
+        "origin_xyz": [
+          0.11,
+          0.008,
+          0.62
+        ],
+        "parent": "root_body"
+      },
+      "leg_R_shin": {
+        "origin_xyz": [
+          0.125,
+          -0.008,
+          0.338
+        ],
+        "parent": "leg_R_thigh"
+      },
+      "foot_R": {
+        "origin_xyz": [
+          0.125,
+          0.004,
+          0.057
+        ],
+        "parent": "leg_R_shin"
+      },
+      "eye_L": {
+        "origin_xyz": [
+          -0.15,
+          -0.164662,
+          1.593
+        ],
+        "parent": "head"
+      },
+      "eye_R": {
+        "origin_xyz": [
+          0.15,
+          -0.164662,
+          1.593
+        ],
+        "parent": "head"
+      },
+      "brow_L": {
+        "origin_xyz": [
+          -0.15,
+          -0.147151,
+          1.702
+        ],
+        "parent": "head"
+      },
+      "brow_R": {
+        "origin_xyz": [
+          0.15,
+          -0.147151,
+          1.702
+        ],
+        "parent": "head"
+      },
+      "mouth": {
+        "origin_xyz": [
+          0.0,
+          -0.170429,
+          1.45
+        ],
+        "parent": "head"
+      }
+    }
+  },
+  {
+    "path": "bases/base_medium.glb",
+    "sha256": "888fe83134db21f066a43ec024e696cfef8b5cffe5202d7977429b5d2856914d",
+    "size": 374220,
+    "mesh_count": 34,
+    "triangles": 14668,
+    "bounds": [
+      [
+        -0.464,
+        -0.20466,
+        0.001
+      ],
+      [
+        0.464,
+        0.2,
+        1.94
+      ]
+    ],
+    "names": [
+      "arm_L_forearm",
+      "arm_L_upper",
+      "arm_R_forearm",
+      "arm_R_upper",
+      "body_outline",
+      "brow_L",
+      "brow_R",
+      "catchlight_L",
+      "catchlight_R",
+      "cheek_L",
+      "cheek_R",
+      "ear_L",
+      "ear_R",
+      "ear_rim_L",
+      "ear_rim_R",
+      "eye_L",
+      "eye_R",
+      "eye_white_L",
+      "eye_white_R",
+      "foot_L",
+      "foot_R",
+      "hand_L",
+      "hand_R",
+      "head",
+      "head_outline",
+      "leg_L_shin",
+      "leg_L_thigh",
+      "leg_R_shin",
+      "leg_R_thigh",
+      "mouth",
+      "neck",
+      "pupil_L",
+      "pupil_R",
+      "root_body",
+      "socket_face",
+      "socket_hair",
+      "socket_left_hand",
+      "socket_right_hand",
+      "socket_shirt",
+      "socket_waist"
+    ],
+    "rig_test": {
+      "shoulder_drift": 0.0,
+      "hand_displacement": 0.2391800308789678
+    },
+    "joint_pivots": {
+      "root_body": {
+        "origin_xyz": [
+          0.0,
+          0.0,
+          0.625
+        ],
+        "parent": null
+      },
+      "head": {
+        "origin_xyz": [
+          0.0,
+          0.0,
+          1.276
+        ],
+        "parent": "root_body"
+      },
+      "arm_L_upper": {
+        "origin_xyz": [
+          -0.235,
+          0.0,
+          1.152
+        ],
+        "parent": "root_body"
+      },
+      "arm_L_forearm": {
+        "origin_xyz": [
+          -0.337,
+          -0.023,
+          0.95
+        ],
+        "parent": "arm_L_upper"
+      },
+      "hand_L": {
+        "origin_xyz": [
+          -0.305,
+          -0.052,
+          0.749
+        ],
+        "parent": "arm_L_forearm"
+      },
+      "arm_R_upper": {
+        "origin_xyz": [
+          0.235,
+          0.0,
+          1.152
+        ],
+        "parent": "root_body"
+      },
+      "arm_R_forearm": {
+        "origin_xyz": [
+          0.337,
+          -0.023,
+          0.95
+        ],
+        "parent": "arm_R_upper"
+      },
+      "hand_R": {
+        "origin_xyz": [
+          0.305,
+          -0.052,
+          0.749
+        ],
+        "parent": "arm_R_forearm"
+      },
+      "leg_L_thigh": {
+        "origin_xyz": [
+          -0.11,
+          0.008,
+          0.62
+        ],
+        "parent": "root_body"
+      },
+      "leg_L_shin": {
+        "origin_xyz": [
+          -0.125,
+          -0.008,
+          0.338
+        ],
+        "parent": "leg_L_thigh"
+      },
+      "foot_L": {
+        "origin_xyz": [
+          -0.125,
+          0.004,
+          0.057
+        ],
+        "parent": "leg_L_shin"
+      },
+      "leg_R_thigh": {
+        "origin_xyz": [
+          0.11,
+          0.008,
+          0.62
+        ],
+        "parent": "root_body"
+      },
+      "leg_R_shin": {
+        "origin_xyz": [
+          0.125,
+          -0.008,
+          0.338
+        ],
+        "parent": "leg_R_thigh"
+      },
+      "foot_R": {
+        "origin_xyz": [
+          0.125,
+          0.004,
+          0.057
+        ],
+        "parent": "leg_R_shin"
+      },
+      "eye_L": {
+        "origin_xyz": [
+          -0.15,
+          -0.164662,
+          1.593
+        ],
+        "parent": "head"
+      },
+      "eye_R": {
+        "origin_xyz": [
+          0.15,
+          -0.164662,
+          1.593
+        ],
+        "parent": "head"
+      },
+      "brow_L": {
+        "origin_xyz": [
+          -0.15,
+          -0.147151,
+          1.702
+        ],
+        "parent": "head"
+      },
+      "brow_R": {
+        "origin_xyz": [
+          0.15,
+          -0.147151,
+          1.702
+        ],
+        "parent": "head"
+      },
+      "mouth": {
+        "origin_xyz": [
+          0.0,
+          -0.170429,
+          1.45
+        ],
+        "parent": "head"
+      }
+    }
+  }
+]
