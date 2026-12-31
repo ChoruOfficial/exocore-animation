@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "templates": [
+    {
+      "id": "org.exocore.animation",
+      "name": "Exocore Animation",
+      "description": "Original 60-second Choru anime story with five distinct Filipino locations, editable audio-linked mouth poses, native camera and unboxed subtitles.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "2.0.3",
+      "folder": "Exocore-arts-animation",
+      "thumbnail": "thumbnail.webp",
+      "project": "project.zip",
+      "skills": "SKILL.md",
+      "archive": "template.zip",
+      "sha256": "638ebaebbc43aa8f7ad89f70c7584056cc1a9ddd07569b4c6ac8f246423320a3",
+      "sizeBytes": 3346784,
+      "kind": "resources",
+      "tags": [
+        "animation",
+        "skills",
+        "2d",
+        "3d"
+      ]
+    },
+    {
+      "id": "org.exocore.ang-ilaw",
+      "name": "Exocore 3D Animation",
+      "description": "Editable Filipino-inspired animation starter with optional 3D characters, worlds, props and native guides.",
+      "author": "Exocore Organization",
+      "version": "1.1.1",
+      "folder": "Ang-Ilaw-sa-Dulo-ng-Daan",
+      "thumbnail": "thumbnail.webp",
+      "project": "examples/native-project/project.xml",
+      "skills": "SKILL.md",
+      "format": "folder",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 11246,
+          "sha256": "de149d85c817e7db9e77f2827cc2635d2f6f59f4747654dc5032a0b6ea85857a"
+        },
+        {
+          "path": "thumbnail.webp",
+          "sizeBytes": 154276,
+          "sha256": "ef0451c66c7b916084d2b9f2a550ab2625e7b0ca81b3570d03485a655b8ce527"
+        },
+        {
+          "path": "examples/native-project/project.xml",
+          "sizeBytes": 1484920,
+          "sha256": "2f9a4ad9b9ae1cdbc243456ff4c083ee5578961fd1c3a2271d7f901e900f8489"
+        },
+        {
+          "path": "examples/native-project/fonts/0001.ttf",
+          "sizeBytes": 421796,
+          "sha256": "e6756ad5690b77606aa62249a7b420d9902d45cae4b0048a24911fd4324b0a22"
+        }
+      ],
+      "sizeBytes": 2072238,
+      "assetIndex": {
+        "path": "assets.json",
+        "sizeBytes": 12402,
+        "sha256": "86e99799d8fd4592b6105fc9f5061550aa2d445f254dffd6f985f830b9f3c770"
+      },
+      "kind": "resources",
+      "tags": [
+        "animation",
+        "skills",
+        "3d"
+      ]
+    },
+    {
+      "id": "org.exocore.skill.portrait",
+      "name": "Portrait Character Motion",
+      "description": "Natural head, eyes, mouth, hair and upper-body animation from one editable still.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Skill-Portrait",
+      "kind": "skills",
+      "tags": [
+        "skills",
+        "animation",
+        "2d"
+      ],
+      "format": "folder",
+      "skills": "SKILL.md",
+      "sizeBytes": 5013,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 5013,
+          "sha256": "17af3fb301ebbb7bef27e5d5c989a1f8d2c384391927781770ecb82d1a2940d8"
+        }
+      ]
+    },
+    {
+      "id": "org.exocore.skill.sky",
+      "name": "Adaptive Sky Replacement",
+      "description": "Replace an imported sky, correct masks, and match night, dusk or daylight lighting in 2D and native 3D.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Skill-Sky",
+      "kind": "skills",
+      "tags": [
+        "skills",
+        "2d",
+        "3d"
+      ],
+      "format": "folder",
+      "skills": "SKILL.md",
+      "sizeBytes": 4709,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 4709,
+          "sha256": "7d924c2fa92453ac36b8a497cb3569b9e02fa3048d63ca7e033eb13071742e3f"
+        }
+      ]
+    },
+    {
+      "id": "org.exocore.skill.image-studio",
+      "name": "Background and Character Removal",
+      "description": "Isolate characters, erase subjects, rebuild backgrounds, refine masks and enhance stills.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Skill-Image-Studio",
+      "kind": "skills",
+      "tags": [
+        "skills",
+        "2d"
+      ],
+      "format": "folder",
+      "skills": "SKILL.md",
+      "sizeBytes": 4336,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 4336,
+          "sha256": "8d3e1464fd9dbe6eb274c192623bee3cc3e6b2aa7b06c874b2ae3af330ddfd43"
+        }
+      ]
+    },
+    {
+      "id": "org.exocore.skill.vector",
+      "name": "Editable Vector Artwork",
+      "description": "Draw editable silhouettes, custom contours, gradients and shape morphs.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Skill-Vector",
+      "kind": "skills",
+      "tags": [
+        "skills",
+        "2d"
+      ],
+      "format": "folder",
+      "skills": "SKILL.md",
+      "sizeBytes": 3685,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 3685,
+          "sha256": "a683c71e2a4d72315568f9f6a80dd1510f382f9358b94a2954c5f9af7434ca13"
+        }
+      ]
+    },
+    {
+      "id": "org.exocore.skill.ink",
+      "name": "Handwritten and Freehand Drawing",
+      "description": "Draw clean pen strokes and editable hand-drawn lettering with native paths.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Skill-Ink",
+      "kind": "skills",
+      "tags": [
+        "skills",
+        "2d"
+      ],
+      "format": "folder",
+      "skills": "SKILL.md",
+      "sizeBytes": 3226,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 3226,
+          "sha256": "86d2b4ba4f96b24431c7a89b749c7a6cc0d317e69bd26b903aea1b20a18bb293"
+        }
+      ]
+    },
+    {
+      "id": "org.exocore.skill.custom-effects",
+      "name": "Open Effects SDK",
+      "description": "Create, validate, preview, install and animate original custom WGSL effects.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Skill-Custom-Effects",
+      "kind": "skills",
+      "tags": [
+        "skills",
+        "2d"
+      ],
+      "format": "folder",
+      "skills": "SKILL.md",
+      "sizeBytes": 4771,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 4771,
+          "sha256": "1e03dfc3c1954ed957b79311768ba8e8b62b87f6747467decc9a83a73ca1846c"
+        }
+      ]
+    },
+    {
+      "id": "org.exocore.skill.effects",
+      "name": "Purposeful Effects and Motion Blur",
+      "description": "Select real native effects according to the action; inspect every visible layer's motion and clarity.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Skill-Effects",
+      "kind": "skills",
+      "tags": [
+        "skills",
+        "2d",
+        "3d"
+      ],
+      "format": "folder",
+      "skills": "SKILL.md",
+      "sizeBytes": 7577,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 7577,
+          "sha256": "b807e2efbf5a9274365f3f2be1f4475018cc661f398098a2c9b84066914037fe"
+        }
+      ]
+    },
+    {
+      "id": "org.exocore.skill.story-director",
+      "name": "Story and Shot Direction",
+      "description": "Plan original cinematic stories, varied locations, native character acting and continuity.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Skill-Story-Director",
+      "kind": "skills",
+      "tags": [
+        "skills",
+        "animation",
+        "2d",
+        "3d"
+      ],
+      "format": "folder",
+      "skills": "SKILL.md",
+      "sizeBytes": 3959,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 3959,
+          "sha256": "26dcecbab1e78dd92801a57f9d0c101a2fb5be381633594cfb1e6df25585067c"
+        }
+      ]
+    },
+    {
+      "id": "org.exocore.skill.camera",
+      "name": "Camera, Depth and Cinematic Lighting",
+      "description": "Create motivated native camera motion, balanced light, geometry depth and focus.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Skill-Camera",
+      "kind": "skills",
+      "tags": [
+        "skills",
+        "animation",
+        "2d",
+        "3d"
+      ],
+      "format": "folder",
+      "skills": "SKILL.md",
+      "sizeBytes": 4130,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 4130,
+          "sha256": "e2fb22f710c9673f219af5af032a3485f219f0397b9907b98bee9c58b4831cbc"
+        }
+      ]
+    },
+    {
+      "id": "org.exocore.skill.quality",
+      "name": "Editing Quality and Export",
+      "description": "Inspect timing, effect visibility, mobile composition, audio, and portable editable exports.",
+      "author": "Choru Official / Exocore Organization",
+      "version": "1.0.0",
+      "folder": "Skill-Quality",
+      "kind": "skills",
+      "tags": [
+        "skills",
+        "2d",
+        "3d"
+      ],
+      "format": "folder",
+      "skills": "SKILL.md",
+      "sizeBytes": 4198,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 4198,
+          "sha256": "ecb03128972c88236595a370dbba8311aa6ee4fc448b1920eea4873189f74b7c"
+        }
+      ]
+    }
+  ]
+}
