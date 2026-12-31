@@ -6,28 +6,28 @@
       "name": "Exocore Animation",
       "description": "Original 60-second Choru anime story with five distinct Filipino locations, editable audio-linked mouth poses, native camera and unboxed subtitles.",
       "author": "Choru Official / Exocore Organization",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "folder": "Exocore-arts-animation",
       "thumbnail": "thumbnail.webp",
       "project": "project.zip",
       "skills": "SKILL.md",
       "archive": "template.zip",
-      "sha256": "d05ebbc865a1555cebcc20f3520eb21391df32b24ebef5e8329efeec06c4e55c",
-      "sizeBytes": 3344342
+      "sha256": "638ebaebbc43aa8f7ad89f70c7584056cc1a9ddd07569b4c6ac8f246423320a3",
+      "sizeBytes": 3346784
     },
     {
       "id": "org.exocore.ang-ilaw",
       "name": "Exocore 3D Animation",
-      "description": "Modular native 3D animation template. Optional v1.1.0 loose GLB/BLEND characters, rooms, props, guide and motion proofs in the GitHub folder; v1.0.1 starter archive retained.",
+      "description": "Modular native 3D animation template. Optional v1.1.1 loose GLB/BLEND characters, rooms, props, guide and motion proofs in the GitHub folder; v1.0.2 starter archive retained.",
       "author": "Choru Official / Exocore Organization",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "folder": "Ang-Ilaw-sa-Dulo-ng-Daan",
       "thumbnail": "thumbnail.webp",
       "project": "project.zip",
       "skills": "SKILL.md",
       "archive": "template.zip",
-      "sha256": "e70dbafe2e25a6b4fbe89ae1b737b7c8419953ecd6270d01bc2b1707857fd35b",
-      "sizeBytes": 693624
+      "sha256": "7262cbf07c9956626448fc044caa28884095e0eec6d7208ea15436004d4f1cfb",
+      "sizeBytes": 696765
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Exocore Animation — Choru Art
 
-**Version 2.0.0 (review candidate)** · **Choru Official / Exocore Organization** · **ID `org.exocore.animation`**
+**Version 2.0.3** · **Choru Official / Exocore Organization** · **ID `org.exocore.animation`**
 
 A 60-second native editable anime story, **Liham sa Hangin — Barangay Journey**, built directly in ExoMotion. The original Ren, Mika and Lia character identities are preserved. The sample follows five genuinely distinct Filipino locations and a writing-desk detail shot. There are 12 native 3D Studio scenes, actual camera and part keys, independent prop movement, a rigid cutout walk, speech-timed mouth planes, two editable audio tracks, and 25 native subtitle text layers without backing boxes or shadows.
 
@@ -15,7 +15,7 @@ The dialogue is a synthetic offline Filipino timing demonstration: 69 individual
 5. Preview and verify actual frames, audio timing and subtitles, then save/export the editable project.
 6. For older ExoMotion v1.1.4 builds, import `project.zip` from Home. Private art library and series tools require the upcoming app build; don't claim older versions offer them.
 
-[SKILL.md](SKILL.md) introduces the native workflow, mandatory double-check, audio timing, and persistent series continuity. The [optional original artwork catalog](new/assets.json) lists reusable character and location packs; it is not necessary to download everything. New designs should preserve the original art direction and remain optional to the user's story. 
+[SKILL.md](SKILL.md) introduces the native workflow, mandatory double-check, audio timing, optional user-authorized native ElevenLabs voice-over, and persistent series continuity. The [optional original artwork catalog](new/assets.json) lists reusable character and location packs; it is not necessary to download everything. New designs should preserve the original art direction and remain optional to the user's story.
 
 ## Package layout
 

@@ -6,7 +6,7 @@
       "name": "Exocore 3D Animation",
       "description": "Editable Filipino-inspired animation starter with optional 3D characters, worlds, props and native guides.",
       "author": "Exocore Organization",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "folder": "Ang-Ilaw-sa-Dulo-ng-Daan",
       "thumbnail": "thumbnail.webp",
       "project": "examples/native-project/project.xml",
@@ -15,8 +15,8 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sizeBytes": 3929,
-          "sha256": "433461974074ce0328a3d992a9eb0b3bf3764b08cc0026a4167504fe98be57ed"
+          "sizeBytes": 11246,
+          "sha256": "de149d85c817e7db9e77f2827cc2635d2f6f59f4747654dc5032a0b6ea85857a"
         },
         {
           "path": "thumbnail.webp",
@@ -34,11 +34,11 @@
           "sha256": "e6756ad5690b77606aa62249a7b420d9902d45cae4b0048a24911fd4324b0a22"
         }
       ],
-      "sizeBytes": 2064921,
+      "sizeBytes": 2072238,
       "assetIndex": {
         "path": "assets.json",
-        "sizeBytes": 12401,
-        "sha256": "55f218219bf0256e60ae09ff2f6ecdb3b4309792a2ecd639593b4ed94731b48c"
+        "sizeBytes": 12402,
+        "sha256": "86e99799d8fd4592b6105fc9f5061550aa2d445f254dffd6f985f830b9f3c770"
       }
     }
   ]
