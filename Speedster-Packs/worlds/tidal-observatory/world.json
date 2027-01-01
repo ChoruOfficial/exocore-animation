@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "name": "Tidal Observatory",
+  "canvas": [
+    640,
+    360
+  ],
+  "layers": [
+    {
+      "path": "sky.png",
+      "rate": 0
+    },
+    {
+      "path": "far-ridge.png",
+      "rate": 0.08
+    },
+    {
+      "path": "midground.png",
+      "rate": 0.3
+    },
+    {
+      "path": "track-tile.png",
+      "rate": 0.6
+    }
+  ],
+  "groundY": 280,
+  "notes": "Procedural original pixel art. Every scenery layer repeats horizontally; source coordinates define a common 640\u00d7360 composition."
+}
