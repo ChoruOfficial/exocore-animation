@@ -9,7 +9,7 @@ Read `project_list` and inspect the selected existing project and all relevant l
 ## Directly choose poses
 
 1. Add a user-provided still atlas through Media or the installed 2D pack's Characters folder.
-2. Select it → Image Studio → Sprite Animator → Auto Detect.
+2. Select it → Image Studio → Sprite Animator. On a phone, the full-screen native Sprite Picker starts on Poses, with Sheet and Options tabs and pinned selection/actions. Adjust Auto Detect in Options; desktop retains its atlas inspector.
 3. The detector attempts an exact transparent grid when cell boundaries verify; otherwise it proposes connected pixel-group bounding boxes. An opaque sheet may require a background RGB key, tolerance, gap and minimum-size adjustments. Decorated layouts with captions, gradients or touching sprites may need merge/split or manual cropping. Do not claim every irregular sheet is correctly segmented.
 4. Tap any outlined rectangle or candidate thumbnail; Add Pose inserts a real lossless WebP layer from the selected source pixels. Keep selecting stays open after Add Pose by default, preserving the atlas and selected candidate history; choose Open pose when ready to edit the newest layer. Multi-select in order then Create GIF to animate; adjust FPS, nearest-neighbor integer scaling and ordinary layer speed. Detection never creates hundreds of layers automatically.
 5. Existing source sheet remains available even when hidden. Use exact same common grid cell size to preserve character anchors. Reuse the original reference image and do not synthesize unrelated characters.

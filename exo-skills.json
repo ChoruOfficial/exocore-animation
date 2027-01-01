@@ -324,11 +324,11 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sizeBytes": 4768,
-          "sha256": "72ffe9cba3584b8974ac59dfd518af6539629ccfd23568efc67a4e207264e3f2"
+          "sizeBytes": 4944,
+          "sha256": "fc817eb6da1f4cb5525daeef5ad49c18289223b444fb1fb79ca33eb5ccaa5ec3"
         }
       ],
-      "sizeBytes": 4768
+      "sizeBytes": 4944
     }
   ]
 }
