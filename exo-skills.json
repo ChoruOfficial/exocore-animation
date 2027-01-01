@@ -305,6 +305,30 @@
           "sha256": "ecb03128972c88236595a370dbba8311aa6ee4fc448b1920eea4873189f74b7c"
         }
       ]
+    },
+    {
+      "id": "org.exocore.skill.sonic-packs",
+      "name": "Sonic Packs — 2D Sprite Workflow",
+      "description": "Auto detect and select poses, compile GIFs, scroll editable worlds, use private resource packs and native sound.",
+      "author": "Exocore Organization",
+      "version": "1.0.1",
+      "folder": "Sonic-Packs-Skills",
+      "skills": "SKILL.md",
+      "format": "folder",
+      "kind": "skills",
+      "tags": [
+        "animation",
+        "skills",
+        "2d"
+      ],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sizeBytes": 4608,
+          "sha256": "0c1f372ed88cbc84ea0e9fbb88b9111d6f130d2c9f33133ff0259e247a1a153c"
+        }
+      ],
+      "sizeBytes": 4608
     }
   ]
 }
