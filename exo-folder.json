@@ -4,9 +4,9 @@
     {
       "id": "org.exocore.ang-ilaw",
       "name": "Exocore 3D Animation",
-      "description": "Editable Filipino-inspired animation starter with optional 3D characters, worlds, props and native guides.",
+      "description": "Fast native 3D animation workflow with live MCP cursors, ElevenLabs, reusable editable scene resources.",
       "author": "Exocore Organization",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "folder": "Ang-Ilaw-sa-Dulo-ng-Daan",
       "thumbnail": "thumbnail.webp",
       "project": "examples/native-project/project.xml",
@@ -15,8 +15,8 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sizeBytes": 11246,
-          "sha256": "de149d85c817e7db9e77f2827cc2635d2f6f59f4747654dc5032a0b6ea85857a"
+          "sizeBytes": 7780,
+          "sha256": "49cbcaaf7ae54029fc68173d84734e5d363bc14fbbaa70b46093950dd97ce6ff"
         },
         {
           "path": "thumbnail.webp",
@@ -34,11 +34,11 @@
           "sha256": "e6756ad5690b77606aa62249a7b420d9902d45cae4b0048a24911fd4324b0a22"
         }
       ],
-      "sizeBytes": 2072238,
+      "sizeBytes": 2068772,
       "assetIndex": {
         "path": "assets.json",
         "sizeBytes": 12402,
-        "sha256": "86e99799d8fd4592b6105fc9f5061550aa2d445f254dffd6f985f830b9f3c770"
+        "sha256": "8267841cfb0f6b33eebae450f45825c1a3f8078aaf2e4f0ec53d602f19ba45ea"
       }
     }
   ]

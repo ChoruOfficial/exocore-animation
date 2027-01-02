@@ -18,16 +18,16 @@
     {
       "id": "org.exocore.ang-ilaw",
       "name": "Exocore 3D Animation",
-      "description": "Modular native 3D animation template. Optional v1.1.1 loose GLB/BLEND characters, rooms, props, guide and motion proofs in the GitHub folder; v1.0.2 starter archive retained.",
+      "description": "Native 3D starter with a faster MCP workflow, live cursor setup and optional ElevenLabs; v1.1.2 full folder toolkit available.",
       "author": "Choru Official / Exocore Organization",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "folder": "Ang-Ilaw-sa-Dulo-ng-Daan",
       "thumbnail": "thumbnail.webp",
       "project": "project.zip",
       "skills": "SKILL.md",
       "archive": "template.zip",
-      "sha256": "7262cbf07c9956626448fc044caa28884095e0eec6d7208ea15436004d4f1cfb",
-      "sizeBytes": 696765
+      "sha256": "d836c92c3e171353bfbc6070f60e8b6270132b7482b781606db8ffa0553436f1",
+      "sizeBytes": 695338
     }
   ]
 }
